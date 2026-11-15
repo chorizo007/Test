@@ -1,0 +1,27 @@
+{
+  "title": "Parte Específica - Tema 25: Área de Gobierno de Políticas Sociales y distritos",
+  "source": "Tema 25. Test del Área de Gobierno de Políticas Sociales; denominaciones y atribuciones según el documento fuente.",
+  "sourceNote": "Las denominaciones orgánicas del test pueden cambiar con los acuerdos de organización municipal.",
+  "questions": [
+    { "q": "¿Qué instrumento municipal regula la organización y las competencias del Área de Gobierno estudiada?", "options": ["Un acuerdo de organización municipal", "Una ley orgánica estatal", "Un decreto de la Comunidad Europea"], "correct": 0 },
+    { "q": "¿Qué área municipal identifica el material como responsable de políticas sociales, familia e igualdad?", "options": ["Área de Gobierno de Políticas Sociales, Familia e Igualdad", "Área de Gobierno de Vivienda y Urbanismo", "Área de Gobierno de Hacienda"], "correct": 0 },
+    { "q": "¿Qué nivel orgánico dirige las políticas municipales de servicios sociales según el test?", "options": ["El Área de Gobierno correspondiente", "La Delegación del Gobierno", "El Consejo de Estado"], "correct": 0 },
+    { "q": "¿Qué rango atribuye el test a la Secretaría General Técnica del Área?", "options": ["Dirección General", "Subdirección General", "Concejalía de distrito"], "correct": 0 },
+    { "q": "¿Qué materia queda fuera de las competencias ejecutivas del Área de Políticas Sociales señaladas en el test?", "options": ["Vivienda", "Atención social primaria", "Políticas sociales"], "correct": 0 },
+    { "q": "¿Qué otra materia atribuye el test a un ámbito distinto del Área social?", "options": ["SAMUR-Protección Civil", "Servicios sociales de proximidad", "Políticas de familia"], "correct": 0 },
+    { "q": "¿Quién aprueba las ordenanzas municipales según el reparto de funciones recogido en el test?", "options": ["El Pleno del Ayuntamiento", "El titular del Área de Gobierno", "El Coordinador General"], "correct": 0 },
+    { "q": "¿Qué función corresponde al titular del Área en materia de atención social primaria?", "options": ["Promover, dirigir y planificar su política municipal", "Resolver las competencias de la Seguridad Social estatal", "Aprobar leyes autonómicas"], "correct": 0 },
+    { "q": "¿Qué tipo de responsabilidad ejerce el titular del Área sobre las políticas de su ámbito?", "options": ["Dirección y planificación ejecutiva", "Control judicial de los servicios", "Gestión de prestaciones contributivas"], "correct": 0 },
+    { "q": "¿Qué atribución no corresponde al Área social según el test fuente?", "options": ["Planificar políticas municipales de emergencias sanitarias", "Dirigir actuaciones de atención social primaria", "Coordinar programas de políticas sociales"], "correct": 0 },
+    { "q": "¿Qué órgano coordina y supervisa las direcciones generales que dependen de él?", "options": ["El Coordinador General del Área", "La Junta Electoral", "La Secretaría General del Pleno"], "correct": 0 },
+    { "q": "¿Qué caracteriza las funciones del Coordinador General dentro del Área?", "options": ["Coordinar, dirigir y supervisar la actividad de las direcciones generales dependientes", "Aprobar ordenanzas", "Resolver recursos judiciales"], "correct": 0 },
+    { "q": "¿Qué ámbito territorial acerca la gestión municipal de servicios sociales a la ciudadanía?", "options": ["Los distritos", "Las provincias", "Las delegaciones estatales"], "correct": 0 },
+    { "q": "¿Qué enfoque debe orientar la prestación de servicios sociales en los distritos?", "options": ["Proximidad y respuesta a las necesidades del territorio", "Centralización de todas las actuaciones en el Estado", "Atención exclusiva en centros residenciales"], "correct": 0 },
+    { "q": "¿Qué nivel de atención social se presta principalmente desde los recursos municipales de proximidad?", "options": ["Atención social primaria", "Atención hospitalaria", "Inspección de trabajo"], "correct": 0 },
+    { "q": "¿Qué administración ejerce la dirección política del Área de Gobierno municipal?", "options": ["El Ayuntamiento, mediante los órganos y titulares establecidos en su organización", "La Comunidad Europea", "El Ministerio de Igualdad"], "correct": 0 },
+    { "q": "¿Qué órgano municipal aprueba la estructura y organización de gobierno dentro de su marco normativo?", "options": ["El Ayuntamiento mediante los acuerdos y normas orgánicas correspondientes", "La dirección de un centro social", "El Consejo de Ministros"], "correct": 0 },
+    { "q": "¿Qué tarea es propia de las direcciones generales del Área?", "options": ["Gestionar y ejecutar políticas de su ámbito material", "Aprobar la legislación estatal", "Dirigir los juzgados municipales"], "correct": 0 },
+    { "q": "¿Qué debe tenerse en cuenta al interpretar los importes y umbrales de gasto del test fuente?", "options": ["Que dependen de la organización y delegaciones vigentes", "Que son límites constitucionales invariables", "Que se aplican a todas las administraciones"], "correct": 0 },
+    { "q": "¿Qué principio organizativo sustenta la atención social distrital?", "options": ["Desconcentrar la gestión municipal para acercarla a la población", "Transferir la titularidad municipal a los distritos", "Eliminar la coordinación con el Área"], "correct": 0 }
+  ]
+}

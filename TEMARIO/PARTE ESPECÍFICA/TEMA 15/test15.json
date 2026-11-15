@@ -1,0 +1,26 @@
+{
+  "title": "Parte Específica - Tema 15: Sistemas de protección social en España",
+  "source": "Tema 15. Sistemas de protección social en España.pdf, pp. 3-18",
+  "questions": [
+    { "q": "¿Qué cuatro etapas resume el temario al describir la protección social histórica?", "options": ["Caridad, beneficencia, seguros sociales/asistencia pública y servicios sociales", "Sanidad, educación, vivienda y empleo", "Asistencia privada, educación, pensiones y dependencia"], "correct": 0 },
+    { "q": "¿A quién atribuye el temario la definición de Acción Social como actividad organizada que actúa sobre el medio social?", "options": ["Ander-Egg", "Juan Luis Vives", "Pedro Rodríguez de Campomanes"], "correct": 0 },
+    { "q": "¿Qué fundamento predominó en la etapa de la caridad en España descrita en el tema?", "options": ["La atención al pobre vinculada a la fe cristiana", "La cotización obligatoria de trabajadores", "La garantía constitucional de servicios sociales"], "correct": 0 },
+    { "q": "¿Qué obra de Juan Luis Vives, publicada en 1526 según el temario, trata del socorro a las personas pobres?", "options": ["Del Socorro de los Pobres", "Amparo de Pobres", "Remedio de Pobres"], "correct": 0 },
+    { "q": "¿Qué papel proponía Juan Luis Vives para los municipios en la atención a la pobreza?", "options": ["Que asumieran protagonismo en la asistencia", "Que limitaran toda ayuda a las órdenes religiosas", "Que sustituyeran los seguros sociales"], "correct": 0 },
+    { "q": "¿Qué contraste doctrinal presenta el temario entre Domingo de Soto y Juan de Robles?", "options": ["Soto defendía la caridad tradicional y Robles una ayuda organizada y dirigida a los pobres necesitados", "Ambos rechazaban cualquier intervención municipal", "Robles defendía la beneficencia estatal de 1849 y Soto los seguros sociales"], "correct": 0 },
+    { "q": "¿Qué recurso propuso Miguel de Giginta para responder a la mendicidad?", "options": ["Las Casas de Misericordia", "El Instituto Nacional de Previsión", "El Fondo Nacional de Asistencia Social"], "correct": 0 },
+    { "q": "¿Qué publicación de Pérez de Herrera aparece en el temario fechada en 1598?", "options": ["Amparo de Pobres", "Del Socorro de los Pobres", "Remedio de Pobres"], "correct": 0 },
+    { "q": "¿Qué caracterizó la Ley de Beneficencia de 1822 según el tema?", "options": ["Una organización descentralizada con protagonismo municipal", "Una gestión exclusiva de las cotizaciones laborales", "La transferencia de servicios sociales a la Unión Europea"], "correct": 0 },
+    { "q": "¿Qué cambio atribuye el temario a la Ley de Beneficencia de 1849?", "options": ["Situó la beneficencia como responsabilidad estatal y la vinculó al Ministerio de la Gobernación", "Creó el Sistema Nacional de Salud", "Estableció el Plan Concertado"], "correct": 0 },
+    { "q": "¿Qué medida propuso Jerónimo Feijoo para atender a personas pobres inválidas?", "options": ["Crear hospicios", "Crear planes privados de pensiones", "Establecer atención primaria municipal"], "correct": 0 },
+    { "q": "¿Qué priorizaba Campomanes frente a la limosna, de acuerdo con el temario?", "options": ["La educación y el trabajo", "La hospitalización permanente", "La cotización a seguros privados"], "correct": 0 },
+    { "q": "¿En qué país sitúa el tema el origen decimonónico de los seguros sociales de Bismarck?", "options": ["Alemania", "España", "Italia"], "correct": 0 },
+    { "q": "¿En qué se basaban los seguros sociales frente a la asistencia basada en la necesidad?", "options": ["En la previsión y las cotizaciones previas ante riesgos", "En la caridad religiosa exclusivamente", "En la residencia municipal sin relación laboral"], "correct": 0 },
+    { "q": "¿Qué organismo español se creó en 1908 y aparece en la evolución de los seguros sociales?", "options": ["Instituto Nacional de Previsión", "Instituto Nacional de la Salud", "Instituto de Mayores y Servicios Sociales"], "correct": 0 },
+    { "q": "¿En qué década sitúa el temario la aprobación de las primeras leyes españolas de Seguridad Social?", "options": ["En la década de 1960", "En la década de 1920", "En la década de 1990"], "correct": 0 },
+    { "q": "¿Qué periodo identifica el tema como punto de inflexión para el sistema moderno de servicios sociales?", "options": ["La Constitución de 1978 y la transición democrática", "La Ley de Beneficencia de 1822", "La creación del Fondo Social Europeo"], "correct": 0 },
+    { "q": "¿En qué año se aprobó el Plan Concertado de prestaciones básicas de servicios sociales según el temario?", "options": ["1988", "1978", "1998"], "correct": 0 },
+    { "q": "¿Qué tres pilares enumera el texto para el sistema español de pensiones?", "options": ["Nivel contributivo, nivel no contributivo y planes privados", "Sanidad, educación y vivienda", "Atención primaria, especializada y hospitalaria"], "correct": 0 },
+    { "q": "Según el tema, ¿qué niveles administrativos participan en el desarrollo del sistema de servicios sociales?", "options": ["Administración estatal, autonómica y local", "Solo la Administración General del Estado", "Únicamente las entidades privadas"], "correct": 0 }
+  ]
+}

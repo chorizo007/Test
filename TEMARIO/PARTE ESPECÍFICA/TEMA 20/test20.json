@@ -1,0 +1,26 @@
+{
+  "title": "Parte Específica - Tema 20: Seguridad Social en España",
+  "source": "Tema 20. Test de Seguridad Social; claves contrastadas con su plantilla de respuestas.",
+  "questions": [
+    { "q": "¿Qué función económica atribuye el temario a la Seguridad Social?", "options": ["Redistribuir rentas mediante pensiones y prestaciones", "Recaudar impuestos municipales únicamente", "Financiar solo la educación"], "correct": 0 },
+    { "q": "¿En qué parte de la Constitución se encuadra la garantía de un régimen público de Seguridad Social?", "options": ["Entre los principios rectores de la política social y económica", "En el título de la Corona", "En el título del Poder Judicial"], "correct": 0 },
+    { "q": "¿Qué artículo constitucional trata de la Seguridad Social?", "options": ["Artículo 41", "Artículo 47", "Artículo 103"], "correct": 0 },
+    { "q": "¿Qué compromiso establece el artículo 41 de la Constitución respecto de la Seguridad Social?", "options": ["Mantener un régimen público que garantice asistencia y prestaciones suficientes ante situaciones de necesidad", "Transferir toda protección a entidades privadas", "Limitar la protección a personas mayores"], "correct": 0 },
+    { "q": "¿Cuál de estas características no se deduce del carácter constitucional del sistema según el test fuente?", "options": ["Que el régimen público tenga carácter mixto", "Que exista acción protectora pública", "Que se contemplen situaciones de necesidad"], "correct": 0 },
+    { "q": "¿A quién atribuye el material la competencia general sobre Seguridad Social?", "options": ["Al Estado", "A los ayuntamientos", "A la Unión Europea"], "correct": 0 },
+    { "q": "¿Qué tipo de norma contiene el texto refundido vigente de la Ley General de la Seguridad Social?", "options": ["Real Decreto Legislativo", "Ordenanza municipal", "Reglamento europeo"], "correct": 0 },
+    { "q": "¿En qué año se aprobó el texto refundido vigente de la Ley General de la Seguridad Social citado en el tema?", "options": ["2015", "2006", "2020"], "correct": 0 },
+    { "q": "¿Qué principios generales enumera el test para el sistema de Seguridad Social?", "options": ["Universalidad, unidad, solidaridad e igualdad", "Jerarquía, exclusividad y discrecionalidad", "Competencia, lucro y subsidiariedad"], "correct": 0 },
+    { "q": "¿En qué dos modalidades se estructura la acción protectora de la Seguridad Social?", "options": ["Contributiva y no contributiva", "Estatal y municipal", "Temporal y permanente"], "correct": 0 },
+    { "q": "¿Qué regímenes integran el sistema de Seguridad Social?", "options": ["Régimen General y Regímenes Especiales", "Régimen municipal y europeo", "Régimen contributivo y régimen privado"], "correct": 0 },
+    { "q": "¿Qué característica tiene la afiliación a la Seguridad Social?", "options": ["Es obligatoria y única para toda la vida dentro del sistema", "Se renueva cada año", "Solo se realiza a petición del empleador"], "correct": 0 },
+    { "q": "¿Quién puede promover la afiliación en los supuestos previstos?", "options": ["Las personas o entidades obligadas y, en su defecto, la persona interesada", "Únicamente el ayuntamiento", "Solo la persona trabajadora"], "correct": 0 },
+    { "q": "¿Cómo califica el test la cotización a la Seguridad Social?", "options": ["Obligatoria en todos los regímenes", "Voluntaria en el Régimen General", "Exigible solo a pensionistas"], "correct": 0 },
+    { "q": "¿Qué materia excluye el test de la acción protectora del sistema?", "options": ["La formación profesional", "La incapacidad temporal", "La jubilación"], "correct": 0 },
+    { "q": "¿A qué colectivo no se refieren las prestaciones de servicios sociales de la Seguridad Social en el test?", "options": ["A la protección de menores", "A las personas mayores", "A las personas con discapacidad"], "correct": 0 },
+    { "q": "¿Cuál señala el material como concepto que no constituye prestación económica de la Seguridad Social?", "options": ["La prestación no contributiva por desempleo tal como se plantea en el test fuente", "La pensión de jubilación", "La prestación por incapacidad"], "correct": 0 },
+    { "q": "¿Qué regla se aplica al embargo de prestaciones de la Seguridad Social?", "options": ["Puede efectuarse dentro de los límites establecidos por la Ley de Enjuiciamiento Civil", "Todas son absolutamente inembargables", "Pueden embargarse sin límites"], "correct": 0 },
+    { "q": "¿Qué riesgo cubren los seguros sociales descritos en el tema?", "options": ["Contingencias como enfermedad, desempleo o jubilación mediante cotización previa", "Únicamente gastos de vivienda", "Solo necesidades atendidas por beneficencia"], "correct": 0 },
+    { "q": "¿Qué caracteriza al nivel no contributivo frente al contributivo?", "options": ["Atiende situaciones previstas legalmente sin exigir el mismo historial de cotización", "Se financia exclusivamente con aportaciones privadas", "Cubre solo accidentes laborales"], "correct": 0 }
+  ]
+}

@@ -301,6 +301,8 @@ let returnToTopics = false;
 let currentTopicTests = [];
 let currentTopicTitle = '';
 const testData = globalThis.TEST_DATA;
+let specificTestsLoaded = false;
+let specificTestsLoadError = null;
 
 // Referencias al DOM
 const mainMenu = document.getElementById('main-menu');
@@ -341,7 +343,7 @@ function showTopicMenu(tests, title) {
 
     tests.forEach((test, index) => {
         const button = document.createElement('button');
-        button.textContent = `Tema ${index + 1} (${test.questions.length} preguntas)`;
+        button.textContent = `${test.title || `Tema ${index + 1}`} (${test.questions.length} preguntas)`;
         button.addEventListener('click', () => startSection([test], true));
         topicButtons.appendChild(button);
     });
@@ -497,6 +499,54 @@ function startSection(tests, fromTopics = false) {
     startTest(testQueue[0]);
 }
 
+async function loadSpecificTests() {
+    try {
+        const manifestResponse = await fetch('manifest.json');
+        if (!manifestResponse.ok) {
+            throw new Error(`No se pudo cargar manifest.json (${manifestResponse.status}).`);
+        }
+
+        const manifest = await manifestResponse.json();
+        if (!Array.isArray(manifest.parteEspecifica) || manifest.parteEspecifica.length !== 15) {
+            throw new Error('El manifiesto debe incluir los 15 tests de la parte específica.');
+        }
+
+        const tests = await Promise.all(manifest.parteEspecifica.map(async path => {
+            const response = await fetch(path);
+            if (!response.ok) {
+                throw new Error(`No se pudo cargar ${path} (${response.status}).`);
+            }
+
+            const test = await response.json();
+            if (!test.title || !Array.isArray(test.questions) || test.questions.length !== 20) {
+                throw new Error(`${path} debe contener un título y 20 preguntas.`);
+            }
+            test.questions.forEach((question, index) => {
+                if (!question.q || !Array.isArray(question.options) ||
+                    question.options.length < 2 || !Number.isInteger(question.correct) ||
+                    question.correct < 0 || question.correct >= question.options.length) {
+                    throw new Error(`${path}: la pregunta ${index + 1} tiene datos inválidos.`);
+                }
+            });
+            return test;
+        }));
+
+        testData.parteEspecifica = tests;
+        specificTestsLoaded = true;
+    } catch (error) {
+        specificTestsLoadError = error;
+        console.error('Error al cargar los tests de la parte específica:', error);
+    }
+}
+
+function showSpecificTestsLoadError() {
+    if (specificTestsLoadError) {
+        alert(`No se pudieron cargar los tests específicos: ${specificTestsLoadError.message}`);
+    } else {
+        alert('Los tests específicos todavía se están cargando. Inténtalo de nuevo en unos segundos.');
+    }
+}
+
 // --- EVENT LISTENERS PRINCIPALES ---
 
 document.getElementById('btn-comun').addEventListener('click', () => {
@@ -504,32 +554,38 @@ document.getElementById('btn-comun').addEventListener('click', () => {
 });
 
 document.getElementById('btn-especifica').addEventListener('click', () => {
+    if (!specificTestsLoaded) {
+        showSpecificTestsLoadError();
+        return;
+    }
     showTopicMenu(testData.parteEspecifica, 'Parte Específica');
 });
 
 document.getElementById('btn-general').addEventListener('click', () => {
+    if (!specificTestsLoaded) {
+        showSpecificTestsLoadError();
+        return;
+    }
+
     const allQuestions = [...testData.parteComun, ...testData.parteEspecifica]
         .flatMap(test => test.questions);
 
-    if (allQuestions.length === 0) {
+    if (allQuestions.length < 20) {
         alert('No hay preguntas disponibles para crear el test general.');
         showMenu();
         return;
     }
 
-    for (let i = allQuestions.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [allQuestions[i], allQuestions[j]] = [allQuestions[j], allQuestions[i]];
-    }
-
-    const generalTest = {
-        title: "Test General (Examen Simulado)",
-        questions: allQuestions.slice(0, 10)
-    };
-
-    testQueue = [generalTest];
-    currentQueueIndex = 0;
-    startTest(testQueue[currentQueueIndex]);
+    const previousGeneralTests = Array.from({ length: 6 }, (_, index) => ({
+        title: `Test General ${index + 1} (Examen Simulado)`,
+        questions: shuffle(allQuestions).slice(0, 10)
+    }));
+    const additionalGeneralTests = Array.from({ length: 15 }, (_, index) => ({
+        title: `Test General ${index + 7} (Examen Simulado)`,
+        questions: shuffle(allQuestions).slice(0, 20)
+    }));
+    const generalTests = [...previousGeneralTests, ...additionalGeneralTests];
+    showTopicMenu(generalTests, 'Test General (Exámenes Simulados)');
 });
 
 btnCheck.addEventListener('click', checkAnswer);
@@ -538,3 +594,4 @@ btnBack.addEventListener('click', returnToPreviousMenu);
 document.getElementById('btn-topics-back').addEventListener('click', showMenu);
 
 showMenu();
+loadSpecificTests();

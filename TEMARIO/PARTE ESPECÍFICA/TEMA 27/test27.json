@@ -1,0 +1,27 @@
+{
+  "title": "Parte Específica - Tema 27: Renta Mínima de Inserción e Ingreso Mínimo Vital",
+  "source": "Tema 27. Test de Renta Mínima de Inserción; claves contrastadas con el temario.",
+  "sourceNote": "Las preguntas sobre la RMI se refieren a la normativa autonómica descrita; comprueba el desarrollo vigente antes de usar datos administrativos.",
+  "questions": [
+    { "q": "¿En qué país europeo sitúa el test la aprobación de la primera renta mínima?", "options": ["Dinamarca", "España", "Francia"], "correct": 0 },
+    { "q": "¿Qué comunidad autónoma aprobó primero una renta mínima en España según el material?", "options": ["País Vasco", "Comunidad de Madrid", "Cataluña"], "correct": 0 },
+    { "q": "¿En qué año se aprobó la primera renta mínima española citada en el test?", "options": ["1989", "2001", "2015"], "correct": 0 },
+    { "q": "¿Qué prestación constituye una última barrera frente a la pobreza y la exclusión social?", "options": ["Las rentas mínimas", "La pensión contributiva de jubilación", "La prestación por nacimiento"], "correct": 0 },
+    { "q": "¿En qué sistema ubica el temario las rentas mínimas autonómicas?", "options": ["En el sistema público de servicios sociales", "En el sistema educativo", "En el régimen de contratación pública"], "correct": 0 },
+    { "q": "¿De qué depende la regulación de las rentas mínimas autonómicas?", "options": ["De la normativa específica de servicios sociales de cada comunidad autónoma", "De una ordenanza estatal única", "De los convenios colectivos"], "correct": 0 },
+    { "q": "¿Qué antecedente cita el tema para la Renta Mínima de Inserción madrileña?", "options": ["El Ingreso Madrileño de Integración", "El Plan Concertado", "La prestación contributiva de desempleo"], "correct": 0 },
+    { "q": "¿Qué finalidad prioritaria atribuye el temario a las rentas mínimas?", "options": ["Combatir la exclusión social", "Financiar la compra de vivienda", "Sustituir la atención sanitaria"], "correct": 0 },
+    { "q": "¿Cómo describe el test la exclusión social?", "options": ["Como un fenómeno multidimensional, no solo económico", "Como una situación exclusivamente económica", "Como un trámite administrativo"], "correct": 0 },
+    { "q": "¿En qué artículo de la Declaración Universal de Derechos Humanos se reconoce el derecho a un nivel de vida adecuado citado en el tema?", "options": ["Artículo 25", "Artículo 11", "Artículo 34"], "correct": 0 },
+    { "q": "¿Qué artículo del Pacto Internacional de Derechos Económicos, Sociales y Culturales se relaciona con un nivel de vida adecuado?", "options": ["Artículo 11", "Artículo 25", "Artículo 47"], "correct": 0 },
+    { "q": "¿Qué principio de la Estrategia Europa 2020 vincula el test con políticas de rentas mínimas?", "options": ["Crecimiento integrador", "Crecimiento exclusivamente financiero", "Crecimiento agrícola"], "correct": 0 },
+    { "q": "¿Qué artículo de la Carta de los Derechos Fundamentales de la UE se cita para el apoyo social frente a pobreza y exclusión?", "options": ["Artículo 34", "Artículo 11", "Artículo 25"], "correct": 0 },
+    { "q": "¿Qué ley regula la Renta Mínima de Inserción de la Comunidad de Madrid según el temario?", "options": ["Ley 15/2001, de 27 de diciembre", "Ley 12/2022", "Ley 45/2015"], "correct": 0 },
+    { "q": "¿Qué reconoce la ley madrileña de Renta Mínima de Inserción según el test?", "options": ["Dos derechos", "Un único derecho de empleo", "Tres derechos contributivos"], "correct": 0 },
+    { "q": "¿Cómo se estructura la Ley 15/2001 citada en el test?", "options": ["En cuatro títulos y 43 artículos", "En dos títulos y 20 artículos", "En seis títulos y 80 artículos"], "correct": 0 },
+    { "q": "¿Qué órgano aprobó la Ley de Renta Mínima de Inserción de Madrid?", "options": ["La Asamblea de Madrid", "El Ayuntamiento de Madrid", "El Congreso de los Diputados"], "correct": 0 },
+    { "q": "¿Qué diferencia básica existe entre la RMI y el Ingreso Mínimo Vital?", "options": ["La RMI es autonómica y el IMV es una prestación estatal", "Ambas son ayudas municipales idénticas", "El IMV es una prestación privada"], "correct": 0 },
+    { "q": "¿Qué institución gestiona con carácter general el Ingreso Mínimo Vital?", "options": ["El Instituto Nacional de la Seguridad Social", "La Junta Municipal de Distrito", "La Consejería de Educación"], "correct": 0 },
+    { "q": "¿Qué debe acompañar a una política de garantía de ingresos para favorecer la inclusión?", "options": ["Medidas o itinerarios de inclusión adaptados a la situación", "La retirada automática de los servicios sociales", "La obligación de aceptar cualquier empleo sin valoración"], "correct": 0 }
+  ]
+}

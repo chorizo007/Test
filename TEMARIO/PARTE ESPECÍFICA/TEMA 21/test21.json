@@ -1,0 +1,26 @@
+{
+  "title": "Parte Específica - Tema 21: Voluntariado y legislación",
+  "source": "Tema 21. Test de voluntariado; preguntas contrastadas con su plantilla de respuestas.",
+  "questions": [
+    { "q": "¿Qué afirmación sobre las entidades sociales considera incorrecta el test fuente?", "options": ["Que sustituyen la responsabilidad de las administraciones públicas", "Que pueden colaborar en la intervención social", "Que pueden ser organizaciones no lucrativas"], "correct": 0 },
+    { "q": "¿Qué tipos de organización pueden incluirse entre las entidades no lucrativas según el tema?", "options": ["Asociaciones y fundaciones", "Solo sociedades mercantiles", "Únicamente organismos estatales"], "correct": 0 },
+    { "q": "¿En qué año se aprobó la primera ley estatal de voluntariado?", "options": ["1996", "2001", "2015"], "correct": 0 },
+    { "q": "¿Qué precepto constitucional relaciona el material con la participación y el voluntariado?", "options": ["Artículo 9.2", "Artículo 41", "Artículo 47"], "correct": 0 },
+    { "q": "¿En qué año se aprobó la ley estatal de voluntariado vigente citada en el tema?", "options": ["2015", "1996", "2003"], "correct": 0 },
+    { "q": "¿Qué rango tiene la ley que regula el derecho de asociación en España?", "options": ["Ley orgánica", "Orden ministerial", "Reglamento municipal"], "correct": 0 },
+    { "q": "¿Qué rasgo no considera el test parte de la dimensión estructural del voluntariado?", "options": ["La consolidación de propuestas alternativas orientadas hacia la lucha popular", "La construcción de redes sociales y comunitarias", "La incorporación de mecanismos de implicación, cooperación y solidaridad"], "correct": 0 },
+    { "q": "¿En qué etapas de la acción social sitúa el material la presencia del voluntariado?", "options": ["En todas las etapas", "Solo desde la Ley 45/2015", "Únicamente durante la beneficencia"], "correct": 0 },
+    { "q": "¿Qué papel atribuye el tema a las ONG en la actualidad?", "options": ["Forman parte del diálogo civil", "Sustituyen a los poderes públicos", "Actúan exclusivamente como empresas"], "correct": 0 },
+    { "q": "¿Qué documento identifica el test como antecedente europeo de la normativa sobre voluntariado?", "options": ["La Carta Social Europea", "El Tratado de Lisboa", "La Carta de Naciones Unidas"], "correct": 0 },
+    { "q": "¿En qué fecha se aprobó la Ley estatal 45/2015 de Voluntariado?", "options": ["14 de octubre de 2015", "9 de octubre de 2015", "1 de enero de 2016"], "correct": 0 },
+    { "q": "¿Qué límite al ámbito de la Ley 45/2015 identifica como incorrecto el test?", "options": ["Limitar la participación solidaria a actividades realizadas solo dentro de España", "Promover la participación ciudadana", "Articular la participación mediante entidades de voluntariado"], "correct": 0 },
+    { "q": "¿Qué tipo de entidad excluye erróneamente el test al preguntar por el ámbito de aplicación de la Ley estatal?", "options": ["Entidades de ámbito local", "Entidades estatales", "Entidades autonómicas"], "correct": 0 },
+    { "q": "¿Quién desarrolla las actividades de voluntariado según el concepto legal tratado en el tema?", "options": ["Personas físicas", "Personas jurídicas exclusivamente", "Administraciones públicas exclusivamente"], "correct": 0 },
+    { "q": "¿Qué distingue a una actividad de voluntariado de una relación laboral?", "options": ["La participación libre y no remunerada, sin perjuicio del reembolso de gastos", "La existencia de salario obligatorio", "La sustitución de un puesto de trabajo"], "correct": 0 },
+    { "q": "¿Qué actividad queda fuera del concepto legal de voluntariado?", "options": ["La que se realiza por una obligación jurídica o como trabajo remunerado", "La actividad solidaria organizada", "La acción de interés general en una entidad"], "correct": 0 },
+    { "q": "¿Qué ámbitos reconoce la Ley 45/2015 para la acción voluntaria?", "options": ["Social, internacional, ambiental, cultural, deportivo y otros de interés general", "Solo el ámbito sanitario", "Únicamente las actividades municipales"], "correct": 0 },
+    { "q": "¿Qué menores pueden realizar acción voluntaria con autorización expresa de sus representantes legales, si la entidad lo permite?", "options": ["Los mayores de 12 y menores de 16 años", "Los menores de 12 años", "Solo las personas mayores de 18 años"], "correct": 0 },
+    { "q": "¿Qué obligación de protección se aplica a personas voluntarias que trabajan habitualmente con menores?", "options": ["Acreditar que no tienen condenas por delitos contra la libertad e indemnidad sexual, trata o explotación de menores", "Acreditar cinco años de cotización", "Obtener una licencia municipal"], "correct": 0 },
+    { "q": "¿Qué instrumento formaliza la relación entre la entidad de voluntariado y la persona voluntaria?", "options": ["El acuerdo de incorporación", "Un contrato de trabajo obligatorio", "Una concesión administrativa"], "correct": 0 }
+  ]
+}

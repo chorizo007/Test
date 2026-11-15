@@ -1,0 +1,27 @@
+{
+  "title": "Parte Específica - Tema 28: Cooperación al desarrollo",
+  "source": "Tema 28. Test de cooperación al desarrollo; contrastado con la plantilla y la legislación citada en el temario.",
+  "sourceNote": "Se corrige la errata de numeración que aparece en el test fuente: la Ley estatal vigente es la Ley 1/2023, no la Ley 1/2003. Para la aprobación del Plan General autonómico se sigue el temario, que indica aprobación por la Asamblea a propuesta del Gobierno; el test fuente da respuestas contradictorias.",
+  "questions": [
+    { "q": "¿En qué periodo comenzó España a ser considerada país donante de cooperación al desarrollo según el temario?", "options": ["A comienzos de la década de 1980", "A comienzos de la década de 1960", "A comienzos de la década de 2000"], "correct": 0 },
+    { "q": "¿En qué ciudad se adoptó la Agenda 2030 de Naciones Unidas?", "options": ["Nueva York", "París", "Ginebra"], "correct": 0 },
+    { "q": "¿En qué año se aprobó la primera ley estatal española de cooperación al desarrollo que cita el documento?", "options": ["1998", "2003", "2023"], "correct": 0 },
+    { "q": "¿En qué año se aprobó la ley autonómica madrileña de cooperación al desarrollo citada en el temario?", "options": ["1999", "1989", "2015"], "correct": 0 },
+    { "q": "¿Qué parte de la Constitución española menciona la cooperación internacional al desarrollo?", "options": ["El Preámbulo", "El artículo 41", "El artículo 47"], "correct": 0 },
+    { "q": "¿Cuál de estos instrumentos no pertenece al marco de cooperación al desarrollo?", "options": ["El Protocolo de Palermo", "La Agenda 2030", "Los Objetivos de Desarrollo Sostenible"], "correct": 0 },
+    { "q": "¿Cuál es el título de la Ley estatal 1/2023?", "options": ["Ley de Cooperación para el Desarrollo Sostenible y la Solidaridad Global", "Ley de Cooperación para la Seguridad Social", "Ley de Ayuda Municipal al Desarrollo"], "correct": 0 },
+    { "q": "¿Qué enfoque transversal destaca la ley estatal en relación con la infancia?", "options": ["La protección de los derechos de la infancia", "La supresión de la educación básica", "La exclusión de la infancia de la acción humanitaria"], "correct": 0 },
+    { "q": "¿Qué objetivo de financiación pública al desarrollo incluye la ley como meta?", "options": ["Alcanzar el 0,7% de la renta nacional bruta", "Destinar el 7% del PIB a defensa", "Eliminar la ayuda oficial al desarrollo"], "correct": 0 },
+    { "q": "¿Cómo se denomina la respuesta dirigida a salvar vidas y aliviar sufrimiento en crisis?", "options": ["Acción humanitaria", "Cooperación fiscal", "Protección contributiva"], "correct": 0 },
+    { "q": "¿Qué ministerio estatal dirige la política de cooperación al desarrollo?", "options": ["Ministerio de Asuntos Exteriores, Unión Europea y Cooperación", "Ministerio de Hacienda", "Ministerio de Defensa"], "correct": 0 },
+    { "q": "¿Con qué periodicidad se aprueba el Plan Director de la Cooperación Española según el temario?", "options": ["Cuatro años", "Dos años", "Cada diez años"], "correct": 0 },
+    { "q": "¿Qué marco internacional establece objetivos de desarrollo para 2030?", "options": ["La Agenda 2030", "El Tratado de Roma", "El Convenio de Estambul"], "correct": 0 },
+    { "q": "¿Qué rango normativo regula el Estatuto del Cooperante según el material?", "options": ["Real Decreto", "Ordenanza municipal", "Ley orgánica"], "correct": 0 },
+    { "q": "¿Qué órgano consultivo estatal menciona el tema en materia de cooperación?", "options": ["Consejo Superior de Cooperación para el Desarrollo Sostenible y la Solidaridad Global", "Consejo de Estado", "Consejo General del Poder Judicial"], "correct": 0 },
+    { "q": "¿Qué órgano aprueba el Plan General de Cooperación al Desarrollo de la Comunidad de Madrid según el temario?", "options": ["La Asamblea de Madrid, a propuesta del Gobierno", "El Ayuntamiento de Madrid", "El Consejo Europeo"], "correct": 0 },
+    { "q": "¿Qué principio orienta las actuaciones de cooperación al desarrollo?", "options": ["Desarrollo sostenible", "Crecimiento sin atención al impacto social", "Asistencia limitada a operaciones comerciales"], "correct": 0 },
+    { "q": "¿Qué área sectorial incluye el material entre las prioridades madrileñas en países receptores?", "options": ["Protección y mejora del medio ambiente", "Promoción de la industria armamentística", "Gestión del sistema tributario español"], "correct": 0 },
+    { "q": "¿Qué finalidad distingue la acción humanitaria de la cooperación de largo plazo?", "options": ["Atender necesidades inmediatas y proteger vidas durante crisis", "Financiar exclusivamente infraestructuras comerciales", "Gestionar prestaciones de jubilación"], "correct": 0 },
+    { "q": "¿Qué instrumento guía la política española de cooperación durante un periodo plurianual?", "options": ["El Plan Director de la Cooperación Española", "El padrón municipal", "El Plan General de Ordenación Urbana"], "correct": 0 }
+  ]
+}

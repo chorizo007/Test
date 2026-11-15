@@ -1,0 +1,26 @@
+{
+  "title": "Parte Específica - Tema 16: Sistema público de servicios sociales y bienestar",
+  "source": "Tema 16. Test del sistema público de servicios sociales; contrastado con el temario y su plantilla de respuestas.",
+  "questions": [
+    { "q": "¿Qué artículo constitucional encomienda a los poderes públicos promover las condiciones para que la libertad y la igualdad sean reales y efectivas?", "options": ["Artículo 9.2", "Artículo 14", "Artículo 41"], "correct": 0 },
+    { "q": "¿Qué reforma de 2013 modificó la distribución de competencias municipales en servicios sociales?", "options": ["Ley 27/2013, de racionalización y sostenibilidad de la Administración Local", "Ley 39/2006, de dependencia", "Ley 45/2015, de Voluntariado"], "correct": 0 },
+    { "q": "¿En qué año se aprobó el Plan Concertado de prestaciones básicas de servicios sociales?", "options": ["1988", "1987", "1989"], "correct": 0 },
+    { "q": "¿Cuál de estas materias no figuraba entre las prestaciones básicas iniciales del Plan Concertado según el test fuente?", "options": ["Atención a la dependencia", "Alojamiento alternativo", "Prevención e inserción social"], "correct": 0 },
+    { "q": "¿Qué nivel de servicios se comprometió a garantizar el Plan Concertado?", "options": ["Servicios sociales básicos o generales", "Servicios sociales exclusivamente especializados", "Servicios hospitalarios"], "correct": 0 },
+    { "q": "¿Qué dos comunidades no habían suscrito el Plan Concertado según el material de estudio?", "options": ["País Vasco y Navarra", "Cataluña y Aragón", "Madrid y Castilla-La Mancha"], "correct": 0 },
+    { "q": "¿Cuál es el objetivo central del Plan Concertado descrito en el temario?", "options": ["Financiar conjuntamente una red municipal de atención social", "Crear una red de hospitales especializados", "Unificar las pensiones contributivas"], "correct": 0 },
+    { "q": "¿Qué compromiso no aparece entre los compromisos del Plan Concertado señalados en el test?", "options": ["Compromiso de calidad", "Compromiso de información", "Compromiso de asistencia técnica"], "correct": 0 },
+    { "q": "¿A qué nivel pertenecen los equipamientos financiados dentro del Plan Concertado?", "options": ["A la administración local", "A la administración estatal", "A la Unión Europea"], "correct": 0 },
+    { "q": "¿Qué órgano ejerce actualmente la participación, seguimiento y evaluación del Plan Concertado según el documento?", "options": ["Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia", "Consejo de Estado", "Comisión Europea"], "correct": 0 },
+    { "q": "¿Qué propósito cumple la prestación de información y orientación?", "options": ["Facilita el acceso a recursos y aporta información útil para planificar y evaluar el sistema", "Sustituye la intervención especializada", "Se limita a gestionar pensiones"], "correct": 0 },
+    { "q": "¿A quién apoya la prestación de ayuda a domicilio y apoyo a la unidad convivencial?", "options": ["A las familias en sus responsabilidades cotidianas y de convivencia", "Exclusivamente a personas ingresadas en hospitales", "Solo a personas en edad de jubilación"], "correct": 0 },
+    { "q": "¿Qué elementos sustentan la prestación de alojamiento alternativo descrita en el test?", "options": ["Un alojamiento digno y una estructura de relación y convivencia", "Una plaza permanente en cualquier residencia", "Únicamente una ayuda económica"], "correct": 0 },
+    { "q": "¿Cuál de estos recursos no corresponde al alojamiento alternativo temporal?", "options": ["Una residencia permanente", "Un albergue", "Un centro de acogida"], "correct": 0 },
+    { "q": "¿Qué prestación actúa sobre el origen de las necesidades para mejorar el bienestar y la calidad de vida?", "options": ["Prevención e inserción social", "Alojamiento alternativo", "Información administrativa"], "correct": 0 },
+    { "q": "¿Qué enfoque fundamenta la prestación de prevención e inserción social del Plan Concertado?", "options": ["El comunitario", "El exclusivamente individual", "El hospitalario"], "correct": 0 },
+    { "q": "¿Qué equipamiento no fue establecido por el Plan Concertado según el test fuente?", "options": ["Centros de día", "Centros de servicios sociales", "Centros de acogida"], "correct": 0 },
+    { "q": "¿Qué recurso residencial se destina a acogidas urgentes y transitorias?", "options": ["Los centros de acogida", "Los centros de servicios sociales", "Los centros de día"], "correct": 0 },
+    { "q": "¿A qué población pueden dirigirse los centros de acogida descritos en el test?", "options": ["Individuos, familias y grupos en dificultad social", "Solo personas mayores", "Solo menores no acompañados"], "correct": 0 },
+    { "q": "¿Qué prestación se incorporó posteriormente a las cuatro prestaciones básicas iniciales del Plan Concertado?", "options": ["Fomento de la solidaridad y cooperación social", "Atención hospitalaria", "Gestión de pensiones privadas"], "correct": 0 }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Parte Específica - Tema 26: Participación ciudadana en Madrid",
+  "source": "Tema 26. Test de participación ciudadana; contrastado con su plantilla y las notas de actualización del documento.",
+  "questions": [
+    { "q": "¿En qué año aprobó Madrid su Reglamento Orgánico de Participación Ciudadana?", "options": ["2004", "2010", "2015"], "correct": 0 },
+    { "q": "¿A quién incluye el ámbito subjetivo de aplicación del reglamento municipal?", "options": ["Ciudadanos, vecinos y entidades o colectivos ciudadanos", "Solo residentes empadronados", "Únicamente asociaciones de utilidad pública"], "correct": 0 },
+    { "q": "¿En qué plazo debe contestarse una petición de información según el reglamento citado?", "options": ["En un máximo de 30 días", "En un máximo de 10 días", "En un máximo de 3 meses"], "correct": 0 },
+    { "q": "¿Qué órgano municipal se crea para evaluar la gestión de los servicios públicos según el test?", "options": ["Observatorio de la Gestión Municipal", "Consejo de Estado", "Comisión Nacional del Mercado de Valores"], "correct": 0 },
+    { "q": "¿Qué pueden presentar las Oficinas de Información y Atención a la Ciudadanía?", "options": ["Denuncias y reclamaciones", "Solo solicitudes de empleo", "Únicamente recursos judiciales"], "correct": 0 },
+    { "q": "¿De qué forma pueden participar los vecinos en la gestión de asuntos municipales?", "options": ["Directamente, en los términos previstos", "Solo mediante representantes estatales", "Únicamente a través de partidos políticos"], "correct": 0 },
+    { "q": "¿Qué entidades pueden intervenir ante el Pleno de un distrito en los supuestos del reglamento?", "options": ["Entidades y colectivos ciudadanos inscritos y declarados de utilidad pública municipal", "Cualquier empresa con ánimo de lucro", "Solo los órganos de la Administración estatal"], "correct": 0 },
+    { "q": "¿Qué apoyo vecinal exige el test para una iniciativa normativa popular municipal?", "options": ["Al menos el 10% de los vecinos del municipio", "La mitad de los vecinos de cada distrito", "Un mínimo de cinco asociaciones"], "correct": 0 },
+    { "q": "¿Quién convoca la Audiencia Pública sobre asuntos que afectan a toda la ciudad según el reglamento citado?", "options": ["El Alcalde", "La Junta Electoral", "La Delegación del Gobierno"], "correct": 0 },
+    { "q": "¿Qué órgano municipal sirve para defender los derechos vecinales ante la Administración?", "options": ["Comisión Especial de Sugerencias y Reclamaciones", "Tribunal de Cuentas", "Consejo de Estado"], "correct": 0 },
+    { "q": "¿Qué tipo de entidad no se incluye en el censo municipal señalado en el test?", "options": ["Entidades con ánimo de lucro", "Asociaciones vecinales", "Colectivos ciudadanos"], "correct": 0 },
+    { "q": "¿Qué deben acreditar las entidades para solicitar su inscripción en el censo municipal?", "options": ["Que desarrollan programas o actividades beneficiosas para la ciudadanía madrileña", "Que tienen ánimo de lucro", "Que prestan servicios a la Administración estatal"], "correct": 0 },
+    { "q": "¿Cuál es el plazo para resolver la inscripción en el censo de entidades citado en el test?", "options": ["Tres meses", "Treinta días", "Seis meses"], "correct": 0 },
+    { "q": "¿Qué actuación no corresponde al fomento municipal del asociacionismo?", "options": ["Crear asociaciones por iniciativa municipal", "Apoyar el tejido asociativo", "Facilitar espacios de participación"], "correct": 0 },
+    { "q": "¿Qué principio rige la concesión de subvenciones municipales a entidades?", "options": ["Objetividad, concurrencia y publicidad", "Adjudicación directa en todos los casos", "Antigüedad y orden alfabético"], "correct": 0 },
+    { "q": "¿A quién se facilita el acceso a los tablones municipales de información en el supuesto descrito?", "options": ["A las entidades ciudadanas inscritas", "Solo a personal municipal", "A cualquier empresa comercial"], "correct": 0 },
+    { "q": "¿Qué equipamientos pueden ser gestionados por entidades ciudadanas declaradas de utilidad pública en los términos previstos?", "options": ["Servicios y equipamientos sociales, culturales y deportivos", "Juzgados y comisarías", "Hospitales estatales exclusivamente"], "correct": 0 },
+    { "q": "¿Qué órganos de participación ciudadana sustituyen a los antiguos Foros Locales de distrito?", "options": ["Consejos de Proximidad de los Distritos", "Consejos de Estado", "Consejos Territoriales de la Seguridad Social"], "correct": 0 },
+    { "q": "¿Qué otros órganos de participación municipal se mencionan junto con los Consejos de Proximidad?", "options": ["Consejos Sectoriales y Consejo Director de la Ciudad", "Tribunal Económico-Administrativo y Junta Electoral", "Consejo de Estado y Senado"], "correct": 0 },
+    { "q": "¿Qué objetivo cumple la participación ciudadana en las decisiones municipales?", "options": ["Abrir canales para intervenir en asuntos públicos y mejorar la gestión local", "Sustituir las competencias legales del Pleno", "Eliminar los procesos electorales"], "correct": 0 }
+  ]
+}

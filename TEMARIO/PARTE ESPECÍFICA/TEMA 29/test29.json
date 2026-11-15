@@ -1,0 +1,26 @@
+{
+  "title": "Parte Específica - Tema 29: Exclusión socioresidencial",
+  "source": "Tema 29. Test de exclusión socioresidencial; claves contrastadas con la plantilla de respuestas.",
+  "questions": [
+    { "q": "¿Qué artículo de la Declaración Universal de Derechos Humanos menciona el derecho a un nivel de vida adecuado, incluida la vivienda?", "options": ["Artículo 25", "Artículo 11", "Artículo 47"], "correct": 0 },
+    { "q": "¿En qué artículo del Pacto Internacional de Derechos Económicos, Sociales y Culturales se reconoce el derecho a una vivienda adecuada?", "options": ["Artículo 11.1", "Artículo 25", "Artículo 34"], "correct": 0 },
+    { "q": "¿En qué parte de la Constitución española se reconoce el principio relativo a una vivienda digna y adecuada?", "options": ["Capítulo III del Título I", "Título II", "Título VIII"], "correct": 0 },
+    { "q": "¿Qué artículo constitucional aborda el derecho a disfrutar de una vivienda digna y adecuada?", "options": ["Artículo 47", "Artículo 25", "Artículo 41"], "correct": 0 },
+    { "q": "¿Qué naturaleza atribuye la Constitución a la referencia a la vivienda?", "options": ["Un principio rector de la política social y económica", "Un derecho fundamental de la Sección Primera", "Una competencia exclusiva municipal"], "correct": 0 },
+    { "q": "¿Qué cualidades de la vivienda menciona el artículo 47 de la Constitución?", "options": ["Digna y adecuada", "Temporal y gratuita", "Privada y urbana"], "correct": 0 },
+    { "q": "¿Qué nivel administrativo tiene competencia exclusiva en ordenación territorial, urbanismo y vivienda según el temario?", "options": ["Las comunidades autónomas", "La Unión Europea", "Los distritos municipales"], "correct": 0 },
+    { "q": "¿Qué dos dimensiones considera Cortés al analizar la exclusión residencial según el test?", "options": ["Las relacionadas con la vivienda y la integración social", "Solo la titularidad de la vivienda", "Únicamente el precio de compra"], "correct": 0 },
+    { "q": "¿Qué significa que una vivienda sea accesible en términos sociales?", "options": ["Que su coste no absorba de forma excesiva los recursos necesarios para vivir", "Que esté siempre situada en el centro urbano", "Que sea necesariamente propiedad de la persona"], "correct": 0 },
+    { "q": "¿Con qué fenómenos se ha relacionado históricamente el análisis de vivienda y ciudad?", "options": ["Pobreza y exclusión social", "Solo desarrollo turístico", "Únicamente movilidad laboral"], "correct": 0 },
+    { "q": "¿En qué concepto se incorporó la dimensión de vivienda durante la década de 1990 según el test?", "options": ["Exclusión social", "Desarrollo industrial", "Protección contributiva"], "correct": 0 },
+    { "q": "¿Qué cuatro criterios de integración residencial atribuye el temario a Cortés?", "options": ["Accesibilidad, estabilidad, habitabilidad y adecuación", "Propiedad, distancia, antigüedad y tamaño", "Precio, titularidad, densidad y ubicación"], "correct": 0 },
+    { "q": "¿Una vivienda por sí sola garantiza la integración social?", "options": ["No; también influyen equipamientos, instalaciones e integración socio-urbanística", "Sí, siempre", "Solo si es de propiedad"], "correct": 0 },
+    { "q": "Además de las condiciones materiales de la vivienda, ¿qué debe considerarse?", "options": ["Su adecuación a las necesidades de sus habitantes y su contexto", "Solo su valor de mercado", "Únicamente el número de habitaciones"], "correct": 0 },
+    { "q": "¿Qué principio describe la correspondencia entre las características de la vivienda y las necesidades de quienes la habitan?", "options": ["Adecuación", "Estabilidad", "Accesibilidad"], "correct": 0 },
+    { "q": "¿Qué principio residencial se relaciona con la posibilidad de desarrollar un proyecto de vida estable?", "options": ["Estabilidad", "Accesibilidad", "Habitabilidad"], "correct": 0 },
+    { "q": "¿Qué condiciones pueden convertir la vivienda en un factor de exclusión social?", "options": ["Inseguridad residencial, inaccesibilidad o condiciones inadecuadas", "La existencia de servicios básicos", "La estabilidad de la tenencia"], "correct": 0 },
+    { "q": "¿Qué marco permite clasificar situaciones de exclusión residencial y sinhogarismo?", "options": ["La tipología ETHOS", "La clasificación NUTS", "El catálogo ISCED"], "correct": 0 },
+    { "q": "¿Qué enfoque aborda la exclusión residencial junto con otros ámbitos de vida de la persona?", "options": ["Un enfoque integral de inclusión social", "Una intervención limitada al contrato de alquiler", "Una solución exclusivamente urbanística"], "correct": 0 },
+    { "q": "¿Qué debe combinar una respuesta social a la exclusión residencial?", "options": ["Alojamiento adecuado y apoyos sociales adaptados", "Solo información sobre compraventa", "Únicamente alojamiento temporal sin seguimiento"], "correct": 0 }
+  ]
+}
