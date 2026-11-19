@@ -1,0 +1,366 @@
+{
+  "title": "Tema 28 - Test del PDF: Tema 28. Test.  Cooperación al desarrollo.",
+  "sourcePdf": "Tema 28. Test.  Cooperación al desarrollo..pdf",
+  "questions": [
+    {
+      "q": "¿En qué año España pasa a ser considerada como país donante en relación a la cooperación para el desarrollo?:",
+      "options": [
+        "A principios de la década de los 60.",
+        "A principios de la década de los 70.",
+        "A principios de la década de los 80."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué ciudad se adopta la Agenda 2.030 para el desarrollo?:",
+      "options": [
+        "En Nueva York.",
+        "En México.",
+        "En Singapur."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En qué año se aprueba la primera Ley Estatal de Ayuda al Desarrollo?:",
+      "options": [
+        "En el año 1.998.",
+        "En el año 1.999.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En qué año se aprueba la Ley Autonómica de Ayuda al Desarrollo?:",
+      "options": [
+        "En el año 1.998.",
+        "En el año 1.999.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué año se aprueba la Ley Municipal de Ayuda al Desarrollo?:",
+      "options": [
+        "En el año 1.998.",
+        "En el año 1.999.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la Constitución podemos encontrar la referencia a las políticas de cooperación al desarrollo:",
+      "options": [
+        "En su Preámbulo.",
+        "En su Título Preliminar.",
+        "En su Título I."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala cuál de los siguientes documentos no está relacionado con la Cooperación al Desarrollo:",
+      "options": [
+        "El Protocolo de Palermo.",
+        "La Agenda de Acción de Accra.",
+        "El Memorándum de Marrakech."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La actual Ley estatal de Cooperación para el Desarrollo, la Ley 1/2.003 de 20 de febrero, se denomina:",
+      "options": [
+        "Ley de Cooperación para el Desarrollo Humano y del Conocimiento.",
+        "Ley de Cooperación Humana para el Desarrollo y la Solidaridad Global.",
+        "Ley de Cooperación para el Desarrollo Sostenible y la Solidaridad Global."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es un principio básico recogido en la Ley 1/2.003, de Cooperación para el Desarrollo Sostenible y la Solidaridad Global:",
+      "options": [
+        "Derechos de las personas con discapacidad como elemento transversal.",
+        "Derechos de las mujeres como elemento transversal.",
+        "Derechos de la infancia como elemento transversal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la Ley 1/2.003, de Cooperación para el Desarrollo Sostenible y la Solidaridad Global, España se compromete a destinar, de la renta nacional bruta, a la ayuda oficial al desarrollo:",
+      "options": [
+        "Un 0,3%.",
+        "Un 0,5%.",
+        "Un 0,7%."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En cooperación al desarrollo, el conjunto de acciones dirigidas a proteger y salvar vidas, prevenir y aliviar el sufrimiento humano, atender las necesidades básicas inmediatas … constituyen:",
+      "options": [
+        "La acción solidaria.",
+        "La acción en crisis.",
+        "La acción humanitaria."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se destinará a nivel estatal, a la acción humanitaria:",
+      "options": [
+        "El 5% de los recursos de Ayuda Oficial al Desarrollo.",
+        "El 10% de los recursos de Ayuda Oficial al Desarrollo.",
+        "El 15% de los recursos de Ayuda Oficial al Desarrollo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cómo se denomina, en la actualidad, el Ministerio que tiene competencias en materia de Cooperación al Desarrollo?:",
+      "options": [
+        "Ministerio de Asuntos Exteriores.",
+        "Ministerios de Asuntos Exteriores y Cooperación.",
+        "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se va a aprobar el Plan Director de la Cooperación Española, que tendrá una periodicidad de:",
+      "options": [
+        "Ocho años.",
+        "Seis años.",
+        "Cuatro años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El documento internacional que marca los objetivos de Desarrollo para el año 2.030, remarca el concepto de:",
+      "options": [
+        "Desarrollo sostenible.",
+        "Desarrollo participativo.",
+        "Desarrollo democrático."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Estatuto del Cooperante se regula y aprueba:",
+      "options": [
+        "Mediante Ley.",
+        "Mediante Real Decreto.",
+        "Ninguna de las opciones anteriores es correcta, no es un documento normativo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cómo se denomina el órgano consultivo estatal en materia de Cooperación al Desarrollo?:",
+      "options": [
+        "Consejo Superior de Cooperación para el Desarrollo Sostenible y la Solidaridad Global.",
+        "Comisión Interministerial de Cooperación para el Desarrollo.",
+        "Comisión Interministerial de Cooperación para el Desarrollo Sostenible."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Ley de Cooperación al Desarrollo de la Comunidad de Madrid, son áreas de actuación preferente en los países receptores:",
+      "options": [
+        "La protección y mejora de la calidad del medio ambiente.",
+        "La difusión y sensibilización en materia de cooperación al desarrollo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se consideran prioridades sectoriales para la cooperación al desarrollo en la Comunidad de Madrid, señala la opción incorrecta:",
+      "options": [
+        "Dotación. Mejora o ampliación de infraestructuras.",
+        "Defensa de los derechos de la infancia.",
+        "Fortalecimiento de las estructuras democráticas y de la sociedad civil."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Plan General de Cooperación al Desarrollo de la Comunidad de Madrid será aprobado:",
+      "options": [
+        "Por la Asamblea de Madrid.",
+        "Por el Consejo de Gobierno.",
+        "Por la Consejería con competencias en cooperación al desarrollo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Plan General de Cooperación al Desarrollo de la Comunidad de Madrid se elaborará en coherencia:",
+      "options": [
+        "Con el Plan Director del estado español.",
+        "Con el Plan de Cooperación del Ayuntamiento de Madrid.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Quién aprueba el Plan General de Cooperación al Desarrollo de la Comunidad de Madrid?:",
+      "options": [
+        "El Consejo de Gobierno de la Comunidad de Madrid.",
+        "El titular de la Consejería con competencias en esa materia.",
+        "La Asamblea de la Comunidad de Madrid."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Quién aprueba los Planes Anuales de Cooperación al Desarrollo de la Comunidad de Madrid?:",
+      "options": [
+        "El Consejo de Gobierno de la Comunidad de Madrid.",
+        "El titular de la Consejería con competencias en esa materia.",
+        "La Asamblea de la Comunidad de Madrid."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son órganos ejecutivos de la Cooperación al Desarrollo en la Comunidad de Madrid:",
+      "options": [
+        "La Asamblea de la Comunidad de Madrid.",
+        "El Gobierno de la Comunidad de Madrid.",
+        "La Consejería competente en materia de cooperación para el desarrollo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A una de las dos figuras siguientes se le exigirá acreditar formación y experiencia para intervenir en proyectos de cooperación para el desarrollo. Señala a cuál de ellas:",
+      "options": [
+        "A los Cooperantes.",
+        "A los voluntarios.",
+        "A ambos se les exige formación y experiencia previa."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala la temporalidad del actual Plan de Cooperación al Desarrollo de la Comunidad de Madrid:",
+      "options": [
+        "2.015-2.020.",
+        "2.016-2.020.",
+        "2.021-2.024."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los principios que asume el Plan de Cooperación para el Desarrollo de la Comunidad de Madrid son:",
+      "options": [
+        "El enfoque de educación para el desarrollo y la ciudadanía global.",
+        "Enfoque de género en el desarrollo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Ley estatal de cooperación al desarrollo, las Organizaciones no Gubernamentales para el Desarrollo son:",
+      "options": [
+        "Entidades de derecho privado.",
+        "Entidades sin fin de lucro.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A nivel estatal el Plan Director de Cooperación para el Desarrollo, las líneas generales y directrices básicas serán establecidas:",
+      "options": [
+        "Por las Cortes Generales.",
+        "Por el Gobierno.",
+        "Por el Ministerio con competencias en cooperación al desarrollo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A nivel estatal el Plan Director de Cooperación para el Desarrollo será aprobado:",
+      "options": [
+        "Por las Cortes Generales.",
+        "Por el Gobierno.",
+        "Por el Ministerio con competencias en cooperación al desarrollo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En el Ayuntamiento de Madrid, las competencias en materia de cooperación al desarrollo son asumidas desde:",
+      "options": [
+        "El Área de Gobierno de Vicealcaldía.",
+        "El Área de Gobierno de Internacionalización y Cooperación.",
+        "El Área de Gobierno de Políticas Sociales, Familia e Igualdad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la actualidad las competencias municipales en materia de cooperación al desarrollo son asumidas desde:",
+      "options": [
+        "La Dirección General de Servicios Sociales y Atención a la Discapacidad.",
+        "La Dirección General de Inclusión Social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la temporalidad del Marco Estratégico para la política de ciudadanía global y cooperación internacional de la Ciudad de Madrid:",
+      "options": [
+        "2.017-2.020.",
+        "2.018-2.021.",
+        "2.022-2.025."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son principios transversales reconocidos en el Marco Estratégico para la política de ciudadanía global y cooperación internacional de la Ciudad de Madrid (señala la opción incorrecta):",
+      "options": [
+        "Respeto a la diversidad cultural.",
+        "Dignidad, Libertad e Igualdad.",
+        "Sostenibilidad medioambiental y la lucha contra el cambio climático."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Marco Estratégico para la política de ciudadanía global y cooperación internacional de la Ciudad de Madrid desarrolla como enfoques orientadores (señala la opción incorrecta):",
+      "options": [
+        "El enfoque rural.",
+        "El enfoque urbano.",
+        "La implicación del sector privado."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala cual de los siguientes objetivos estratégicos no está recogido en el Marco Estratégico para la política de ciudadanía global y cooperación internacional de la Ciudad de Madrid:",
+      "options": [
+        "Planeta.",
+        "Prosperidad.",
+        "Participación."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son líneas de acción contempladas en el Eje 4 –“Personas”- del Marco Estratégico para la política de ciudadanía global y cooperación internacional de la Ciudad de Madrid:",
+      "options": [
+        "Erradicar la pobreza extrema.",
+        "Contribuir a la cobertura sanitaria universal.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Como se denomina el espacio de diálogo en materia de cooperación para el desarrollo en el municipio de Madrid:",
+      "options": [
+        "Foro Madrid Solidaria.",
+        "Foro Madrid Cooperadora.",
+        "Foro Madrid Abierta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Foro Madrid Solidaria es un espacio donde está representado (señala la opción incorrecta):",
+      "options": [
+        "Las tres Administraciones.",
+        "Las organizaciones sociales y el tejido asociativo.",
+        "Las empresas públicas y privadas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el año 2.022 la cooperación municipal para el desarrollo estuvo marcada:",
+      "options": [
+        "Por la emergencia climática.",
+        "Por el conflicto armado de Ucrania.",
+        "Por el conflicto palestino."
+      ],
+      "correct": 1
+    }
+  ]
+}

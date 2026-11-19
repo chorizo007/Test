@@ -1,0 +1,771 @@
+{
+  "title": "Tema 7 - Test del PDF: Tema VII. Test. Estatuto Básico Empleado Público",
+  "sourcePdf": "Tema VII. Test. Estatuto Básico Empleado Público.pdf",
+  "questions": [
+    {
+      "q": "El Estatuto Básico del Empleado Público se regula mediante:",
+      "options": [
+        "Ley Orgánica.",
+        "Ley Ordinaria.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Estatuto Básico del Empleado Público se regula mediante:",
+      "options": [
+        "Real Decreto.",
+        "Real Decreto Ley.",
+        "Real Decreto Legislativo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ley del Estatuto Básico del Empleado Público tiene su origen en:",
+      "options": [
+        "Una Ley de Bases.",
+        "Un Texto Refundido.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son fundamentos de actuación de los empleados públicos (señala la opción incorrecta):",
+      "options": [
+        "La igualdad de trato entre hombres y mujeres y el sometimiento pleno a la Ley y al Derecho.",
+        "Subjetividad, profesionalidad e imparcialidad en el servicio.",
+        "Transparencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro del ámbito de aplicación del Estatuto Básico del Empleado Público podemos señalar:",
+      "options": [
+        "Empleados de organismos internacionales y de organismos europeos.",
+        "Empleados de organismos públicos, agencias y entidades de derecho público con personalidad jurídica propia.",
+        "Universidades Públicas y Privadas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los derechos y deberes de los empleados públicos se regulan:",
+      "options": [
+        "En el Título I del Estatuto.",
+        "En el Título II del Estatuto.",
+        "En el Título III del Estatuto."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Título VII del Estatuto del Empleado Público hace referencia a:",
+      "options": [
+        "Las situaciones administrativas.",
+        "El régimen disciplinario.",
+        "La cooperación entre las Administraciones Públicas. Página - 2 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los empleados públicos se clasifican en (señala la opción incorrecta):",
+      "options": [
+        "Funcionarios interinos.",
+        "Personal eventual.",
+        "Personal directivo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala la opción correcta en relación a los funcionarios de carrera:",
+      "options": [
+        "Son en virtud del nombramiento de la autoridad correspondiente.",
+        "Están vinculados a la Administración Pública por una relación laboral.",
+        "Desempeñan servicios profesionales retribuidos de carácter permanente."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Corresponden exclusivamente a los funcionarios de carrera:",
+      "options": [
+        "Funciones de participación directa o indirecta en el ejercicio de las potestades públicas.",
+        "Funciones de salvaguardia de los intereses generales del Estado y de las Administraciones Públicas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los funcionarios interinos son nombrados por razones (señala la opción incorrecta):",
+      "options": [
+        "De necesidad.",
+        "De transparencia.",
+        "De urgencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los funcionarios interinos cubrirán plazas vacantes cuando no sea posible su cobertura por funcionarios de carrera:",
+      "options": [
+        "Por un máximo de dos años.",
+        "Por un máximo de tres años.",
+        "Por un máximo de cinco años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los funcionarios interinos se pueden nombrar por exceso o acumulación de tareas:",
+      "options": [
+        "Por plazo máximo de tres meses, dentro de un período de seis meses.",
+        "Por plazo máximo de seis meses, dentro de un período de nueve meses.",
+        "Por plazo máximo de nueve meses, dentro de un período de dieciocho meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los procedimientos de selección del personal funcionario interino se rige por los principios de:",
+      "options": [
+        "Igualdad, mérito, capacidad, publicidad y celeridad.",
+        "Objetividad, concurrencia, eficacia y eficiencia.",
+        "Ambas opciones son correctas. Página - 3 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Transcurridos tres años desde el nombramiento del personal funcionario interino:",
+      "options": [
+        "Se producirá el fin de la relación de interinidad.",
+        "La vacante deberá ser cubierta por personal funcionario de carrera.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Si una plaza de funcionario de carrera que había sido cubierta por funcionarios interinos quedara desierta en el correspondiente proceso selectivo:",
+      "options": [
+        "La plaza será amortizada.",
+        "La plaza podrá ser cubierta por personal laboral.",
+        "La plaza podrá ser cubierta por otro nombramiento de personal funcionario interino."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El personal laboral podrá tener un contrato:",
+      "options": [
+        "Fijo.",
+        "Por tiempo indefinido.",
+        "Además de las anteriores, temporal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El personal que realiza exclusivamente funciones calificadas como de confianza o asesoramiento especial:",
+      "options": [
+        "Es el personal directivo.",
+        "Es el personal eventual.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación al personal eventual:",
+      "options": [
+        "Las Leyes de Función Pública establecerán los órganos de gobierno que podrán disponer de este tipo de personal.",
+        "Solo su cese será libre, su nombramiento, no.",
+        "Amas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La condición de personal eventual:",
+      "options": [
+        "Constituye mérito para el acceso a la Función Pública o para la promoción interna.",
+        "Al personal eventual le será aplicable el régimen general de funcionarios de carrera.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El personal directivo se rige por los siguientes principios (señala la opción incorrecta):",
+      "options": [
+        "Su nombramiento se rige exclusivamente por el principio de capacidad.",
+        "Estará sujeto a evaluación con arreglo a los criterios eficacia, eficiencia, responsabilidad por su gestión y control de resultados.",
+        "Desarrolla funciones directivas profesionales en las Administraciones Públicas. Página - 4 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Tienen derecho a acceder al empleo público:",
+      "options": [
+        "Solo los españoles.",
+        "Todos los ciudadanos.",
+        "Todas las personas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El derecho al acceso al empleo público se regula de acuerdo con los principios constitucionales de:",
+      "options": [
+        "Solidaridad, transparencia y celeridad.",
+        "Igualdad, legalidad y dignidad.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Administraciones Públicas seleccionarán a su personal funcionario y labores respetando los siguientes principios (señala la opción incorrecta):",
+      "options": [
+        "Paridad.",
+        "Agilidad.",
+        "Transparencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la selección del personal funcionario, los órganos de selección deben garantizar:",
+      "options": [
+        "La independencia y discrecionalidad técnica.",
+        "La imparcialidad y profesionalidad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es un requisito correcto para poder participar en los procesos selectivos:",
+      "options": [
+        "Tener nacionalidad española.",
+        "Tener cumplidos catorce años.",
+        "Poseer la titulación exigida."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los nacionales de los Estados miembros de la Unión Europea:",
+      "options": [
+        "Podrán acceder a todos los empleos públicos, en igualdad de condiciones que los españoles.",
+        "Podrán acceder a los empleos públicos, en igualdad de condiciones que los españoles, a excepción de aquellos que tengan por objeto la salvaguarda de los intereses del Estado o de las Administraciones Públicas.",
+        "Podrán acceder a los empleos públicos, pero no en igualdad de condiciones que los españoles."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En las ofertas de empleo público se reservará para ser cubiertas por personas con discapacidad:",
+      "options": [
+        "Un cupo no inferior al 7%.",
+        "Un cupo no inferior al 6%.",
+        "Un cupo no inferior al 5%. Página - 5 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La reserva del mínimo del 7% de plazas para personas con discapacidad, se realizará de marea que:",
+      "options": [
+        "Al menos el 2% sean cubiertas por personas con discapacidad sensorial.",
+        "Al menos el 2% sean cubiertas por personas con discapacidad intelectual.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No podrán formar parte de los órganos de selección:",
+      "options": [
+        "Los funcionarios interinos.",
+        "El personal eventual.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En los procesos selectivos de funcionarios de carrera podrá aplicarse con carácter excepcional:",
+      "options": [
+        "La oposición.",
+        "El concurso-oposición.",
+        "El concurso."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los sistemas selectivos del personal laboral fijo serán:",
+      "options": [
+        "La oposición y el concurso-oposición.",
+        "El concurso de valoración de méritos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La condición de funcionario de carrera se adquiere por el cumplimiento sucesivo de los siguientes requisitos:",
+      "options": [
+        "Superación del proceso selectivo, acto de acatamiento de la Constitución, nombramiento y toma de posesión.",
+        "Superación del proceso selectivo, nombramiento, acto de acatamiento de la Constitución y toma de posesión.",
+        "Superación del proceso selectivo, nombramiento, toma de posesión y acto de acatamiento de la Constitución."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son causas de pérdida de la condición de funcionario de carrera (señala la opción incorrecta):",
+      "options": [
+        "La sanción disciplinaria de separación del servicio que tuviera carácter firme.",
+        "La pérdida de nacionalidad.",
+        "La jubilación parcial."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es motivo de la pérdida de la condición de funcionario de carrera:",
+      "options": [
+        "La pena principal o accesoria de inhabilitación absoluta para ocupar cargo público.",
+        "La pena principal o accesoria de inhabilitación especial para ocupar cargo público.",
+        "Ambas opciones son correctas. Página - 6 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la renuncia, supondrá pérdida de la condición de funcionario de carrera (señala la opción incorrecta):",
+      "options": [
+        "Si es voluntaria.",
+        "Si es manifestada de cualquier forma que quede constancia, incluso oral.",
+        "Debe ser aceptada expresamente por la Administración."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No es una clase de jubilación de los funcionarios:",
+      "options": [
+        "La jubilación voluntaria.",
+        "La jubilación forzosa.",
+        "La jubilación por incapacitación para el ejercicio de las funciones propias."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son situaciones administrativas de los funcionarios de carrera:",
+      "options": [
+        "Personal eventual.",
+        "Suspensión de funciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La situación administrativa habitual de los funcionarios públicos será:",
+      "options": [
+        "El servicio activo.",
+        "Los servicios especiales.",
+        "La suspensión de funciones."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuando un funcionario queda adscrito a los servicios del Tribunal Constitucional, el Defensor del Pueblo o el Tribunal de Cuentas:",
+      "options": [
+        "Está en situación de servicios diferentes.",
+        "Está en situación de servicios específicos.",
+        "Está en situación de servicios especiales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son funcionarios que se encuentran en situación de servicios especiales:",
+      "options": [
+        "Aquellos que sean activados como reservistas voluntarios para prestar servicios en las Fuerzas Armadas.",
+        "Aquellos que estén prestando servicios en otras Administraciones Públicas.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los funcionarios en situación de servicios especiales:",
+      "options": [
+        "Perciben tanto las retribuciones del cargo que desempeñan como las que les corresponden como funcionarios de carrera.",
+        "Perciben las retribuciones del cargo que desempeñan, pero no las que les corresponden como funcionarios de carrera.",
+        "No perciben tanto las retribuciones del cargo que desempeñan, pero sí las que les corresponden como funcionarios de carrera. Página - 7 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No existe la excedencia voluntaria:",
+      "options": [
+        "Por interés particular.",
+        "Por agrupación familiar.",
+        "Por violencia de género."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el Estatuto Básico del Empleado Público, es necesario para obtener la excedencia voluntaria por interés particular:",
+      "options": [
+        "Haber prestado servicios efectivos durante un período mínimo de cinco años inmediatamente anteriores.",
+        "Haber prestado servicios efectivos durante un período mínimo de tres años inmediatamente anteriores.",
+        "No se exige un período previo de desempeño de servicios efectivos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la excedencia voluntaria por interés particular:",
+      "options": [
+        "Su concesión queda subordinada a las necesidades del servicio debidamente motivadas.",
+        "Puede declararse cuando al funcionario se le instruya un expediente disciplinario por una falta leve.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No devengarán retribuciones no les será computable a efectos de ascensos y trienios el tiempo que permanezcan en situación de excedencia:",
+      "options": [
+        "A los funcionarios que hayan solicitado la excedencia voluntaria por interés particular.",
+        "A los funcionarios que hayan solicitado la excedencia voluntaria por agrupación familiar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se podrá solicitar la excedencia por agrupación familiar:",
+      "options": [
+        "Si el cónyuge reside en otra localidad y ha obtenido un puesto de trabajo definitivo como funcionario de carrera o personal laboral fijo.",
+        "Si se ha producido un proceso de reagrupación familiar de hijos menores de edad que pasan a depender del funcionario público.",
+        "Si el funcionario acredita que es cuidador de un familiar en situación de dependencia que pasa a convivir en su propio domicilio."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la excedencia por agrupación familiar:",
+      "options": [
+        "El tiempo en excedencia es computable a efectos de trienios, carrera y derechos en el régimen de la Seguridad Social.",
+        "El puesto de trabajo se reservará, al menos, durante dos años.",
+        "Ambas opciones son correctas. Página - 8 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la excedencia por razón de violencia de género el puesto de trabajo se reservará durante los seis primeros meses. Esta reserva se podrá prorrogar hasta un máximo:",
+      "options": [
+        "De 12 meses.",
+        "De 18 meses.",
+        "De 24 meses."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La suspensión firme de funciones se impondrá:",
+      "options": [
+        "En virtud de sentencia dictada en causa criminal.",
+        "En virtud de sanción disciplinaria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La suspensión firme de funciones por sanción disciplinaria:",
+      "options": [
+        "No podrá exceder de los cuatro años.",
+        "No podrá exceder de los cinco años.",
+        "No podrá exceder de los seis años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es un derecho individual de los empleados públicos, que se ejerce de manera individual:",
+      "options": [
+        "La reunión.",
+        "La participación en la consecución de los objetivos atribuidos a la unidad donde preste sus servicios.",
+        "La protección eficaz en materia de seguridad y salud en el trabajo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Es un derecho individual no ser discriminado:",
+      "options": [
+        "Por orientación e identidad sexual o expresión de género.",
+        "Por las características sexuales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son derechos individuales ejercidos colectivamente (señala la opción incorrecta):",
+      "options": [
+        "La libertad de culto.",
+        "La participación en la determinación de las condiciones de trabajo.",
+        "El ejercicio de la huelga."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El ejercicio de la huelga se puede ejercer:",
+      "options": [
+        "Sin que sea necesario cumplir ninguna condición.",
+        "Sin que se vulneren los derechos del resto de las personas.",
+        "Garantizando el mantenimiento de los servicios esenciales. Página - 9 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional se denomina:",
+      "options": [
+        "Promoción profesional.",
+        "Carrera profesional.",
+        "Evaluación del desempeño."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En la carrera horizontal se produce:",
+      "options": [
+        "Una progresión de grado o categoría sin necesidad de cambiar de puesto de trabajo.",
+        "Una progresión de grado o categoría con cambio de puesto de trabajo.",
+        "Una progresión de grupo o subgrupo profesional sin necesidad de cambiar de puesto de trabajo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La promoción interna se realiza mediante procesos selectivos que deben garantizar el cumplimiento de los principios constitucionales de:",
+      "options": [
+        "Igualdad.",
+        "Igualdad y mérito.",
+        "Igualdad, mérito y capacidad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para acceder a los procesos de promoción interna los funcionarios deben acreditar una antigüedad en el inferior Subgrupo o Grupo de clasificación profesional:",
+      "options": [
+        "De al menos un año de servicio activo.",
+        "De al menos dos años de servicio activo.",
+        "De al menos tres años de servicio activo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El procedimiento mediante el cual se mide y valora la conducta profesional y el rendimiento o logro de resultados se denomina:",
+      "options": [
+        "Evaluación del logro.",
+        "Evaluación del esfuerzo.",
+        "Evaluación del desempeño."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las retribuciones básicas están integradas:",
+      "options": [
+        "Por el sueldo y los trienios.",
+        "Por el sueldo y las pagas extraordinarias.",
+        "Por el sueldo, los trienios y las pagas extraordinarias."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son retribuciones relacionadas con la adscripción del funcionario a un cuerpo o escala de clasificación profesional:",
+      "options": [
+        "Las retribuciones básicas.",
+        "Las retribuciones complementarias.",
+        "Ambas opciones son correctas. Página - 10 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Forman parte de las retribuciones complementarias:",
+      "options": [
+        "La especial dificultad técnica o la dedicación.",
+        "Las pagas extraordinarias.",
+        "Los servicios extraordinarios prestados durante la jornada normal de trabajo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las pagas extraordinarias están formadas por las retribuciones básicas y las retribuciones complementarias. En relación a las retribuciones complementarias, se incluyen:",
+      "options": [
+        "Todos los apartados que las forman: a), b), c) y d).",
+        "Solo los apartados a) y b).",
+        "Solo los apartados c) y d)."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las cantidades destinadas a financiar aportaciones a planes de pensiones o contratos se consideran:",
+      "options": [
+        "Retribución básica.",
+        "Retribución complementaria.",
+        "Retribución diferida."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la definición de teletrabajo, señala la opción incorrecta:",
+      "options": [
+        "Consiste en la prestación de servicios a distancia cuando el contenido competencial del trabajo puede desarrollarse fuera de las dependencias de la Administración.",
+        "Es incompatible con la modalidad presencial.",
+        "La Administración proporcionará los medios tecnológicos necesarios."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El personal que preste sus servicios mediante teletrabajo:",
+      "options": [
+        "No tendrá los mismos deberes y derechos que el resto del personal.",
+        "Tendrá los mismos deberes y derechos que el resto del personal, excepto la normativa de prevención de riesgos laborales.",
+        "Tendrá los mismos deberes y derechos que el resto del personal, incluyendo la normativa de prevención de riesgos laborales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El permiso por accidente o enfermedad grave del cónyuge o pareja de hecho, que requiera su cuidado efectivo será de:",
+      "options": [
+        "7 días hábiles.",
+        "6 días hábiles.",
+        "5 días hábiles. Página - 11 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se concede el permiso por lactancia:",
+      "options": [
+        "De hijo menor.",
+        "De hijo menor de 18 meses.",
+        "De hijo menor de 12 meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Por nacimiento de hijos prematuros, se permite:",
+      "options": [
+        "Ausentarse del trabajo durante un máximo de dos horas, percibiendo las retribuciones íntegras.",
+        "Ausentarse del trabajo durante un máximo de una hora, percibiendo las retribuciones íntegras.",
+        "Ausentarse del trabajo durante un máximo de dos horas, dejando de percibir las retribuciones íntegras."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Por asuntos particulares, los funcionarios dispondrán:",
+      "options": [
+        "De 8 días al año.",
+        "De 7 días al año.",
+        "De 6 días al año."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La madre biológica, por nacimiento:",
+      "options": [
+        "Tiene un permiso de 16 semanas, de las cuales las 8 semanas inmediatamente posteriores al parto serán de descanso obligatorio e ininterrumpidas.",
+        "Tiene un permiso de 16 semanas, de las cuales las 7 semanas inmediatamente posteriores al parto serán de descanso obligatorio e ininterrumpidas.",
+        "Tiene un permiso de 16 semanas, de las cuales las 6 semanas inmediatamente posteriores al parto serán de descanso obligatorio e ininterrumpidas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Si fuera necesario el desplazamiento previo de los progenitores al país de origen del menor adoptado, se tendrá derecho a:",
+      "options": [
+        "Un permiso por el tiempo necesario.",
+        "Un permiso de hasta tres meses de duración.",
+        "Un permiso de hasta dos meses de duración."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los funcionarios públicos tienen derecho a disfrutar cada año natural de unas vacaciones retribuidas de:",
+      "options": [
+        "22 días hábiles.",
+        "22 días naturales.",
+        "30 días hábiles."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Incurren en falta disciplinaria:",
+      "options": [
+        "Los funcionarios que indujeren a otros a la realización de actos o conductas constitutivas de falta.",
+        "Los funcionarios que encubrieren las faltas consumadas graves o muy graves.",
+        "Ambas opciones son correctas. Página - 12 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son principios de la potestad disciplinaria:",
+      "options": [
+        "El principio de culpabilidad.",
+        "El principio de presunción de inocencia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Cuando en la instrucción de un procedimiento disciplinario se encuentre indicios fundados de criminalidad:",
+      "options": [
+        "Se suspenderá la tramitación.",
+        "Se resolverá por vía urgente el procedimiento disciplinario.",
+        "Se desistirá de su instrucción."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuando en la instrucción de un procedimiento disciplinario se encuentre indicios fundados de criminalidad:",
+      "options": [
+        "Se informará al superior del funcionario.",
+        "Se presentará denuncia en el juzgado correspondiente.",
+        "Se pondrá en conocimiento del Ministerio Fiscal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se consideran infracciones muy graves (señala la opción incorrecta):",
+      "options": [
+        "El acoso laboral.",
+        "El cumplimiento de la obligación de atender los servicios esenciales en caso de huelga.",
+        "El abandono del servicio."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las faltas cometidas en el ámbito del Estatuto Básico del Empleado Público podrán sancionarse (señala la opción incorrecta):",
+      "options": [
+        "Separación del servicio.",
+        "Traslado forzoso.",
+        "Pena menor privativa de libertad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La separación del servicio solo podrá imponerse:",
+      "options": [
+        "Por la comisión de faltas muy graves.",
+        "Por la comisión de faltas graves y muy graves.",
+        "Por la comisión de faltas muy graves y la reincidencia en faltas graves."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La sanción que implica la penalización a efectos de carrera, promoción o movilidad voluntaria se denomina:",
+      "options": [
+        "Separación voluntaria.",
+        "Traslado.",
+        "Demérito. Página - 13 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El alcance de las sanciones se establecerá teniendo en cuenta:",
+      "options": [
+        "El grado de intencionalidad.",
+        "El daño al interés público.",
+        "Además de las anteriores, por el grado de participación."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el EBE, las infracciones muy graves prescribirán:",
+      "options": [
+        "A los cuatro años.",
+        "A los tres años.",
+        "A los dos años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la opción correcta, en relación a la prescripción de las sanciones:",
+      "options": [
+        "Las sanciones muy graves prescriben a los 4 años, las sanciones graves a los 3 años y las sanciones leves al año.",
+        "Las sanciones muy graves prescriben a los 3 años, las sanciones graves a los 2 años y las sanciones leves al año.",
+        "Las sanciones muy graves prescriben a los 3 años, las sanciones graves a los 2 años y las sanciones leves a los seis meses. Página - 14 - de 16"
+      ],
+      "correct": 1
+    }
+  ]
+}

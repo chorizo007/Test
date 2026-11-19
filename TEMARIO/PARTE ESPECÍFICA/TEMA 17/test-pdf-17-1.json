@@ -1,0 +1,456 @@
+{
+  "title": "Tema 17 - Test del PDF: Tema 17. Test . SS.SS. como sistema de protección.",
+  "sourcePdf": "Tema 17. Test . SS.SS. como sistema de protección..pdf",
+  "questions": [
+    {
+      "q": "¿Qué artículo de la Constitución afirma que la asistencia social es competencia de las Administraciones Locales?:",
+      "options": [
+        "El artículo 40.",
+        "El artículo 148.1.20.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué autor ha definido la Acción Social como “toda actividad consciente, organizada y dirigida de manera individual o colectiva, que de modo expreso tiene por finalidad actuar sobre el medio social, para mantener una situación, mejorarla o transformarla?:",
+      "options": [
+        "Ander-Egg.",
+        "Montserrat Colomer.",
+        "Patrocinio de las Heras."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Patrocinio de las Heras y Cortajarena sitúan la acción social:",
+      "options": [
+        "En el binomio entre necesidades y recursos.",
+        "En el binomio entre escasez y abundancia.",
+        "En el binomio entre pobreza y cobertura de las necesidades."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuando afirmamos que los Servicios Sociales se prestan de forma integrada, atendiendo a las necesidades globales, estamos haciendo referencia al principio de:",
+      "options": [
+        "Globalidad.",
+        "Totalidad.",
+        "Sinergia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El principio de normalización implica:",
+      "options": [
+        "Que los Servicios Sociales aseguran al mantenimiento de los ciudadanos en su ambiente familiar y social.",
+        "Que los Servicios Sociales tenderán al mantenimiento de los ciudadanos en su ambiente familiar y social.",
+        "Que los Servicios Sociales impondrán el mantenimiento de los ciudadanos en su ambiente familiar y social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se considera que el objetivo prioritario de los Servicios Sociales es:",
+      "options": [
+        "La prevención.",
+        "La asistencia.",
+        "La rehabilitación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son objetivos de los Servicios Sociales:",
+      "options": [
+        "La promoción de la plena integración de personas y grupos en la vida comunitaria.",
+        "La garantía de la cobertura de las necesidades sociales.",
+        "Ambas opciones son correctas. Página - 2 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuántos Planes Estratégicos de Servicios Sociales se han elaborado en la Comunidad de Madrid?:",
+      "options": [
+        "Un Plan Estratégico.",
+        "Dos Planes Estratégicos.",
+        "Tres Planes Estratégicos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Primer Plan Estratégico de Servicios Sociales de la Comunidad de Madrid propone un sistema público de Servicios Sociales caracterizado por (señala la opción incorrecta):",
+      "options": [
+        "Ser territorializado, cercano, accesible y próximo al ciudadano.",
+        "Ser rehabilitador, permitiendo la integración de personas y colectivos que han estado en situación de exclusión.",
+        "Ser favorecedor de la cooperación con la sociedad civil para el cumplimiento de sus fines."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El reconocimiento de la importancia de la calidad en los Servicios Sociales empieza a plantearse en España:",
+      "options": [
+        "En las Leyes de Servicios Sociales de primera generación.",
+        "En las Leyes de Servicios Sociales de segunda generación.",
+        "Ninguna de las respuestas anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según los documentos europeos, son principios generales de la calidad en los Servicios Sociales (señala la opción incorrecta):",
+      "options": [
+        "Que sean accesibles.",
+        "Que sean comprensivos.",
+        "Que sean rentables."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según los planteamientos de calidad establecidos en la Unión Europea, los Servicios Sociales deben estar básicamente:",
+      "options": [
+        "Orientados a los resultados.",
+        "Orientados a las instituciones.",
+        "Orientados a los responsables políticos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las intervenciones desarrolladas desde el primer nivel de actuación de los Servicios Sociales se caracterizan por ser:",
+      "options": [
+        "Polivalentes.",
+        "Comunitarias.",
+        "Ambas opciones son correctas. Página - 3 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El primer nivel de actuación del Sistema Público de Servicios Sociales debe ser garantizado:",
+      "options": [
+        "Por la Administración Local.",
+        "Por la Administración Autonómica.",
+        "Por ambas Administraciones."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación al segundo nivel de actuación del Sistema Público de Servicios Sociales, podemos afirmar que:",
+      "options": [
+        "Ofrecen respuestas a situaciones de especial complejidad.",
+        "Como criterio general, son de acceso directo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Administración Estatal, en materia de Servicios Sociales:",
+      "options": [
+        "No tiene ninguna competencia, ya que es una responsabilidad de las Comunidades Autónomas.",
+        "Asume competencias en diversas materias: cohesión e inclusión social, protección de las familias y de los menores, atención a personas con discapacidad y personas dependientes …",
+        "Asume un papel sustitutivo de las Comunidades Autónomas en situaciones de crisis económica."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La calidad en los servicios sociales implica (señala la opción incorrecta):",
+      "options": [
+        "Sistemas de información que garanticen un conocimiento adecuado de la atención social del sector público, evitando duplicidades y mejorando la calidad en la atención a la población.",
+        "Existencia del profesional de referencia.",
+        "Un sistema de evaluación centrado en los técnicos y en los profesionales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Demetrio Casado afirma que los servicios sociales tienen cuatro grandes objetivos de intervención. Señala la opción incorrecta:",
+      "options": [
+        "Asistencia.",
+        "Accesibilidad social.",
+        "Beneficencia."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuál de los objetivos señalador por Demetrio Casado está relacionado con la reivindicación política para avanzar hacia la superación de la desigualdad social?:",
+      "options": [
+        "La accesibilidad social.",
+        "La prevención.",
+        "La rehabilitación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Af irmar que la Atención Social Primaria tiene una perspectiva comunitaria, supone:",
+      "options": [
+        "Que ofrecen respuestas a las necesidades de las personas en el propio ambiente donde conviven.",
+        "Que el principal nivel de intervención que desarrollan es la intervención comunitaria.",
+        "Ambas opciones son correctas. Página - 4 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El segundo nivel de actuación en el ámbito de los Servicios Sociales será fundamentalmente asumido:",
+      "options": [
+        "Desde la Administración Local.",
+        "Desde la Administración Autonómica.",
+        "Desde la Administración Estatal."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Sistema Público de Servicios Sociales debe garantizar las buenas prácticas profesionales. Para ello, se debe garantizar:",
+      "options": [
+        "La capacitación de los profesionales.",
+        "La titulación de los profesionales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué artículo de la Declaración Universal de los Derechos Humanos reconoce el derecho a los servicios sociales?:",
+      "options": [
+        "El artículo 1.1.",
+        "El artículo 9.2.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué artículo de la Carta Social Europea recoge el derecho a los beneficios sociales?:",
+      "options": [
+        "El artículo 14.",
+        "El artículo 25.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Carta Social Europea af irma que los servicios sociales:",
+      "options": [
+        "Deben contribuir al bienestar y al desarrollo de los individuos y de los grupos en la comunidad.",
+        "Deben contribuir a la adaptación de los individuos y grupos al medio o entorno social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La definición de Carmen Alemán sobre los servicios sociales, afirma que éstos (señala la opción incorrecta):",
+      "options": [
+        "Son un instrumento de la política fiscal.",
+        "Buscan obtener el mayor bienestar social.",
+        "Tratan de alcanzar una mejor calidad de vida."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Seminario Taxonómico sobre conceptos de bienestar social, señala que los servicios sociales:",
+      "options": [
+        "Se desarrollan a través de centros, equipos técnicos y unidades administrativas.",
+        "Se desarrollan tanto mediante la gestión pública como la gestión privada.",
+        "Ambas opciones son correctas. Página - 5 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para Demetrio Casado, los servicios sociales son:",
+      "options": [
+        "Actividades científicas de alcance estructural moderado.",
+        "Actividades técnicas de alcance estructural moderado.",
+        "Actividades psicosociales de alcance estructural moderado."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podemos afirmar que los principios de los servicios sociales están relacionados (señala la opción incorrecta):",
+      "options": [
+        "Con valores sociales.",
+        "Con criterios políticos.",
+        "Con compromisos éticos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para Teresa Zamanillo y Lourdes Gaitán son ámbitos del Trabajo Social:",
+      "options": [
+        "Los servicios educativos y relacionados con la administración de la justicia.",
+        "Los servicios relacionados con el sector laboral y con la docencia e investigación.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El reconocimiento de los servicios sociales en la Constitución se establece como:",
+      "options": [
+        "Un derecho fundamental.",
+        "Un derecho garantizado.",
+        "Un principio rector."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el artículo 50 de la Constitución española la referencia a los servicios sociales se plantea:",
+      "options": [
+        "Hacia la población en situación de pobreza.",
+        "Hacia las familias y los niños.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 148.1.20 de la Constitución, las entidades locales podrán asumir competencias:",
+      "options": [
+        "En Servicios Sociales.",
+        "En Asistencia Social.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 148.1.20 de la Constitución, las Comunidades Autónomas podrán asumir competencias:",
+      "options": [
+        "En Servicios Sociales.",
+        "En Asistencia Social.",
+        "Ninguna de las opciones anteriores es correcta. Página - 6 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Ayuntamiento de Madrid en los Acuerdos por un nuevo Sistema Público de Servicios Sociales, plantea en relación a su “misión” como ámbito clave (señala la opción incorrecta):",
+      "options": [
+        "La promoción del envejecimiento activo y la prevención de la soledad no deseada.",
+        "El cuidado y la protección de la infancia.",
+        "La promoción de la inclusión social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La “visión” de los servicios sociales planteada en los Acuerdos por un nuevo Sistema Público de Servicios Sociales reivindica:",
+      "options": [
+        "Unos servicios sociales burocráticos y asistencialistas.",
+        "Una intervención con un enfoque preventivo y una perspectiva comunitaria.",
+        "Ambas respuestas son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La imagen con la que quieren ser identificados los servicios sociales de Madrid es:",
+      "options": [
+        "Inclusiva.",
+        "Con las personas y las familias en el centro de su actividad institucional.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Desde la definición de Manuel Moix, entendemos por servicios sociales “en sentido amplio”:",
+      "options": [
+        "Todas aquellas formas de intervención colectiva en materia de sanidad, vivienda, educación, prestaciones económicas y servicios sociales.",
+        "Todos aquellos programas y servicios ideados para satisfacer las necesidades de colectivos más desfavorecidos o en situación de vulnerabilidad.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Ley de Servicios Sociales de la Comunidad de Madrid, la función principal del Sistema Público de Servicios Sociales es:",
+      "options": [
+        "Atender las necesidades sociales originadas por situaciones de vulnerabilidad, exclusión, desprotección, desamparo, dependencia, urgencia o emergencia social.",
+        "Asegurar a las personas el derecho a vivir dignamente durante todas las etapas de la vida.",
+        "Favorecer la integración social, la igualdad de oportunidades, la autonomía personal y la convivencia familiar."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la definición correcta en relación al concepto de sistema público de servicios sociales que se recoge en la Ley 12/2.022:",
+      "options": [
+        "Red integrada de recursos, programas, prestaciones y equipamientos de atención social, de responsabilidad y control público, ejercidos por las Administraciones estatal, autonómica y local.",
+        "Red integrada de recursos, programas, prestaciones, subvenciones y equipamientos de atención social, de responsabilidad y control público, ejercidos por las Administraciones autonómica y local.",
+        "Red integrada de recursos, programas, prestaciones y equipamientos de atención social, de responsabilidad y control público, ejercidos por las Administraciones autonómica y local. Página - 7 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es un principio del Sistema Público de Servicios Sociales:",
+      "options": [
+        "La responsabilidad pública.",
+        "La desconcentración.",
+        "La universalidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No es un principio general reconocido en la actual Ley de Servicios Sociales:",
+      "options": [
+        "La eficacia y la eficiencia social.",
+        "La atención centrada en la familia.",
+        "La promoción de la iniciativa social y del voluntariado."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son principios metodológicos y transversales de los servicios sociales del Ayuntamiento de Madrid:",
+      "options": [
+        "El principio de igualdad entre mujeres y hombres.",
+        "La adecuación de recursos (técnicos, económicos y materiales) a las necesidades ciudadanas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Ayuntamiento de Madrid reconoce entre sus principios metodológicos y transversales la seguridad jurídica garantista para:",
+      "options": [
+        "Los ciudadanos.",
+        "Los profesionales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para Demetrio Casado, históricamente el objetivo principal de la acción social ha sido:",
+      "options": [
+        "La asistencia.",
+        "La prevención.",
+        "La accesibilidad social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Servicios Sociales deben estar concebidos y prestados de una forma integrada que refleje las necesidades multidimensionales, las capacidades y las preferencias de los usuarios. Se trata del criterio de:",
+      "options": [
+        "Servicios accesibles.",
+        "Servicios asequibles.",
+        "Servicios comprensivos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las personas que accedan al sistema público de servicios sociales contarán con un profesional de referencia:",
+      "options": [
+        "Que en el ámbito de la atención social primaria, será un/a trabajador/a social.",
+        "Que en el ámbito de la atención social especializada será un/a trabajador/a social.",
+        "Ambas opciones son correctas. Página - 8 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de los criterios de participación de las personas usuarias en el sistema público de servicios sociales, se deben favorecer mecanismos de participación:",
+      "options": [
+        "En el diseño de las políticas y servicios públicos.",
+        "En la implementación de las políticas y servicios públicos.",
+        "Además de las anteriores, en la evaluación de las políticas y servicios públicos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No sería una nota característica recogida en el ámbito de los Servicios Sociales:",
+      "options": [
+        "Son territorializados, cercanos, accesibles y próximos al ciudadano.",
+        "Son integrados, eficaces y eficientes, de gestión ágil y burocracia reducida.",
+        "Están orientados a garantizar el acceso a las personas y familias en situación de pobreza y/o vulnerabilidad social."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Ley de Servicios Sociales la intervención social se basa en los principios de:",
+      "options": [
+        "Enfoque familiar y participación.",
+        "Enfoque grupal y participación.",
+        "Enfoque comunitario y participación. Página - 9 - de 10"
+      ],
+      "correct": 2
+    }
+  ]
+}

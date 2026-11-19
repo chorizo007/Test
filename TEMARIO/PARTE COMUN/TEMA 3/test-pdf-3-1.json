@@ -1,0 +1,546 @@
+{
+  "title": "Tema 3 - Test del PDF: Tema III. Test . Organización política y administrativa del Ayuntamiento.",
+  "sourcePdf": "Tema III. Test . Organización política y administrativa del Ayuntamiento..pdf",
+  "questions": [
+    {
+      "q": "“Los Municipios son entidades básicas de la organización territorial del Estado y cauces inmediatos de participación ciudadana en los asuntos públicos, que institucionalizan y gestionan con autonomía los intereses propios de las correspondientes colectividades”. Esta definición está recogida en:",
+      "options": [
+        "El Estatuto de Autonomía.",
+        "La Ley Reguladora de las Bases de Régimen Local.",
+        "La Ley de Autonomía Local."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Qué Ley establece los elementos del Municipio?:",
+      "options": [
+        "La Constitución.",
+        "La Ley de Capitalidad.",
+        "La Ley Reguladora de las Bases de Régimen Local."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año se aprueba el ROGAM?:",
+      "options": [
+        "En el año 2.004.",
+        "En el año 2.014.",
+        "En el año 2.008."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Reglamento Orgánico del Gobierno y Administración del Ayuntamiento de Madrid regula diferentes órganos municipales. Señala cuál es incorrecto, ya que es regulado en un Reglamento Orgánico específico:",
+      "options": [
+        "El alcalde.",
+        "Los tenientes de alcalde.",
+        "El Pleno."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Gobierno y Administración de los municipios corresponde:",
+      "options": [
+        "Al Ayuntamiento.",
+        "Al Pleno.",
+        "A los vecinos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las competencias del Pleno podrán ser delegadas a favor:",
+      "options": [
+        "De los Consejos.",
+        "De los Comités.",
+        "De las Comisiones."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el Municipio de Madrid, los concejales tienen el tratamiento de:",
+      "options": [
+        "Señoría.",
+        "Excelentísimo.",
+        "Ilustrísimo. Página - 2 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los concejales pueden ejercer el derecho a la información a través de la modalidad de:",
+      "options": [
+        "En el ejercicio de responsabilidades de gobierno.",
+        "En el ejercicio de la condición de miembro de un órgano colegiado.",
+        "Además de las opciones anteriores, en el ejercicio de funciones de control y fiscalización."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los miembros de la Junta de Gobierno que no ostentan la condición de concejal pueden ejercer el derecho a la información con arreglo a las modalidades de (señala la opción incorrecta):",
+      "options": [
+        "En el ejercicio de responsabilidades de gobierno.",
+        "En el ejercicio de la condición de miembro de un órgano colegiado.",
+        "En el ejercicio de funciones de control y fiscalización."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el ejercicio de las funciones de control y fiscalización de los órganos de gobierno, los concejales pueden solicitar información que obre en los servicios municipales. La solicitud de acceso:",
+      "options": [
+        "Se entenderá estimada por silencio administrativo, en caso de que no se dicte resolución expresa denegatoria.",
+        "Se entenderá desestimada por silencio administrativo, en caso de que no se dicte resolución expresa.",
+        "No obra el silencio administrativo en este procedimiento."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El ejercicio del derecho a la información:",
+      "options": [
+        "No podrá implicar una lesión del principio de simplicidad administrativa.",
+        "No podrán formularse peticiones de información genéricas o indiscriminadas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las declaraciones sobre causas de posible incompatibilidad deberán ser llevadas a cabo por los concejales:",
+      "options": [
+        "Antes de la toma de posesión.",
+        "Pueden ser llevadas a cabo después de la toma de posesión.",
+        "La declaración sobre posibles incompatibilidades es voluntaria."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el Ayuntamiento de Madrid, para poder constituir y mantener un grupo municipal será necesario contar:",
+      "options": [
+        "Con un mínimo de dos concejales.",
+        "Con un mínimo de tres concejales.",
+        "Con un mínimo de cuatro concejales. Página - 3 - de 11"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Aquellos concejales que hubieran concurrido a las elecciones municipales en formaciones que no hayan alcanzado el mínimo de dos escaños para formar un grupo propio, pueden formar:",
+      "options": [
+        "El Grupo de Consenso.",
+        "El Grupo Mixto.",
+        "No pueden formar Grupo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El titular de la Secretaría General del Pleno tiene carácter:",
+      "options": [
+        "De órgano directivo.",
+        "De órgano superior.",
+        "De carácter técnico."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cómo se denomina el órgano deliberante y consultivo del Pleno Municipal?:",
+      "options": [
+        "Secretaría General del Pleno.",
+        "Junta de Portavoces.",
+        "Comisión Permanente."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los acuerdos de la Junta de Portavoces del Pleno se adoptan:",
+      "options": [
+        "Por mayoría absoluta.",
+        "Por mayoría simple.",
+        "Por voto ponderado."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Pleno celebrará sesión extraordinaria:",
+      "options": [
+        "Cuando así lo decida el Presidente.",
+        "Cuando lo solicite la tercera parte, al menos, del número legal de los miembros de la corporación.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las sesiones del Pleno son públicas, a excepción de:",
+      "options": [
+        "Aquellos asuntos que puedan afectar al derecho fundamental de los ciudadanos a los que se refiere el art. 18.1. de la Constitución.",
+        "Cuando se acuerde por mayoría absoluta.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Pleno Municipal se constituye con la asistencia de:",
+      "options": [
+        "Dos terceras partes del número legal de miembros del mismo.",
+        "Tres cuartas partes del número legal de miembros del mismo.",
+        "Un tercio del número legal de miembros del mismo. Página - 4 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el Pleno Municipal, la votación secreta se utilizará:",
+      "options": [
+        "Para la elección del alcalde.",
+        "En este caso la solicitud de votación secreta deberá ser acordada por mayoría absoluta.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las intervenciones por alusiones de los concejales no podrán exceder de un tiempo:",
+      "options": [
+        "Superior a cinco minutos.",
+        "Superior a cuatro minutos.",
+        "Superior a tres minutos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los proyectos de acuerdo del alcalde y del resto del equipo de gobierno reciben el nombre:",
+      "options": [
+        "De propuesta.",
+        "De proposición.",
+        "De proyecto."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los proyectos de acuerdo de los demás concejales y de los grupos políticos que no están en el gobierno y de la iniciativa popular reciben el nombre:",
+      "options": [
+        "De propuesta.",
+        "De proposición.",
+        "De proyecto."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Una propuesta de modificación de una propuesta, de una proposición o de una moción se denomina:",
+      "options": [
+        "Modificación.",
+        "Cambio.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las enmiendas pueden ser:",
+      "options": [
+        "De supresión o de modificación.",
+        "De adición o transaccionales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los concejales con responsabilidades de gobierno y los miembros de la Junta de Gobierno Local que no ostenten la condición de concejal comparecerán ante el Pleno para informar sobre un asunto determinado de su competencia (señala la opción incorrecta):",
+      "options": [
+        "A petición propia.",
+        "A iniciativa de un grupo político.",
+        "A iniciativa de la mayoría simple de los concejales. Página - 5 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Debate sobre el estado de la ciudad se celebrará con carácter anual:",
+      "options": [
+        "Durante el primer semestre.",
+        "Durante el segundo semestre.",
+        "No tiene carácter anual, se celebra en el primer y en el último año de cada ciclo de gobierno."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La iniciativa para la aprobación de la legislación municipal corresponde a:",
+      "options": [
+        "La Junta de Gobierno Local.",
+        "La Junta de Gobierno Local, los concejales y la iniciativa popular.",
+        "Todas las opciones anteriores son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Comisiones Permanentes celebrarán sesiones ordinarias con una periodicidad:",
+      "options": [
+        "Semanal.",
+        "Quincenal.",
+        "Mensual."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Tienen carácter de permanente en el Municipio de Madrid (señala la opción incorrecta):",
+      "options": [
+        "La Comisión Especial de Cuentas.",
+        "La Comisión de Vigilancia de la Contratación.",
+        "La Comisión de Tutela del Menor."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Al inicio de cada mandato:",
+      "options": [
+        "El Alcalde acordará la creación de las Comisiones Permanentes.",
+        "El Pleno acordará la creación de las Comisiones Permanentes.",
+        "La Junta de Gobierno acordará la creación de las Comisiones Permanentes."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El objetivo de la Comisión de Vigilancia de la Contratación es garantizar los principios de (señala la opción incorrecta):",
+      "options": [
+        "Publicidad y libre concurrencia.",
+        "Objetividad y transparencia.",
+        "Justicia y calidad en la contratación pública."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El órgano competente para recibir y tramitar las sugerencias y reclamaciones relativas a los servicios prestados por el Ayuntamiento de Madrid, presentadas por los ciudadanos, es:",
+      "options": [
+        "La Oficina de Información y Atención al Ciudadano.",
+        "La Comisión Especial de Sugerencias y Reclamaciones.",
+        "Ambas opciones son correctas. Página - 6 - de 11"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las Comisiones de Investigación podrán ser creadas a propuesta:",
+      "options": [
+        "De la Alcaldía o de la Junta de Gobierno Local.",
+        "De un grupo municipal.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué Título del ROGAM se regula la figura del Alcalde?:",
+      "options": [
+        "En el Título I.",
+        "En el Título II.",
+        "En el ROGAM no se regula la figura del Alcalde."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El alcalde podrá renunciar a su cargo. En ese caso:",
+      "options": [
+        "Pierde la condición de concejal.",
+        "No pierde la condición de concejal.",
+        "El alcalde no puede renunciar a su cargo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los bandos del alcalde pueden ser:",
+      "options": [
+        "Recordatorios de una obligación o deber contenidos en las disposiciones de carácter general.",
+        "De adopción de medidas que excepciones, singular y temporalmente, la aplicación de las normas por razones de extraordinaria urgencia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El alcalde podrá dirigir la actividad de los órganos y organismos que integran la Administración Municipal, mediante:",
+      "options": [
+        "Decretos.",
+        "Instrucciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las decisiones que adopte la Junta de Gobierno de la Ciudad de Madrid revestirá la forma de:",
+      "options": [
+        "Decretos.",
+        "Resoluciones.",
+        "Acuerdos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se rigen por su propio Reglamento en el Ayuntamiento de Madrid (señala la opción incorrecta):",
+      "options": [
+        "El Alcalde.",
+        "El Pleno.",
+        "Los Distritos. Página - 7 - de 11"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según se afirma en el ROGAM, en sus relaciones con los ciudadanos, el Ayuntamiento de Madrid actúa de conformidad con los principios de:",
+      "options": [
+        "Eficacia, descentralización funcional, desconcentración, coordinación y servicio al ciudadano.",
+        "Información, colaboración, coordinación y respeto.",
+        "Transparencia y participación."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala la opción incorrecta en relación a la organización administrativa del Ayuntamiento de Madrid:",
+      "options": [
+        "Los órganos centrales ejercen sus competencias sobre todo el territorio del municipio de Madrid.",
+        "Los órganos territoriales ejercen sus competencias exclusivamente en el ámbito del distrito.",
+        "Los organismos públicos dependen de los órganos territoriales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son órganos directivos del Ayuntamiento de Madrid (señala la opción incorrecta);",
+      "options": [
+        "Los concejales-presidentes.",
+        "Los coordinadores generales y los directores generales.",
+        "El interventor general municipal y el titular del órgano de gestión tributaria."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el ámbito de los Distritos, son órganos directivos:",
+      "options": [
+        "Los concejales-presidentes.",
+        "Los gerentes de Distrito.",
+        "Los coordinadores de Distrito."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala la opción correcta:",
+      "options": [
+        "A los órganos superiores les corresponde ejecutar las decisiones políticas adoptadas.",
+        "A los órganos directivos les corresponde la dirección, planificación y coordinación política.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Pleno del Ayuntamiento de Madrid está formado por:",
+      "options": [
+        "El alcalde y la Junta de Gobierno.",
+        "Es el órgano de máxima representación política de los ciudadanos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Serán aprobados como reglamentos de naturaleza orgánica:",
+      "options": [
+        "La regulación de las prestaciones económicas municipales.",
+        "La regulación de las licencias municipales.",
+        "La regulación del Consejo Social de la ciudad. Página - 8 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Queda adscrito al Pleno del Ayuntamiento:",
+      "options": [
+        "La Oficina Municipal contra el Fraude y la Corrupción.",
+        "La Oficina Municipal de Sugerencias y Reclamaciones.",
+        "Además de las anteriores, la Oficina Municipal de gestión tributaria."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Concejales del Ayuntamiento de Madrid:",
+      "options": [
+        "Tienen el derecho y deber de asistir, con voz, pero sin voto.",
+        "Tienen el derecho de asistir con voz y voto.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los concejales están sujetos responsabilidad penal y civil. Estas responsabilidades:",
+      "options": [
+        "Se exigirán ante los tribunales competentes y se tramitarán por el procedimiento ordinario.",
+        "Se exigirán ante el Tribunal Superior de Justicia de Madrid.",
+        "Se exigirán ante las salas correspondientes del Tribunal Supremo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Registro de Intereses en el que tienen que constar las declaraciones de los concejales está constituido por:",
+      "options": [
+        "El Registro de causas de posible incompatibilidad y de actividades.",
+        "El Registro de bienes patrimoniales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los concejales que hubieran concurrido a las elecciones en formaciones que no hubieran alcanzado el mínimo de dos escaños para formar grupo propio, constituyen:",
+      "options": [
+        "El Grupo Mixto.",
+        "El Grupo Único.",
+        "El Grupo Particular."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Si un concejal abandona la formación electoral por la que fue elegido:",
+      "options": [
+        "Pierden la condición de concejal.",
+        "Pasan a formar parte del Grupo Mixto.",
+        "Son considerados miembros no adscritos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para garantizar el adecuado desarrollo de sus funciones, los grupos municipales dispondrán:",
+      "options": [
+        "De locales adecuados.",
+        "De personal administrativo.",
+        "Además de las anteriores, del soporte técnico necesario. Página - 9 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La presidencia del Pleno, según se recoge en el ROGAM:",
+      "options": [
+        "Le corresponde exclusivamente al Alcalde.",
+        "Le corresponde a uno de los concejales.",
+        "Le corresponde al Alcalde, quien podrá delegarla, cuando lo estime oportuno, en uno de los concejales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La función de fe pública respecto de las Actuaciones del Pleno y de sus Comisiones:",
+      "options": [
+        "Le corresponde al Alcalde.",
+        "Le corresponde al Presidente del Pleno.",
+        "Le corresponde al Secretario General del Pleno."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Junta de Portavoces del Pleno es (señala la opción incorrecta):",
+      "options": [
+        "Un órgano decisorio.",
+        "Un órgano deliberante.",
+        "Un órgano consultivo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El orden del día del Pleno municipal es fijado:",
+      "options": [
+        "Por el Presidente del Pleno.",
+        "Por la Junta de Portavoces.",
+        "Por el Secretario General del Pleno."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala el orden correcto de la estructura de las sesiones ordinarias del Pleno:",
+      "options": [
+        "Aprobación del acta de la sesión anterior / parte de información, impulso y control / parte resolutiva / declaraciones institucionales / mociones de urgencia.",
+        "Aprobación del acta de la sesión anterior / declaraciones institucionales / parte de información, impulso y control / parte resolutiva / mociones de urgencia.",
+        "Aprobación del acta de la sesión anterior / parte resolutiva / parte de información, impulso y control / declaraciones institucionales / mociones de urgencia. Página - 10 - de 11"
+      ],
+      "correct": 2
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "title": "Tema 26 - Test del PDF: Tema 26. Test . Participacion ciudadana.",
+  "sourcePdf": "Tema 26. Test . Participacion ciudadana..pdf",
+  "questions": [
+    {
+      "q": "¿En qué año se aprueba en el Ayuntamiento de Madrid el Reglamento Orgánico de Participación Ciudadana?:",
+      "options": [
+        "En el año 2.002.",
+        "En el año 2.003.",
+        "En el año 2.004."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El ámbito subjetivo de aplicación del Reglamento Orgánico de Participación Ciudadana incluye:",
+      "options": [
+        "Ciudadanos, vecinos y entidades y colectivos ciudadanos.",
+        "Ciudadanos, vecinos, entidades ciudadanas y empresas de servicios.",
+        "Ciudadanos y administraciones públicas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las peticiones relacionadas con el derecho de información deben ser contestadas:",
+      "options": [
+        "En el plazo máximo de 30 días.",
+        "En el plazo máximo de 45 días.",
+        "En el plazo máximo de 60 días."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A los efectos de evaluación de los Servicios Públicos Municipales, el Ayuntamiento de Madrid creará:",
+      "options": [
+        "El Observatorio de los Servicios Públicos Municipales.",
+        "El Observatorio de la Gestión Municipal.",
+        "El Observatorio de la Calidad Municipal."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las Oficinas de Información y Atención al Ciudadano admitirán denuncias y reclamaciones:",
+      "options": [
+        "Que se presenten presencialmente.",
+        "Que se presenten por escrito.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al derecho de petición recogido en la normativa madrileña, podemos señalar que:",
+      "options": [
+        "Son sus titulares toda persona –física o jurídica- domiciliada en Madrid.",
+        "El objeto de este derecho es cualquier asunto o materia de competencia municipal.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los vecinos de la ciudad de Madrid tiene derecho a participar en la gestión de los asuntos públicos de competencia municipal:",
+      "options": [
+        "Directamente.",
+        "A través de los partidos políticos y de los sindicatos.",
+        "Ambas opciones son correctas. Página - 2 - de 8"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Pueden efectuar exposiciones ante el Pleno del Distrito, las entidades y colectivos ciudadanos",
+      "options": [
+        "Inscritas en el Registro de Entidades y Colectivos Ciudadanos declaradas de utilidad pública municipal.",
+        "Las asociaciones con domicilio social y ámbito de actuación en la Comunidad de Madrid",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La iniciativa normativa popular debe ir suscrita:",
+      "options": [
+        "Al menos por el 5% de los vecinos del municipio.",
+        "Al menos por el 10% de los vecinos del municipio.",
+        "Al menos por el 15% de los vecinos del municipio."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Audiencia Pública, en asuntos que afecten a toda la ciudad, debe ser convocada:",
+      "options": [
+        "Por el Alcalde.",
+        "Por la Junta de Gobierno.",
+        "Por el Pleno."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para la defensa de los derechos de los vecinos ante la Administración Municipal, el Ayuntamiento de Madrid creará:",
+      "options": [
+        "La Comisión Especial de Sugerencias y Reclamaciones.",
+        "La Comisión Especial de Consultas Ciudadanas.",
+        "La Comisión Especial de Derechos de los Vecinos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es una categoría recogida en el Censo Municipal de Entidades y Colectivos Ciudadanos:",
+      "options": [
+        "Las entidades con ánimo de lucro.",
+        "Las Asociaciones y Federaciones.",
+        "Las Confederaciones o Uniones de Asociaciones de base."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las entidades que soliciten la inscripción en el Censo de Entidades y Colectivos Ciudadanos deben:",
+      "options": [
+        "Tener su sede en la Comunidad de Madrid.",
+        "Que vengan realizando programas y actividades que redunden en beneficio de los ciudadanos de Madrid.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La resolución de los expedientes de inscripción en el Censo de Entidades y Colectivos Ciudadanos debe resolverse:",
+      "options": [
+        "En el plazo de un mes.",
+        "En el plazo de dos meses.",
+        "En el plazo de tres meses. Página - 3 - de 8"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al fomento del asociacionismo, el Ayuntamiento de Madrid (señala la opción incorrecta):",
+      "options": [
+        "Creará asociaciones.",
+        "Desarrollará programas de formación y capacitación.",
+        "Aportará recursos para la realización de actividades."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las entidades inscritas en el Censo de Entidades y Colectivos Ciudadanos podrán ser declaradas de utilidad pública municipal, cuando (señala la opción incorrecta):",
+      "options": [
+        "Aseguren que las retribuciones de los miembros de los órganos de representación de la entidad no se hacen con cargo a fondos públicos o subvenciones.",
+        "Tengan carácter similar o igual respecto a las competencias municipales.",
+        "Persigan fines de interés general."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las subvenciones que conceda el Ayuntamiento se otorgarán de acuerdo con los principios de:",
+      "options": [
+        "Solidaridad y concurrencia.",
+        "Objetividad, concurrencia y publicidad.",
+        "Subjetividad y publicidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los tablones municipales son de libre acceso:",
+      "options": [
+        "A los interesados en los procedimientos administrativos municipales.",
+        "A las entidades ciudadanas inscritas en el Registro.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Como medida de fortalecimiento del tejido asociativo, el Ayuntamiento facilitará la gestión por las entidades ciudadanas de utilidad pública de servicios y equipamientos municipales:",
+      "options": [
+        "De carácter social, sanitario y educativo.",
+        "De carácter social, cultural y educativo.",
+        "De carácter social, cultural y deportivo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son órganos de participación ciudadana del Ayuntamiento de Madrid:",
+      "options": [
+        "Los Consejos Territoriales de los Distritos.",
+        "Los Consejos Territoriales de los Distritos y los Consejos Sectoriales.",
+        "Los Consejos de Proximidad de los Distritos, los Consejos Sectoriales y el Consejo Director de la Ciudad 1. 1 En el documento del R.O. de Participación ciudadana se sigue haciendo referencia a los Foros Locales de los Distritos (como aparece al principio del apartado 1.4., pág. 18). Los Foros Locales ya no existen, han sido sustituidos por los Consejos de Proximidad de los Distritos (pág. 21 y ss.). Página - 4 - de 8"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En los organismos públicos del Ayuntamiento de Madrid se podrán constituir órganos de asesoramiento y participación llamados:",
+      "options": [
+        "Consejos Asesores.",
+        "Consejos Sectoriales.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Consejos Sectoriales se reunirán ordinariamente:",
+      "options": [
+        "Una vez al mes.",
+        "Una vez cada dos meses.",
+        "Una vez cada tres meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Con el objetivo de ofrecer un espacio para el pensamiento estratégico para la gestión de los asuntos públicos de la ciudad, se va a crear: 2",
+      "options": [
+        "El Consejo Social de la Ciudad.",
+        "El Consejo Rector de la Ciudad.",
+        "El Consejo Decisorio de la Ciudad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Actualmente las competencias en materia de participación ciudadana son asumidas desde:",
+      "options": [
+        "El Área de Gobierno de Participación Vecinal, Transparencia y Desarrollo Comunitario.",
+        "El Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias.",
+        "El Área de Gobierno de Participación Ciudadana, Transparencia y Gobierno Abierto."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro del actual Consejo Social de la Ciudad son competencias:",
+      "options": [
+        "El desarrollo de la normativa de la ciudad de Madrid.",
+        "El desarrollo del pensamiento estratégico que oriente la gestión de los principales temas de la ciudad de Madrid.",
+        "El desarrollo de la planificación operativa de la ciudad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Ayuntamiento de Madrid adoptará la puesta en marcha de buenas prácticas locales en relación a:",
+      "options": [
+        "Los Planes Estratégicos de la Ciudad y los Planes Integrales.",
+        "La ejecución de la Agenda 21.",
+        "Ambas opciones son correctas. 2 El Consejo Director se llama en la actualidad “Consejo Social de la Ciudad” (así se recoge en el esquema). Página - 5 - de 8"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se podrá recabar la opinión de los vecinos de un distrito, un barrio o de toda la ciudad mediante:",
+      "options": [
+        "Quejas, sugerencias y reclamaciones.",
+        "Consultas concretas, estudios, sondeos de opinión.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las entidades y colectivos ciudadanos podrán solicitar la inclusión en el orden del día de la Junta Municipal del Distrito de:",
+      "options": [
+        "Propuestas.",
+        "Proyectos.",
+        "Proposiciones."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las entidades y colectivos ciudadanos declarados de interés público municipal deben renovar esta mención:",
+      "options": [
+        "Cada año.",
+        "Cada dos años.",
+        "Cada tres años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Ayuntamiento puede recabar, a través de consultas concretas, encuestas o sondeos la opinión:",
+      "options": [
+        "De los vecinos de barrios y Distritos.",
+        "De los vecinos de toda la ciudad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se desarrollarán campañas informativas y formativas especialmente dirigidas a (señala la opción incorrecta):",
+      "options": [
+        "La infancia y la adolescencia.",
+        "Las personas mayores.",
+        "Los comerciantes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Consejo Social de la Ciudad emite informes, estudios y propuestas en materia de (señala la opción incorrecta):",
+      "options": [
+        "Normativa municipal.",
+        "Planificación estratégica de la ciudad.",
+        "Grandes proyectos urbanos. Página - 6 - de 8"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Consejos de Proximidad de los Distritos se pueden definir como (señala la opción incorrecta):",
+      "options": [
+        "Órganos de información y participación ciudadana presencial y deliberativa en el ámbito territorial del Distrito.",
+        "Se configuran como espacios con capacidad para la adopción de acuerdos de iniciativas y propuestas.",
+        "Proponer iniciativas relacionadas con la acción municipal en la totalidad del Municipio de Madrid."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Consejos de Proximidad de los Distritos impulsan la participación ciudadana en los asuntos del Distrito, fomentando la implicación activa (señala la opción incorrecta):",
+      "options": [
+        "De la ciudadanía.",
+        "De las empresas.",
+        "De las entidades con ánimo de lucro."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No son principios de actuación de los Consejos de Proximidad de los Distritos:",
+      "options": [
+        "La inclusión.",
+        "La promoción del consenso.",
+        "La discriminación positiva."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La presidencia de los Consejos de Proximidad de los Distritos es asumida por:",
+      "options": [
+        "El Concejal Presidente de la Junta del Distrito.",
+        "El coordinador del Distrito.",
+        "Un representante de la FRAVM."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los acuerdos en el Consejos de Proximidad de los Distritos podrán ser elevados:",
+      "options": [
+        "A la Junta de Gobierno.",
+        "A la Alcaldía.",
+        "A la Junta Municipal de Distrito."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Consejos de Proximidad de los Distritos buscan permitir la participación del mayor número de personas, en función del principio de:",
+      "options": [
+        "Participación.",
+        "Inclusión.",
+        "Proximidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Ayuntamiento de Madrid promoverá la elaboración de:",
+      "options": [
+        "Un Código Ético de los Consejos de Proximidad de los Distritos.",
+        "Un Código Ético de los Consejos Sectoriales.",
+        "Un Código Ético de las entidades y colectivos ciudadanos. Página - 7 - de 8"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son requisitos específicos para la inscripción de los colectivos en el Censo:",
+      "options": [
+        "Que el colectivo esté conformado por 10 o más personas.",
+        "Que el colectivo esté formado por 8 o más personas.",
+        "Que el colectivo esté formado por 3 o más personas."
+      ],
+      "correct": 2
+    }
+  ]
+}

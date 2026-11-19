@@ -1,0 +1,402 @@
+{
+  "title": "Tema 6 - Test del PDF: Tema VI. Test . Distrtitos.",
+  "sourcePdf": "Tema VI. Test . Distrtitos..pdf",
+  "questions": [
+    {
+      "q": "En relación a los Distritos, una de las siguientes opciones es incorrecta:",
+      "options": [
+        "Son órganos de gestión descentralizada.",
+        "Su objetivo es el impulso de la participación ciudadana en la gestión de los asuntos públicos.",
+        "Representan los intereses de los diversos barrios del municipio."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En cuántos distritos se divide el término municipal de Madrid?:",
+      "options": [
+        "En 21 distritos.",
+        "En 20 distritos.",
+        "En 19 distritos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Corresponde al Alcalde:",
+      "options": [
+        "Alterar la división del término municipal en Distritos.",
+        "Acordar la división de los barrios dentro de los Distritos.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Uno de los siguientes es órgano de los Distritos:",
+      "options": [
+        "El concejal-presidente.",
+        "El consejero de gobierno.",
+        "El gerente."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cómo se denomina el órgano colegiado de representación político-vecinal dentro del Distrito?:",
+      "options": [
+        "Junta Municipal del Distrito.",
+        "Concejal-Presidente del Distrito.",
+        "Gerente del Distrito."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Quién nombra y separa al concejal-presidente del Distrito?:",
+      "options": [
+        "El Pleno municipal.",
+        "La Junta de Gobierno Local.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el Reglamento Orgánico correspondiente, los recursos presupuestarios de los Distritos:",
+      "options": [
+        "No pueden ser en ningún caso inferiores al 15% del presupuesto municipal.",
+        "No pueden ser en ningún caso inferiores al 13% del presupuesto municipal.",
+        "No pueden ser en ningún caso inferiores al 11% del presupuesto municipal. Página - 2 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Quién determina el número de miembros de la Junta Municipal de Distrito?:",
+      "options": [
+        "El Alcalde.",
+        "La Junta de Gobierno Local.",
+        "El Pleno del Ayuntamiento."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Junta Municipal de Distrito se constituye válidamente con:",
+      "options": [
+        "La asistencia de la mayoría simple del número legal de miembros.",
+        "La asistencia de la mayoría absoluta del número legal de miembros.",
+        "La asistencia de 1/3 del número legal de miembros."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las sesiones extraordinarias de la Junta Municipal de Distrito se celebran:",
+      "options": [
+        "Cuando lo decide el Coordinador del Distrito.",
+        "Cuando lo solicita la cuarta parte, al menos, del número legal de miembros.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La convocatoria y el orden del día de las sesiones de la JMD se tiene que exponer en el tablón de anuncios del Distrito:",
+      "options": [
+        "Al menos con quince días hábiles de antelación respecto a la sesión.",
+        "Al menos con siete días hábiles de antelación respecto a la sesión.",
+        "Al menos con dos días hábiles de antelación respecto a la sesión."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Quién fija el orden del día de la sesión de la Junta Municipal de Distrito?:",
+      "options": [
+        "El Alcalde.",
+        "El concejal-presidente del Distrito.",
+        "El coordinador del Distrito."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los proyectos de acuerdo del concejal-presidente, se denominan:",
+      "options": [
+        "Decretos.",
+        "Proyectos de Ley.",
+        "Propuestas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las proposiciones son proyectos de acuerdo de:",
+      "options": [
+        "Las Asociaciones.",
+        "El Foro Local.",
+        "Ambas opciones son correctas. Página - 3 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El debate sobre el estado del Distrito, se celebra:",
+      "options": [
+        "En el primer mes del año.",
+        "En el primer trimestre del año.",
+        "En el primer semestre del año."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El principio por el cual se pretende que las sesiones de la Junta Municipal de Distrito finalicen el mismo día que comienzan, se denomina:",
+      "options": [
+        "Principio de economía del acto.",
+        "Principio de unidad del acto.",
+        "Principio de globalidad del acto."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las resoluciones administrativas de la Junta Municipal de Distrito, revisten la forma de:",
+      "options": [
+        "Ordenanza.",
+        "Bando.",
+        "Acuerdo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Quién preside la Junta de Portavoces del Distrito?:",
+      "options": [
+        "El concejal-presidente.",
+        "El gerente.",
+        "El coordinador general."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los acuerdos en la Junta de Portavoces en la Junta Municipal de Distrito, se adoptan:",
+      "options": [
+        "Por mayoría simple.",
+        "Por mayoría absoluta.",
+        "Por voto ponderado."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Quién nombra y separa al concejal-presidente?:",
+      "options": [
+        "El alcalde.",
+        "El Pleno.",
+        "La Junta de Gobierno Local."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las resoluciones administrativas del concejal-presidente, revisten la forma de:",
+      "options": [
+        "Decreto.",
+        "Bando.",
+        "Ambas opciones son correctas. Página - 4 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La dirección y coordinación de los servicios de la competencia del Distrito, corresponde a:",
+      "options": [
+        "El concejal-presidente.",
+        "El coordinador del distrito.",
+        "El titular del Área de Gobierno correspondiente."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Quién nombra y cesa al coordinador del Distrito?:",
+      "options": [
+        "El concejal-presidente.",
+        "El Alcalde.",
+        "La Junta de Gobierno Local."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las decisiones administrativas de los coordinadores de distrito, revisten la forma de:",
+      "options": [
+        "Decreto.",
+        "Resolución.",
+        "Acuerdo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Quién hace la propuesta de los vocales vecinos al Alcalde para su nombramiento?:",
+      "options": [
+        "Las entidades vecinales del Distrito.",
+        "El concejal-presidente.",
+        "Los grupos políticos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los vocales vecinos inscribirán declaraciones (una de las opciones no es correcta):",
+      "options": [
+        "En el Registro de causas de posible incompatibilidad y actividades.",
+        "En el Registro de Entidades Vecinales del Distrito.",
+        "En el Registro de Bienes Patrimoniales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La cuantía y periodicidad de la asignación económica de los vocales vecinos es determinada:",
+      "options": [
+        "Anualmente por la Junta Municipal del Distrito.",
+        "Anualmente por el Pleno del Ayuntamiento.",
+        "Ninguna de las opciones es correcta, ya que los vocales vecinos no perciben ningún tipo de asignación económica. Página - 5 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para que una Asociación pueda efectuar exposiciones ante la Junta Municipal de Distrito:",
+      "options": [
+        "Debe ser propuesta por algún partido político.",
+        "Debe tener su ámbito de actuación en el Distrito.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación al Foro Local del Distrito, podemos afirmar que:",
+      "options": [
+        "Su presidencia corresponde al Gerente del Distrito.",
+        "Se reunirá al menos una vez al semestre.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Coordinador del Distrito:",
+      "options": [
+        "Podrá asistir a las sesiones de la JMD, pero no intervenir en las mismas.",
+        "Podrá asistir a las sesiones de la JMD e intervenir en las mismas libremente.",
+        "Podrá asistir a las sesiones de la JMD y podrá intervenir en las mismas a requerimiento del Concejal- Presidente."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las sesiones de las JMD tienen dos sesiones, que se denominan:",
+      "options": [
+        "Parte resolutiva.",
+        "Parte de información, impulso y control.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la parte de información, impulso y control de las JMD no se podrán presentar:",
+      "options": [
+        "Comparecencias.",
+        "Preguntas.",
+        "Proposiciones."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la parte resolutiva de las JMD no se podrán presentar:",
+      "options": [
+        "Interpelaciones.",
+        "Propuestas.",
+        "Mociones."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuántas iniciativas puede plantear cada grupo político en las sesiones de la JMD?:",
+      "options": [
+        "Ocho.",
+        "Seis.",
+        "No se fija ningún límite. Página - 6 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Es competencia del Concejal-Presidente:",
+      "options": [
+        "Ejercer la representación, dirección, gestión e inspección del Distrito.",
+        "La dirección, planificación y coordinación de los servicios administrativos del Distrito cuya jefatura inmediata ostenta.",
+        "La dirección, coordinación y seguimiento de la actividad de los departamentos, unidades y negociados de la Oficina Municipal del Distrito."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Es competencia del Coordinador del Distrito:",
+      "options": [
+        "Ejercer la representación, dirección, gestión e inspección del Distrito.",
+        "La dirección, planificación y coordinación de los servicios administrativos del Distrito cuya jefatura inmediata ostenta.",
+        "La dirección, coordinación y seguimiento de la actividad de los departamentos, unidades y negociados de la Oficina Municipal del Distrito. Página - 7 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Es competencia del Secretario del Distrito:",
+      "options": [
+        "Ejercer la representación, dirección, gestión e inspección del Distrito.",
+        "La dirección, planificación y coordinación de los servicios administrativos del Distrito cuya jefatura inmediata ostenta.",
+        "La dirección, coordinación y seguimiento de la actividad de los departamentos, unidades y negociados de la Oficina Municipal del Distrito."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La evaluación de los servicios del Distrito corresponde:",
+      "options": [
+        "Al Concejal Presidente.",
+        "Al Coordinador.",
+        "Al Secretario."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Corresponde al Coordinador del Distrito:",
+      "options": [
+        "La elaboración, seguimiento y control del presupuesto anual que se le asigne.",
+        "La fiscalización y control de las actuaciones de la gestión económica del Distrito.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Corresponde al Interventor Delegado:",
+      "options": [
+        "La elaboración, seguimiento y control del presupuesto anual que se le asigne.",
+        "La fiscalización y control de las actuaciones de la gestión económica del Distrito.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El órgano de participación ciudadana podrá solicitar la inclusión en el orden del día de la Junta Municipal:",
+      "options": [
+        "De un máximo de tres iniciativas.",
+        "De un máximo de cuatro iniciativas.",
+        "De un máximo de seis iniciativas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son cauce de participación de la población en la gestión de los asuntos municipales que afectan a los distritos:",
+      "options": [
+        "Los concejales presidentes.",
+        "Los vocales vecinos.",
+        "Ambas opciones son correctas. Página - 8 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La coordinación de las Juntas Municipales de Distrito entre sí se ejerce:",
+      "options": [
+        "Por la Junta de Gobierno.",
+        "Por el Alcalde.",
+        "Por el titular del Área que determine el Alcalde."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son competencias de los Distritos (señala la opción incorrecta):",
+      "options": [
+        "Cementerios.",
+        "Servicios sociales.",
+        "Limpieza viaria. Página - 9 - de 10"
+      ],
+      "correct": 0
+    }
+  ]
+}

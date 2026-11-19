@@ -1,0 +1,556 @@
+{
+  "title": "Tema 24 - Test del PDF: Tema 24. Test . Decreto dependencia CM.",
+  "sourcePdf": "Tema 24. Test . Decreto dependencia CM..pdf",
+  "questions": [
+    {
+      "q": "¿En qué año se crea en la Comunidad de Madrid la primera Dirección General que iba a tener como misión coordinar las políticas en materia de dependencia?:",
+      "options": [
+        "En el año 2.003.",
+        "En el año 2.006.",
+        "En el año 2.008.",
+        "En el año 2.009."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Mediante que norma se regula en la Comunidad de Madrid el procedimiento para el reconocimiento de la situación de dependencia:",
+      "options": [
+        "Mediante el Decreto 63/2.006.",
+        "Mediante el Real Decreto 63/2.006.",
+        "Mediante el Decreto 54/2.015.",
+        "Mediante el Real Decreto 54/2.015."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es objeto del Decreto 54/2.015:",
+      "options": [
+        "Regular el procedimiento aplicable en la Comunidad de Madrid para el procedimiento para el reconocimiento de la situación de dependencia y el derecho a las prestaciones del Sistema para la Autonomía y Atención a la Dependencia.",
+        "Desarrollar la regulación de los requisitos y condiciones para ser beneficiario de los servicios y prestaciones contempladas en la Ley 39/2.006, así como el régimen de incompatibilidades entre servicios y prestaciones.",
+        "Regular la determinación de la capacidad económica personal del beneficiario, así como la participación del mismo en la financiación de los servicios del Sistema para la Autonomía y Atención a la Dependencia en la Comunidad de Madrid.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "No podemos considerar dentro de los “servicios de promoción de la autonomía personal” a:",
+      "options": [
+        "Los servicios de prevención de las situaciones de dependencia.",
+        "Los servicios de atención temprana.",
+        "Los servicios de apoyos personales y cuidados en alojamientos especiales.",
+        "Los servicios de habilitación y terapia ocupacional. Página - 2 - de 13"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de los servicios de promoción de la autonomía personal vamos a encontrar los servicios de habilitación psicosocial, que están orientados a:",
+      "options": [
+        "Personas con enfermedad mental.",
+        "Personas con discapacidad intelectual.",
+        "Personas con discapacidad sensorial.",
+        "Son correctas las opciones a y b."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Dentro de los Servicios de Atención Diurna no vamos a encontrar:",
+      "options": [
+        "Centros de atención diurna para personas mayores.",
+        "Centros de atención diurna para menores de 65 años.",
+        "Centros de atención diurna de atención especializada.",
+        "Centros de atención diurna de media estancia."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La red de servicios para la promoción de la autonomía personal y la atención a la dependencia de la Comunidad de Madrid, está formada por:",
+      "options": [
+        "Los centros públicos de la Comunidad de Madrid.",
+        "Los centros públicos de las Entidades Locales.",
+        "Los centros de referencia estatal para la promoción de la autonomía personal y para la atención y cuidado de situaciones de dependencia.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "¿Qué condiciones deben reunir los centros privados para estar dentro de la red de servicios para la promoción de la autonomía personal y la atención a la dependencia de la Comunidad de Madrid?:",
+      "options": [
+        "Estar debidamente acreditados.",
+        "Ser objeto de concertación.",
+        "Ser objeto de subvenciones.",
+        "Son correctas las opciones a y b."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "En relación a la prestación económica vinculada al servicio, no es correcto que:",
+      "options": [
+        "Siempre tiene carácter familiar.",
+        "Tiene como finalidad contribuir a la financiación del coste de un servicio.",
+        "Este servicio podrá ser prestado por un centro o entidad privada, cuando no sea posible el acceso a un servicio público o concertado.",
+        "El centro o servicio deberá estar debidamente acreditado por la Comunidad de Madrid. Página - 3 - de 13"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La prestación económica de asistencia personal:",
+      "options": [
+        "Tiene como finalidad la promoción de la autonomía de las personas en situación de dependencia.",
+        "Se presta a personas que tienen grado III de dependencia.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las personas en Grado I, podrán ser beneficiarias de los mismos servicios y prestaciones previstos para los Grados I y II:",
+      "options": [
+        "Sin ninguna excepción.",
+        "Salvo la atención residencial.",
+        "Salvo la prestación económica de asistencia personal.",
+        "Son correctas las opciones b y c."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El orden de prelación en el acceso a los servicios o prestaciones es:",
+      "options": [
+        "Fecha de entrada en el registro de la solicitud, menor capacidad económica y grado de dependencia.",
+        "Grado de dependencia, fecha de entrada en el registro de la solicitud y menor capacidad económica.",
+        "Grado de dependencia, menor capacidad económica y fecha de entrada en el registro de la solicitud.",
+        "Menor capacidad económica, grado de dependencia y fecha de entrada en el registro de la solicitud."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El servicio de teleasistencia y los servicios de prevención son compatibles con todos los servicios y prestaciones, excepto:",
+      "options": [
+        "Con el servicio de atención residencial.",
+        "Con la prestación económica vinculada a dichos servicios.",
+        "Son correctas las opciones a y b.",
+        "Son falas las opciones a y b."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El servicio de ayuda a domicilio intensivo es incompatible con todos los servicios y prestaciones, salvo:",
+      "options": [
+        "Con los servicios de teleasistencia y de promoción.",
+        "Con los servicios de teleasistencia y de prevención.",
+        "Con los servicios de prevención y de promoción.",
+        "Ninguna de las opciones anteriores es correcta. Página - 4 - de 13"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El servicio de atención diurna/nocturna es compatible con servicio de ayuda a domicilio no intensivo:",
+      "options": [
+        "En todos los grados.",
+        "En el grado I y II.",
+        "En el grado II y III.",
+        "En el grado III."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El servicio de atención residencial es incompatible:",
+      "options": [
+        "Con todos los servicios y prestaciones.",
+        "Con todos los servicios y prestaciones, excepto con los servicios de prevención.",
+        "Con todos los servicios y prestaciones, excepto con los servicios de promoción.",
+        "Con todos los servicios y prestaciones, excepto con los servicios de prevención y de promoción."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La teleasistencia y los servicios de prevención son compatibles con:",
+      "options": [
+        "La prestación económica para cuidados en el entorno familiar y a poyo a cuidadores no profesionales.",
+        "La prestación económica vinculada al servicio.",
+        "La prestación económica de asistencia personal.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La prestación económica de asistencia personal es compatible:",
+      "options": [
+        "Con los servicios de teleasistencia y de promoción.",
+        "Con los servicios de teleasistencia y de prevención.",
+        "Con los servicios de prevención y de promoción.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se puede exceptuar la aplicación del régimen de incompatibilidades en supuestos que requieren un tratamiento especial. Para ello será necesario el previo dictamen expreso:",
+      "options": [
+        "De la Comisión Técnica de Valoración de la Dependencia.",
+        "Del responsable de la Dirección General con competencias en materia de dependencia.",
+        "De las Entidades Locales.",
+        "No se conceden excepciones al régimen de incompatibilidades. Página - 5 - de 13"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Podrán ser beneficiarios de los servicios y prestaciones del SADD aquellas personas que reúnan los siguientes requisitos generales (señala la opción incorrecta):",
+      "options": [
+        "Residan en un municipio en la Comunidad de Madrid.",
+        "Hayan sido declaradas en situación de dependencia y/o tengan la calificación de discapacidad.",
+        "Que el servicio o prestación a que opten haya sido determinado como la modalidad más adecuada en el correspondiente PIA.",
+        "Que se acredite el cumplimiento de los requisitos específicos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las comunicaciones al órgano competente en materia de dependencia habrán de realizarse, a contar desde que se produzca el hecho:",
+      "options": [
+        "En el plazo de diez días hábiles.",
+        "En el plazo de diez días naturales.",
+        "En el plazo de quince días hábiles.",
+        "En el plazo de quince días naturales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Están obligadas a facilitar comprobaciones o visitas para verificar el cumplimiento de los requisitos:",
+      "options": [
+        "Las personas en situación de dependencia.",
+        "En su caso, sus familiares.",
+        "Los centros de asistencia.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Las actividades de valoración del solicitante y del entorno habitual, información sobre servicios y prestaciones y consulta al interesado, podrán encomendarse:",
+      "options": [
+        "A los Organismos autónomos de carácter administrativo pertenecientes a la Comunidad de Madrid.",
+        "A los Organismos autónomos de carácter administrativo pertenecientes a las Entidades Locales del Territorio de la Comunidad de Madrid.",
+        "A las Entidades Locales del Territorio de la Comunidad de Madrid.",
+        "Son correctas las opciones a y c."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La consulta al interesado sobre la modalidad de intervención más adecuada es:",
+      "options": [
+        "Preceptiva.",
+        "Facultativa.",
+        "Vinculante.",
+        "Ninguna de las opciones anteriores es correcta. Página - 6 - de 13"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El procedimiento de reconocimiento de la situación de dependencia se iniciará:",
+      "options": [
+        "De oficio.",
+        "Por orden de un superior.",
+        "Por denuncia.",
+        "Todas las opciones anteriores son falsas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El procedimiento de reconocimiento de la situación de dependencia se iniciará:",
+      "options": [
+        "De oficio.",
+        "A instancia de la persona interesada.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El procedimiento de reconocimiento de la situación de dependencia se iniciará a instancia de la persona que pudiera estar afectada por algún grado de dependencia:",
+      "options": [
+        "Por sí misma.",
+        "Por medio de representante.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La solicitud para el reconocimiento de la dependencia se presentará en los Centros de Servicios Sociales Municipales:",
+      "options": [
+        "Siempre.",
+        "Normalmente.",
+        "Preferentemente.",
+        "De manera excepcional."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para acceder a la dependencia es necesario acreditar la residencia en territorio español:",
+      "options": [
+        "Durante diez años, de los cuales, dos deberán ser inmediatamente anteriores a la fecha de presentación de la solicitud.",
+        "Durante ocho años, de los cuales, dos deberán ser inmediatamente anteriores a la fecha de presentación de la solicitud.",
+        "Durante cinco años, de los cuales, dos deberán ser inmediatamente anteriores a la fecha de presentación de la solicitud.",
+        "Solo se exige el empadronamiento en un municipio de la Comunidad de Madrid en la fecha de la presentación de la solicitud. Página - 7 - de 13"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El informe de salud deberá:",
+      "options": [
+        "Estar elaborado en modelo normalizado.",
+        "Ser suscrito por un médico colegiado del sistema público de salud.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la fecha de presentación de la solicitud, el informe de salud no podrá tener una antigüedad superior a:",
+      "options": [
+        "Un mes.",
+        "Dos meses.",
+        "Tres meses.",
+        "Seis meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Entidades que tengan encomendada la gestión de las solicitudes, si estas no reúnen los requisitos exigidos, se requerirá que se subsane su falta o se acompañen los documentos preceptivos en un plazo:",
+      "options": [
+        "De cinco días hábiles.",
+        "De diez días hábiles.",
+        "De quince días hábiles.",
+        "De veinte días hábiles."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Entidad Local debe remitir la solicitud presentada en el registro al órgano competente en materia de dependencia:",
+      "options": [
+        "De cinco días hábiles.",
+        "De diez días hábiles.",
+        "De quince días hábiles.",
+        "De veinte días hábiles."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Junto a la solicitud presentada, la Entidad Local debe remitir al órgano competente en materia de dependencia:",
+      "options": [
+        "El informe social del solicitante.",
+        "El informe de salud del solicitante.",
+        "El informe de entorno del solicitante.",
+        "Todas las opciones anteriores son correctas. Página - 8 - de 13"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las Entidades Locales que tengan encomendada la gestión de las solicitudes deben adjuntar:",
+      "options": [
+        "La valoración de la situación de dependencia del solicitante.",
+        "El resultado del trámite de consulta sobre la modalidad de la intervención más adecuada.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Entidades Locales que tengan encomendada la gestión de las solicitudes deben remitir el expediente a la Comunidad de Madrid:",
+      "options": [
+        "En el plazo de diez días hábiles.",
+        "En el plazo de veinte días hábiles.",
+        "En el plazo de treinta días hábiles.",
+        "En el plazo de cuarenta días hábiles."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La valoración de la situación de dependencia se llevará a cabo:",
+      "options": [
+        "En el entorno habitual del interesado.",
+        "Por profesionales con perfil psicosocial.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los profesionales que realizan la valoración de la situación de dependencia se llevan a cabo:",
+      "options": [
+        "Por profesionales de la Comunidad de Madrid.",
+        "Por profesionales de las Administraciones Locales.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es una función que realicen los valoradores de la dependencia:",
+      "options": [
+        "La aplicación del instrumento “Baremo de Valoración de los grados de dependencia”.",
+        "La elaboración de los informes de salud.",
+        "La valoración del entorno habitual del interesado.",
+        "La información sobre los servicios y prestaciones del Catálogo, así como la realización del trámite de consulta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La determinación de la capacidad económica personal del beneficiario se calcula en atención:",
+      "options": [
+        "A la renta.",
+        "Al patrimonio.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b. Página - 9 - de 13"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En los ingresos del beneficiario no tienen la consideración de renta:",
+      "options": [
+        "Las primas satisfechas a seguros privados que cubran exclusivamente el riesgo de dependencia.",
+        "Las pensiones compensatorias a favor del cónyuge y las anualidades por alimentos.",
+        "La ayuda económica establecida en la L.O. 1/2004 de medidas de protección integral contra la violencia de género.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La consulta al interesado será:",
+      "options": [
+        "Preceptiva y vinculante.",
+        "Preceptiva y no vinculante.",
+        "Facultativa y vinculante.",
+        "Facultativa y no vinculante."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se podrá entender efectuada la consulta cuando:",
+      "options": [
+        "Ya se esté disfrutando de un servicio de la misma o análoga naturaleza.",
+        "Así lo establezca el informe de salud.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cómo se denomina el órgano colegiado adscrito al órgano competente en materia de dependencia?:",
+      "options": [
+        "Comisión de Valoración de la Dependencia.",
+        "Comisión Técnica de Valoración de la Dependencia.",
+        "Comisión Técnica de Apoyo a la Dependencia.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El órgano al que se refiere la pregunta anterior está compuesta:",
+      "options": [
+        "Por un mínimo de seis miembros y un máximo de diez.",
+        "Por un mínimo de siete miembros y un máximo de diez.",
+        "Por un mínimo de seis miembros y un máximo de once.",
+        "Por un mínimo de siete miembros y un máximo de once."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "De los miembros que forman la Comisión Técnica de Valoración de la Dependencia:",
+      "options": [
+        "Todos deben tener perfil sociosanitario.",
+        "Al menos las dos terceras partes deben tener perfil sociosanitario.",
+        "Al menos la mitad deben tener perfil sociosanitario.",
+        "No es necesario que tengan perfil sociosanitario. Página - 10 - de 13"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El plazo máximo para resolver el reconocimiento de la situación de la dependencia, a contar desde la fecha en que la solicitud tenga entrada en el registro de la administración competente para su tramitación, será de:",
+      "options": [
+        "Tres meses.",
+        "Cuatro meses.",
+        "Cinco meses.",
+        "Seis meses."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El recurso de alzada contra la resolución del procedimiento del reconocimiento de la situación de dependencia podrá interponerse en el plazo:",
+      "options": [
+        "De diez días hábiles.",
+        "De veinte días hábiles.",
+        "De treinta días hábiles.",
+        "De un mes."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El Programa Individual de Atención podrá ser revisado de oficio (señala la opción incorrecta):",
+      "options": [
+        "Cuando se disponga de un recurso más adecuado para el beneficiario.",
+        "Por traslado de residencia de la Comunidad de Madrid desde otra Comunidad Autónoma.",
+        "Cuando existan circunstancias motivadas que aconsejen su revisión.",
+        "Cuando se hubiera producido una valoración en la situación de su entorno que justifique una modificación del servicio o prestación."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Se entenderá por ayuda a domicilio no intensiva en el Grado I:",
+      "options": [
+        "Hasta 3 horas al mes.",
+        "Hasta cuatro horas al mes.",
+        "Hasta cinco horas al mes.",
+        "No existe en esta intensidad la Ayuda a Domicilio no intensiva."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Se entenderá por ayuda a domicilio intensiva en el caso del Grado II:",
+      "options": [
+        "Entre 38 y 42 horas/mes.",
+        "Entre 38 y 55 horas/mes.",
+        "Entre 38 y 64 horas/mes.",
+        "Ninguna de las opciones anteriores es correcta. Página - 11 - de 13"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Que documento determina la modalidad de intervención más adecuada para la atención de las personas en situación de dependencia:",
+      "options": [
+        "El Plan Individual de Atención.",
+        "El Programa Individual de Atención.",
+        "El Proyecto Individual de Atención.",
+        "El Diseño Individual de Atención."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En el caso de la dependencia, el vencimiento del plazo máximo sin que se hubiera dictado y notificación expresa del procedimiento:",
+      "options": [
+        "Produce efecto estimatorio.",
+        "Produce efecto desestimatorio.",
+        "De manera excepcional podrá tener efecto estimatorio.",
+        "En el procedimiento de reconocimiento de la dependencia no actúa el silencio administrativo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El desplazamiento de la residencia habitual fuera del territorio de la Comunidad de Madrid tendrá carácter temporal cuando no supere:",
+      "options": [
+        "Quince días dentro del año natural.",
+        "Un mes dentro del año natural.",
+        "Dos meses dentro del año natural.",
+        "Tres meses dentro del año natural."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la dependencia, la suspensión cautelar se establecerá por un plazo máximo:",
+      "options": [
+        "De un mes.",
+        "De dos meses.",
+        "De tres meses.",
+        "De seis meses. Página - 12 - de 13"
+      ],
+      "correct": 2
+    }
+  ]
+}

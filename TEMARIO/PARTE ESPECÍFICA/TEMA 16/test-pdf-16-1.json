@@ -1,0 +1,726 @@
+{
+  "title": "Tema 16 - Test del PDF: Tema 16. Test. Sistema Público SS.SS. en las políticas de B.S.",
+  "sourcePdf": "Tema 16. Test. Sistema Público SS.SS. en las políticas de B.S..pdf",
+  "questions": [
+    {
+      "q": "¿En qué artículo de la Constitución se afirma que los servicios sociales removerán las dificultades que impiden o dificultan la plenitud de los individuos y los grupos?:",
+      "options": [
+        "En el artículo 9.2.",
+        "En el artículo 14.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año se reformó la legislación local en relación a las funciones que ésta debe asumir en materia de Servicios Sociales?:",
+      "options": [
+        "En el año 2.013.",
+        "En el año 2.014.",
+        "No se ha producido esa reforma."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Plan Concertado se aprueba en el año:",
+      "options": [
+        "1.987.",
+        "1.988.",
+        "1.989."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Una de las siguientes prestaciones básicas no está contemplada en el Plan Concertado. Señala cuál:",
+      "options": [
+        "Alojamiento alternativo.",
+        "Atención a la dependencia.",
+        "Prevención e inserción social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Plan Concertado supone un compromiso de las Administraciones para garantizar:",
+      "options": [
+        "Los Servicios Sociales Básicos o Generales.",
+        "Los Servicios Sociales Especializados.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En qué año firman los Municipios el Plan Concertado?:",
+      "options": [
+        "En el año 1.987.",
+        "En el año 1.988.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No han suscrito el Plan Concertado:",
+      "options": [
+        "País Vasco y Navarra.",
+        "Cataluña y País Vasco.",
+        "Todas las Comunidades Autónomas lo han suscrito. Página - 2 - de 15"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala la opción correcta en relación a la finalidad del Plan Concertado:",
+      "options": [
+        "Lograr la colaboración entre la Administración del Estado y la de las Comunidades Autónomas para financiar conjuntamente una red de atención de servicios sociales municipales.",
+        "Lograr la colaboración entre la Administración del Estado, la de las Comunidades Autónomas y la de los Entes Locales para financiar conjuntamente una red de atención de servicios sociales especializados.",
+        "Lograr la colaboración entre la Administración del Estado y la de las Comunidades Autónomas para financiar conjuntamente una red de atención de servicios sociales municipales y autonómicos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Plan Concertado no establece un compromiso:",
+      "options": [
+        "De información.",
+        "De asistencia técnica.",
+        "De calidad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el compromiso de gestión, la titularidad de los equipamientos establecidos en el Plan Concertado, deben ser de titularidad:",
+      "options": [
+        "Estatal.",
+        "Autonómica.",
+        "Local."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cómo se denomina en la actualidad el órgano de participación, seguimiento y evaluación del Plan Concertado?:",
+      "options": [
+        "Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia.",
+        "Comisión de Seguimiento.",
+        "Comisión de Evaluación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La prestación de información y orientación, tiene como objetivo:",
+      "options": [
+        "Garantizar el acceso a los recursos básicos y especializados.",
+        "Proveer de datos para la planificación, programación y evaluación del Sistema de Servicios Sociales.",
+        "Son correctas las opciones a y b."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es un objetivo de la prestación de apoyo a la unidad convivencial y ayuda a domicilio:",
+      "options": [
+        "Apoyar a grupos familiares en sus responsabilidades de la vida diaria.",
+        "Promover la convivencia del usuario y su grupo familiar en la vida de la comunidad.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La prestación de alojamiento alternativo tiene como pilar fundamental:",
+      "options": [
+        "Un alojamiento digno.",
+        "Una estructura básica de relación y convivencia.",
+        "Son correctas las opciones a y b. Página - 3 - de 15"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son recursos utilizados en la prestación temporal de alojamiento alternativo (señala la opción incorrecta):",
+      "options": [
+        "Albergues.",
+        "Centros de Acogida.",
+        "Servicios de residencia permanente."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuál de las siguientes prestaciones tiene como objetivo último mejorar el bienestar y la calidad de vida de personas y grupos, actuando sobre el origen de las necesidades sociales?:",
+      "options": [
+        "La prestación de prevención e inserción social.",
+        "La prestación de prevención y reinserción.",
+        "La prestación de prevención y socialización."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La prestación de prevención e inserción social se fundamenta:",
+      "options": [
+        "En un enfoque familiar.",
+        "En un enfoque grupal.",
+        "En un enfoque comunitario."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Uno de los siguientes equipamientos no es establecido por el Plan Concertado. Señala cuál:",
+      "options": [
+        "Centros de Servicios Sociales.",
+        "Centros de Día.",
+        "Centros de Acogida."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son centros residenciales destinados a acoger, como medida de urgencia y transitoria a sus destinatarios:",
+      "options": [
+        "Los Centros de Acogida.",
+        "Los Albergues.",
+        "Las opciones a y b son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los centros de acogida están destinados a:",
+      "options": [
+        "Individuos en dificultad social.",
+        "Individuos y Familias en dificultad social.",
+        "Individuos, familias y grupos en dificultad social."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En sus primeras redacciones el Plan Concertado recogía cuatro prestaciones básicas. ¿Cuál se añadió posteriormente?:",
+      "options": [
+        "La de alojamiento alternativo.",
+        "La de prevención e inserción social.",
+        "La de fomento de la solidaridad y cooperación social. Página - 4 - de 15"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿A qué documento internacional hacemos referencia para fundamentar en España el sistema público de servicios sociales?:",
+      "options": [
+        "A los Objetivos de Desarrollo Sostenible.",
+        "A la Declaración Universal de los Derechos Humanos.",
+        "A la Convención Internacional de los Derechos de la Infancia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿A qué documento europeo hacemos referencia para fundamentar el sistema público de servicios sociales en España?:",
+      "options": [
+        "Al Tratado de Maastricht.",
+        "Al Pilar Europeo de Derechos Sociales.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué documento aparece el siguiente derecho: toda persona tiene derecho a un nivel de vida adecuado que le asegure, así como a su familia, la salud y el bienestar, ¿y en especial la alimentación, el vestido, la vivienda, la asistencia médica y los servicios sociales?:",
+      "options": [
+        "En la Carta Social Europea.",
+        "En la Declaración Universal de los Derechos Humanos.",
+        "En la Agenda Social Europea 2.020."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué artículo de la Declaración Universal de los Derechos Humanos se hace referencia a los servicios sociales?:",
+      "options": [
+        "En el artículo 14.",
+        "En el artículo 25.",
+        "En el artículo 50."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué artículo de la Carta Social Europea se hace referencia a los servicios sociales?:",
+      "options": [
+        "En el artículo 14.",
+        "En el artículo 25.",
+        "En el artículo 50."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El artículo 25.2. de la Declaración Universal de los Derechos Humanos reconoce cuidado y asistencia especiales a:",
+      "options": [
+        "Las personas inmigrantes y refugiadas.",
+        "Las personas mayores.",
+        "La maternidad y la infancia. Página - 5 - de 15"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala la opción correcta en relación al contenido del artículo 14 de la Carta Social Europea:",
+      "options": [
+        "A fomentar u organizar servicios que, utilizando los métodos de un servicio social, contribuyan al bienestar y desarrollo de los individuos y de los grupos en la comunidad, así como a su adaptación al medio o entorno social.",
+        "A fomentar u organizar servicios que, utilizando los métodos de un servicio social, contribuyan al bienestar y desarrollo de los individuos y de los grupos en la comunidad, así como a la prevención de situaciones de necesidad o marginación social.",
+        "Ninguna de las opciones anteriores es correcta. ´"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Estrategia de Objetivos de Desarrollo Sostenible 2.030:",
+      "options": [
+        "Fue aprobada por Naciones Unidas.",
+        "Se aprobó en el año 2.015.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Agenda de Objetivos de Desarrollo Sostenible consta de:",
+      "options": [
+        "17 objetivos y 169 metas.",
+        "17 objetivos y 179 metas.",
+        "17 objetivos y 189 metas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Una de las siguientes opciones no forma parte de las 5 dimensiones fundamentales de los ODS:",
+      "options": [
+        "Las mujeres y las niñas.",
+        "El planeta.",
+        "Las alianzas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "“Poner fin a la pobreza en todas sus formas en el mundo” es el compromiso:",
+      "options": [
+        "Del objetivo de desarrollo sostenible n º 1.",
+        "Del objetivo de desarrollo sostenible n º 13.",
+        "Del objetivo de desarrollo sostenible n º 18."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Habermas señalaba tres elementos fundamentales en el Estado de Bienestar. Uno de los motivos del retraso de su construcción en España es que no cumplíamos con uno de ellos. Señala cuál:",
+      "options": [
+        "La intervención del Estado en la economía.",
+        "La democracia de masas.",
+        "El Estado Social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podemos señalar como inicio del Sistema Público de Servicios Sociales en España:",
+      "options": [
+        "La creación de la Dirección General de Servicios Sociales en el año 1.977.",
+        "La supresión del Movimiento Nacional y la Organización Sindical Franquista.",
+        "Ambas opciones son falsas. Página - 6 - de 15"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Que documento marcará el inicio del Sistema Público de Servicios Sociales en España:",
+      "options": [
+        "La firma de la Carta Social Europea.",
+        "La adhesión a la Declaración Universal de los Derechos Humanos y a la Carta Social Europea.",
+        "La Constitución Española."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la perspectiva que propone la Constitución Española a los Servicios Sociales, podemos afirmar que:",
+      "options": [
+        "Los reconoce como un derecho fundamental.",
+        "Los reconoce para toda la ciudadanía como un principio rector la política económica y social.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la fundamentación constitucional de los Servicios Sociales, solemos hacer referencia (señala la opción incorrecta:",
+      "options": [
+        "A los artículos 1 y 9.2.",
+        "A los artículos 10.2. y 14.",
+        "A los artículos 50 y 149.1.20."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Con que colectivo relaciona la Constitución los Servicios Sociales:",
+      "options": [
+        "Con las personas mayores.",
+        "Con la maternidad y la infancia.",
+        "Con las personas con discapacidad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el año 1.986 en sentencia del Tribunal Constitucional, se establecerá lo siguiente:",
+      "options": [
+        "La asistencia social no se encuentra precisada en el texto constitucional.",
+        "La asistencia social se encuentra comprendida dentro del sistema de la Seguridad Social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según el Estatuto de Autonomía de las Comunidad de Madrid, se asume la protección y la ayuda a:",
+      "options": [
+        "La tercera edad y los inmigrantes.",
+        "La familia y las personas en situación de dependencia.",
+        "Los emigrantes y minusválidos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo del Estatuto de Autonomía de la Comunidad de Madrid se asume la competencia en materia de servicios sociales?:",
+      "options": [
+        "En el artículo 26.1.23.",
+        "En el artículo 26.1.24.",
+        "En el artículo 26.1.25. Página - 7 - de 15"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según el artículo 26.1.25 de la Ley Orgánica 3/1.983, la Comunidad de Madrid asume competencias en materia de:",
+      "options": [
+        "Promoción de la igualdad respecto de la mujer.",
+        "Lucha contra la violencia de género y atención integral a las víctimas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Si hablamos de la evolución de los Servicios Sociales, los años 80 del siglo pasado se definirían por:",
+      "options": [
+        "El nacimiento del sistema público de servicios sociales.",
+        "El desarrollo y consolidación del sistema público de servicios sociales.",
+        "El reto de la calidad en el sistema público de servicios sociales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Si hablamos de la evolución de los Servicios Sociales, los años 90 del siglo pasado se definirían por:",
+      "options": [
+        "El nacimiento del sistema público de servicios sociales.",
+        "El desarrollo y consolidación del sistema público de servicios sociales.",
+        "El reto de la calidad en el sistema público de servicios sociales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Si hablamos de la evolución de los Servicios Sociales, en la primera década del siglo XXI, se definirían por:",
+      "options": [
+        "El nacimiento del sistema público de servicios sociales.",
+        "El desarrollo y consolidación del sistema público de servicios sociales.",
+        "El reto de la calidad en el sistema público de servicios sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La primera Ley de Servicios Sociales en el territorio español se aprobó en:",
+      "options": [
+        "Navarra.",
+        "Madrid.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuál fue la primera Ley de Servicios Sociales aprobada en territorio español:",
+      "options": [
+        "La Ley de Servicios Sociales de Cataluña.",
+        "La Ley de Servicios Sociales del País Vasco.",
+        "La Ley de Servicios Sociales del Principado de Asturias."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Comunidad de Madrid aprobó su primera Ley de Servicios Sociales:",
+      "options": [
+        "En el año 1.984.",
+        "En el año 1.986.",
+        "En el año 1.987. Página - 8 - de 15"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Que Ley establece la obligatoriedad de los Ayuntamientos de prestar Servicios Sociales:",
+      "options": [
+        "La Constitución.",
+        "El Plan Concertado.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En su primera redacción la Ley 7/1.985 reconocía la competencia municipal en materia de:",
+      "options": [
+        "Prestación de servicios sociales.",
+        "Atención residencial a las personas mayores.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La promoción de los servicios sociales era un compromiso reconocido en la primera redacción de la Ley 7/1.985 en su artículo:",
+      "options": [
+        "25.2.e.",
+        "26.1.c.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la primera redacción de la Ley 7/1.985, deben garantizar la prestación de servicios sociales y la promoción y reinserción social:",
+      "options": [
+        "Todos los municipios.",
+        "Los municipios de más de 5.000 habitantes.",
+        "Los municipios de más de 20.000 habitantes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La primera Ley de Servicios Sociales de segunda generación fue aprobada:",
+      "options": [
+        "En Cataluña.",
+        "En el País Vasco.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año aprueba la Comunidad de Madrid su Ley de Servicios Sociales de “segunda generación”?:",
+      "options": [
+        "En el año 2.018.",
+        "En el año 2.019.",
+        "En el año 2.003."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La actual Ley de Servicios Sociales de la Comunidad de Madrid es:",
+      "options": [
+        "La Ley 11/2.021.",
+        "La Ley 12/2.022.",
+        "Sigue en vigor la Ley 11/2.003. Página - 9 - de 15"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál de las siguientes Leyes va a modificar a la Ley 7/1.985?:",
+      "options": [
+        "La Ley 27/2.013 de convergencia con los criterios económicos europeos.",
+        "La Ley 27/2.013 de centralización de competencias municipales.",
+        "La Ley 27/2.013 de racionalización y sostenibilidad de la Administración Local."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la actual redacción de la Ley 7/1.985 las competencias municipales relacionadas con los Servicios Sociales Generales se recogen en:",
+      "options": [
+        "Se mantienen en el artículo 25.2.k.",
+        "Se mantienen en el artículo 26.1.c.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En su artículo 25.2.e. de la Ley 7/1.985, los municipios asumen la competencia relacionada con:",
+      "options": [
+        "Evaluación e información de situaciones de necesidad social.",
+        "Atención inmediata a personas en situación o riesgo de crisis social o sanitaria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En su artículo 27.3. de la Ley 7/1.985, se establece que la Administración del Estado y de las Comunidades Autónomas podrán delegar en los Municipios (señala la opción incorrecta):",
+      "options": [
+        "Prestación de servicios sociales.",
+        "Promoción de la igualdad de oportunidades.",
+        "Inserción de personas refugiadas y asiladas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Catálogo de Referencia de Servicios Sociales, fue aprobado:",
+      "options": [
+        "En el año 2.012.",
+        "En el año 2.013.",
+        "En el año 2.014."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Catálogo de Referencia de Servicios Sociales es un instrumento en el ámbito de:",
+      "options": [
+        "Las Entidades Locales.",
+        "Las Comunidades Autónomas.",
+        "La Administración Estatal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Catálogo de Referencia de Servicios Sociales plantea como objetivo de las Administraciones Públicas tener unos servicios sociales:",
+      "options": [
+        "De calidad.",
+        "Sostenibles.",
+        "Ambas opciones son correctas. Página - 10 - de 15"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Catálogo de Referencia de Servicios Sociales define el “Sistema público de Servicios Sociales” como:",
+      "options": [
+        "Un conjunto de servicios, prestaciones, equipamientos y subvenciones que insertándose con otros elementos de protección social, tiene como finalidad la promoción y el desarrollo pleno de todas las personas y grupos dentro de la sociedad para la obtención de un mayor bienestar social y una mejor calidad de vida, en el entorno de la convivencia, y la prevención y la eliminación de las causas que conducen a la exclusión social.",
+        "Un conjunto de servicios y prestaciones que insertándose con otros elementos de protección social, tiene como finalidad la promoción y el desarrollo pleno de todas las personas y grupos dentro de la sociedad para la obtención de un mayor bienestar social y una mejor calidad de vida, en el entorno de la convivencia, y la prevención y la eliminación de las causas que conducen a la exclusión social.",
+        "Un conjunto de servicios y prestaciones que insertándose con otros elementos de protección social, tiene como finalidad la promoción y el desarrollo pleno de todas las personas y grupos dentro de la sociedad para erradicar las situaciones de pobreza y de marginación social en el entorno de la convivencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La tipología de prestaciones del Catálogo de Referencia de Servicios Sociales diferencia entre:",
+      "options": [
+        "Prestaciones técnicas y prestaciones económicas.",
+        "Prestaciones de servicios y prestaciones económicas.",
+        "Prestaciones técnicas y prestaciones materiales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación a las prestaciones económicas recogidas en el Catálogo de Referencia de Servicios Sociales, se señala que:",
+      "options": [
+        "Pueden ser aportaciones económicas de carácter periódico o de pago único.",
+        "Estas ayudas van destinadas a garantizar mínimos de subsistencia o situaciones de emergencia sobrevenidas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Entre las prestaciones económicas recogidas en el Catálogo de Referencia de Servicios Sociales podemos encontrar:",
+      "options": [
+        "La Renta mínima de inserción.",
+        "El ingreso mínimo vital.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Entre las prestaciones económicas recogidas en el Catálogo de Referencia de Servicios Sociales podemos encontrar:",
+      "options": [
+        "Ayuda para víctimas de violencia de género.",
+        "Prestaciones económicas para personas en situación de dependencia.",
+        "Ambas opciones son correctas. Página - 11 - de 15"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Entre las prestaciones de servicios recogidas en el Catálogo de Referencia de Servicios Sociales podemos encontrar:",
+      "options": [
+        "El fomento de la cooperación y de la solidaridad.",
+        "La prevención e inclusión social.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Entre las prestaciones de servicios recogidas en el Catálogo de Referencia de Servicios Sociales podemos encontrar:",
+      "options": [
+        "Intervención y apoyo familiar.",
+        "Acompañamiento socioeducativo.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el año 2.023 el Ministerio de Derechos Sociales y Agenda 2.030 inicio el proceso para aprobar:",
+      "options": [
+        "Una Ley Estatal de Servicios Sociales.",
+        "Una Ley Estatal de prestaciones económicas.",
+        "Una Ley Estatal de prestaciones de servicios."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El bienestar social es una actividad organizada, que se propone ayudar a una mutua adaptación de los individuos y su entorno social. Esta definición fue propuesta:",
+      "options": [
+        "Por la Federación Internacional de Trabajo Social.",
+        "Por las Naciones Unidas.",
+        "Por la OMS."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podemos situar el origen del Estado de Bienestar en Alemania:",
+      "options": [
+        "En el último tercio del siglo XVII.",
+        "En el último tercio del siglo XVIII.",
+        "En el último tercio del siglo XIX."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El llamado Informe Beveridge es aprobado:",
+      "options": [
+        "En el año 1.942.",
+        "En el año 1.952.",
+        "En el año 1.962."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las necesidades sociales deben ser satisfechas desde la base del mérito. Las instituciones sociales son auxiliares de las instituciones económicas. Se trata:",
+      "options": [
+        "Del modelo residual.",
+        "Del modelo adquisitivo-ejecutivo.",
+        "Del modelo institucional- redistributivo. Página - 12 - de 15"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de los modelos de Estado de Bienestar propuestos por Esping-Andersen, no vamos a encontrar:",
+      "options": [
+        "El modelo conservador.",
+        "El modelo socialdemócrata.",
+        "El modelo mediterráneo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el año 1.903, en España, se creará:",
+      "options": [
+        "La Comisión de Reformas Sociales.",
+        "El Instituto de Reformas Sociales.",
+        "El Instituto Nacional de Previsión."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "André Sapir diferencia entre:",
+      "options": [
+        "El modelo nórdico y el modelo continental.",
+        "El modelo anglosajón y el modelo mediterráneo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son características del modelo mediterráneo de bienestar (señala la opción incorrecta):",
+      "options": [
+        "Es un modelo fuertemente basado en las pensiones.",
+        "Los gastos de asistencia social son muy bajos.",
+        "Es un modelo universalista donde se pone el énfasis en los servicios sociales personales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del modelo continental no vamos a encontrar a:",
+      "options": [
+        "Irlanda y Gran Bretaña.",
+        "Austria y Bélgica.",
+        "Francia y Alemania."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro del modelo de bienestar socialdemócrata o nórdico, podemos encontrar como características:",
+      "options": [
+        "El principio de universalidad.",
+        "La igualdad de derechos.",
+        "Además de las anteriores, el carácter residual de los servicios de bienestar privados. Página - 13 - de 15"
+      ],
+      "correct": 2
+    }
+  ]
+}

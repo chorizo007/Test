@@ -1,0 +1,381 @@
+{
+  "title": "Tema 1 - Test del PDF: Tema I. Test real (I)",
+  "sourcePdf": "Tema I. Test real (I).pdf",
+  "questions": [
+    {
+      "q": "De acuerdo con el artículo 29 de la Constitución cuál es la afirmación correcta:",
+      "options": [
+        "Todas las personas tendrán el derecho de petición individual y colectiva, por escrito, en la forma y con los efectos que determine la Ley.",
+        "Todos los españoles tendrán el derecho de petición individual y colectiva, por escrito, en la forma y con los efectos que determine la Ley.",
+        "Todos los españoles tendrán derecho de petición individual y por escrito, en la forma y con los efectos que determine la Ley."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué artículo de la Constitución se regula la libertad ideológica y de culto de los individuos y de las comunidades?:",
+      "options": [
+        "Artículo 15.",
+        "Artículo 16.",
+        "Artículo 17."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Qué derechos fundamentales pueden ser suspendidos cuando se acuerde la declaración del estado de alarma?",
+      "options": [
+        "Ninguno.",
+        "Los derechos reconocidos en los artículos 17, 18, apartados 2 y 3; artículos 19, 20, apartados 1, a) y d), y 5; artículos 21, 28, apartado 2, y artículo 37, apartado.",
+        "Los derechos reconocidos en los artículos 22, apartados 2 y 3, y artículo 23, apartado 1."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "De acuerdo con la Constitución ¿cuál de estas afirmaciones no es correcta?:",
+      "options": [
+        "España se constituye en un Estado social y democrático de Derecho.",
+        "El castellano es la lengua oficial del Estado.",
+        "La capital del Estado es la Ciudad de Madrid."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué título de la Constitución regula las Cortes Generales?",
+      "options": [
+        "Título II.",
+        "Título III.",
+        "Título IV."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Constitución Española de 1978, para garantizar las libertades y derechos fundamentales, éstos solo se podrán modificar por:",
+      "options": [
+        "Real Decreto",
+        "Ley Estatal Orgánica",
+        "Ley Autonómica dentro de la Autonomía que la dictó",
+        "Ordenanzas Municipales. Página - 2 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Constitución Española de 1978 fue ratificada por:",
+      "options": [
+        "El Congreso de los Diputados",
+        "El pueblo español.",
+        "Las Cortes Generales.",
+        "S.M. el Rey."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según el artículo 45 de la Constitución Española:",
+      "options": [
+        "Los poderes públicos promoverán actividades y prestarán los servicios públicos en materia de medio ambiente, en particular para la protección contra la contaminación atmosférica",
+        "Los poderes públicos velarán por la utilización racional de todos los recursos naturales, con el fin de proteger y mejorar la calidad de la vida y defender y restaurar el medio ambiente, apoyándose en la indispensable solidaridad colectiva",
+        "Todos tienen el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, y los poderes públicos tienen el deber de conservarlo",
+        "Los poderes públicos promoverán la gestión de los residuos sólidos urbanos y el abastecimiento de agua potable y la evacuación y tratamiento de aguas residuales"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Qué derecho fundamental reconocido en la Constitución Española vigente podrá ser suspendido cuando se acuerde la declaración del estado de excepción o de sitio?",
+      "options": [
+        "El derecho de asociación",
+        "El derecho a la propiedad privada",
+        "El derecho a participar en los asuntos públicos",
+        "El secreto de las comunicaciones"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "De conformidad con lo establecido por el artículo 17.2 de la Constitución Española de 1978, ”la detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos y, en todo caso, …",
+      "options": [
+        "En el plazo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial”",
+        "En el plazo de cuarenta y ocho horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial”",
+        "En el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial”",
+        "En el plazo máximo de cuarenta y ocho horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial”"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Defensor del Pueblo…",
+      "options": [
+        "Es designado por el Congreso de los Diputados, dando cuenta de su actividad al Rey.",
+        "Es designado por las Cortes Generales, a las que dará cuenta.",
+        "Es designado por el Gobierno de la Nación, al que dará cuenta.",
+        "Es designado por el Rey, dando cuenta de su actividad a las Cortes Generales. Página - 3 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Defensor del Pueblo está regulado por:",
+      "options": [
+        "Una ley ordinaria aprobada por las Cortes Generales",
+        "Un Real Decreto",
+        "Una ley orgánica",
+        "Una ley de la Asamblea aprobada por el Rey"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El derecho a la educación, de acuerdo con la Constitución Española de 1978, se contempla dentro de la Sección dedicada a:",
+      "options": [
+        "Los derechos fundamentales y de las libertades públicas.",
+        "Los derechos y deberes de los ciudadanos.",
+        "Los principios rectores de la política social y económica.",
+        "Los derechos fundamentales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El derecho a la educación, como se describe en nuestra constitución (señale la falsa):",
+      "options": [
+        "La educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales.",
+        "Los profesores y los padres intervendrán en el control y gestión de todos los centros, en los términos que la ley establezca.",
+        "La enseñanza básica es gratuita.",
+        "Los poderes públicos garantizan el derecho que asiste a los padres para que sus hijos reciban la formación religiosa y moral que esté de acuerdo con sus propias convicciones."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según lo establecido en el artículo 16 de la Constitución española, ¿cuál de las siguientes afirmaciones es correcta?",
+      "options": [
+        "Se garantiza la libertad ideológica, religiosa y de culto de los individuos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley.",
+        "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.",
+        "Ninguna confesión tendrá carácter estatal. Los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad española y mantendrán las consiguientes relaciones de cooperación con la iglesia católica y las demás confesiones.",
+        "Todas son correctas. Página - 4 - de 10"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Son derechos y deberes de los ciudadanos:",
+      "options": [
+        "El derecho a la vida y a la integridad física y moral, derecho de libertad sindical y de huelga y derecho de reunión pacífica.",
+        "El derecho y deber de defender a España, la obligación de contribuir al sostenimiento de los gastos públicos y el derecho a la propiedad privada y la herencia.",
+        "El derecho a la vida y a la integridad física y moral, la obligación de contribuir al sostenimiento de los gastos públicos y derecho a la propiedad privada y la herencia.",
+        "El derecho y deber de defender a España, la obligación de contribuir al sostenimiento de los gastos públicos y el derecho de reunión pacífica."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según el artículo 22 de la Constitución española, ¿podrá una asociación ser disuelta en alguno de estos casos?",
+      "options": [
+        "Siempre que no esté inscrita en el Registro de Asociaciones.",
+        "Por resolución judicial motivada.",
+        "Por no cumplir sus fines.",
+        "En ningún caso se podrá disolver una asociación."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuáles son valores superiores del ordenamiento jurídico según el artículo 1 de la Constitución Española?",
+      "options": [
+        "La libertad, la justicia, el estado social y el pluralismo político",
+        "El estado social, la monarquía parlamentaria y la igualdad",
+        "La justicia, la igualdad, la libertad y el pluralismo político",
+        "La libertad, la justicia, la igualdad y la política"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señale la respuesta correcta respecto al derecho de asociación recogido en el artículo 22 de la Constitución Española:",
+      "options": [
+        "Las asociaciones deberán inscribirse en un registro a los solos efectos de publicidad",
+        "No se prohíben las asociaciones de carácter paramilitar",
+        "Las asociaciones podrán ser disueltas por la autoridad gubernativa si persiguen fines tipificados en el Código Penal como delitos",
+        "El derecho de asociación está sujeto a autorización previa administrativa."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El artículo 18.4 de la Constitución establece que:",
+      "options": [
+        "La ley limitará el uso de la informática para garantizar el honor y la intimidad personal, familiar y social de los ciudadanos y el pleno ejercicio de sus derechos.",
+        "La ley limitará el uso de la informática para garantizar el honor y la intimidad personal de los ciudadanos y el pleno ejercicio de sus derechos.",
+        "La ley limitará el uso de la informática para garantizar el honor y la intimidad personal y familiar de los ciudadanos y el pleno ejercicio de sus derechos. Página - 5 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Será declarado por el Gobierno, mediante Decreto acordado en Consejo de Ministros previa autorización del Congreso de los Diputados:",
+      "options": [
+        "El estado de alarma.",
+        "El estado de excepción.",
+        "El estado de sitio."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El deber de prestar asistencia de todo orden a los hijos durante su minoría de edad y en los demás casos en los que legalmente proceda viene recogido en:",
+      "options": [
+        "La Constitución Española.",
+        "Estatuto de Autonomía.",
+        "La Convención de los derechos del niño."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Conforme al artículo 53.2 de la Constitución Española ante una vulneración de derecho reconocido en el artículo 21 de la Constitución (Derecho de Reunión), se podrá recabar la tutela ante:",
+      "options": [
+        "Los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad.",
+        "A través del recurso de amparo ante el Tribunal Constitucional.",
+        "Ambas respuestas son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Constitución Española de 1978 fija la capital del Estado en la Villa de Madrid en el:",
+      "options": [
+        "Título primero, capítulo primero",
+        "Título primero, capítulo segundo, sección primera",
+        "Título preliminar"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El estado de alarma será declarado por el Gobierno mediante decreto acordado en Consejo de ministros por un plazo máximo de quince días, dando cuenta al Congreso de los Diputados, reunido inmediatamente al efecto y sin cuya autorización no podrá ser prorrogado dicho plazo. El decreto determinará:",
+      "options": [
+        "El ámbito territorial a que se extienden los efectos de la declaración",
+        "El ámbito territorial a que se extiende y su duración, que no podrá exceder de treinta días, prorrogables por otro plazo igual, con los mismos requisitos",
+        "Su ámbito territorial, duración y condiciones"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuáles son los principios que inspiran el art. 31 de la Constitución Española en lo relativo al sostenimiento de los gastos públicos, de acuerdo con su capacidad económica, mediante un sistema tributario justo?",
+      "options": [
+        "Igualdad y legalidad.",
+        "Progresividad y fiscalidad.",
+        "Igualdad y progresividad. Página - 6 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Constitución española se compone de:",
+      "options": [
+        "Un preámbulo, 170 artículos repartidos en un título preliminar y diez títulos numerados, cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final.",
+        "Un preámbulo, 169 artículos repartidos en un título preliminar y diez títulos numerados, cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final.",
+        "Un preámbulo, 179 artículos repartidos en un título preliminar y diez títulos numerados, cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Constitución española reconoce el derecho a la tutela judicial efectiva en:",
+      "options": [
+        "El artículo 21.",
+        "El artículo 22.",
+        "El artículo 24."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Conforme a la Constitución española el contenido del derecho a la propiedad privada está delimitado por:",
+      "options": [
+        "La función social.",
+        "El interés particular.",
+        "El interés económico."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Constitución española regula la igualdad ante la ley en:",
+      "options": [
+        "El artículo 16.",
+        "El artículo 13.",
+        "El artículo 14."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El artículo 9.3 de la Constitución española garantiza:",
+      "options": [
+        "La irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+        "La retroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+        "La arbitrariedad de los poderes públicos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según el artículo 27.1 de la Constitución española:",
+      "options": [
+        "Todos tiene el derecho a la educación, pero no se reconoce la libertad de enseñanza.",
+        "Todos tiene el derecho a la educación. Se reconoce la libertad de enseñanza.",
+        "No todos tiene el derecho a la educación. Se reconoce la libertad de enseñanza. Página - 7 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "De conformidad con el artículo 55.1 de la Constitución española:",
+      "options": [
+        "Determinados derechos y libertades podrán ser suspendidos cuando se acuerde la declaración del estado de excepción o de sitio en los términos previstos en la Constitución.",
+        "En ningún caso los derechos y libertades podrán ser suspendidos cuando se acuerde la declaración del estado de excepción o de sitio en los términos previstos en la Constitución.",
+        "Todos los derechos y libertades podrán ser suspendidos cuando se acuerde la declaración del estado de excepción o de sitio en los términos previstos en la Constitución."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Conforme a la Constitución española:",
+      "options": [
+        "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+        "La soberanía nacional reside en los partidos políticos.",
+        "La soberanía nacional reside en el Parlamento."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Conforme al artículo 10.2 de la Constitución española:",
+      "options": [
+        "Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con las resoluciones judiciales.",
+        "Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con las leyes nacionales.",
+        "Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El artículo 9.1 de la Constitución española establece que:",
+      "options": [
+        "Los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico.",
+        "Únicamente los ciudadanos están sujetos a la Constitución y al resto del ordenamiento jurídico.",
+        "Únicamente los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El artículo 28.2 de la Constitución española:",
+      "options": [
+        "Reconoce el derecho de petición individual y colectiva, por escrito, en la forma y con los efectos que determine la ley.",
+        "Reconoce el derecho a sindicarse libremente.",
+        "Reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 23 de la Constitución española:",
+      "options": [
+        "Los ciudadanos no tienen el derecho a participar en los asuntos públicos, directamente o por medio de representantes, libremente elegidos en elecciones periódicas por sufragio universal.",
+        "Los ciudadanos tienen el derecho a participar en los asuntos públicos, directamente o por medio de representantes, libremente elegidos en elecciones periódicas por sufragio universal.",
+        "Los ciudadanos tienen el derecho a participar en los asuntos públicos, solo por medio de representantes, libremente elegidos en elecciones periódicas por sufragio universal. Página - 8 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El artículo 11.2 de la Constitución española establece que:",
+      "options": [
+        "Ningún español de origen podrá ser privado de su nacionalidad, salvo lo que puedan disponer las leyes penales militares en tiempos de guerra.",
+        "Ningún español de origen podrá ser privado de su nacionalidad.",
+        "Ningún español de origen podrá ser privado de su nacionalidad, salvo que sea condenado en firme por delito contra el Rey o contra la unidad de España."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué casos se puede proceder a la entrada en un domicilio particular?:",
+      "options": [
+        "En caso de autorización del titular o resolución judicial exclusivamente.",
+        "En caso de delito flagrante o resolución judicial exclusivamente.",
+        "En caso de autorización del titular, resolución judicial o flagrante delito.",
+        "En caso de resolución judicial exclusivamente. Página - 9 - de 10"
+      ],
+      "correct": 2
+    }
+  ]
+}

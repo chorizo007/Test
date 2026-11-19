@@ -1,0 +1,406 @@
+{
+  "title": "Tema 9 - Test del PDF: Tema IX. Test (I) . Ley del PAC.",
+  "sourcePdf": "Tema IX. Test (I) . Ley del PAC..pdf",
+  "questions": [
+    {
+      "q": "El procedimiento que regula la Ley 39/2.015, del Procedimiento Administrativo Común de las Administraciones Públicas es:",
+      "options": [
+        "El general de la Administración General del Estado.",
+        "El común aplicable a las Comunidades Autónomas y Entidades Locales.",
+        "El común aplicable cuando así lo establezca expresamente la legislación sectorial.",
+        "El común aplicable a todas las Administraciones Públicas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Con carácter general, en los procedimientos administrativos los interesados …",
+      "options": [
+        "Pueden actuar de forma personal o a través de un representante al que no se exige ninguna cualificación personal.",
+        "Pueden actuar de forma personal, salvo en la formalización de recurso, para la que la LPAC exige un profesional experto.",
+        "Deben actuar siempre asistidos por un profesional debidamente acreditado, al igual que en el procedimiento contencioso-administrativo.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuando los plazos se señalan por días se entiende que se trata de días:",
+      "options": [
+        "Hábiles, excluyéndose domingos y festivos, salvo que la Administración competente disponga otra cosa.",
+        "Hábiles, excluyéndose sábados, domingos y días festivos, salvo ley o norma comunitaria en contrario.",
+        "Naturales, salvo que expire un día festivo en cuyo caso se prorroga al día siguiente.",
+        "No existe una regla general para el cómputo de los plazos, éste será el que cada caso señale la normativa o acto concreto aplicables."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley de Procedimiento administrativo se aplica al sector público institucional. No forma parte de éste:",
+      "options": [
+        "Las entidades que integran la Administración Local.",
+        "Cualesquiera organismos públicos y entidades de derecho público vinculados o dependientes de las Administraciones Públicas.",
+        "Las entidades de derecho privado vinculadas o dependientes de las Administraciones Públicas.",
+        "Las Universidades Públicas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En virtud de los principios de publicidad y transparencia de la actividad administrativa todos los sujetos interesados en un procedimiento administrativo tienen derecho a:",
+      "options": [
+        "Conocer en cualquier momento el estado de tramitación del mismo.",
+        "Obtener copias de los documentos obrantes en el expediente.",
+        "Las respuestas a y b son correctas, sin perjuicio de lo dispuesto con relación a la realización de estas actuaciones a través del Punto de Acceso General electrónico correspondiente cuando sea aplicable.",
+        "Las respuestas a y b son correctas, pero debe tenerse en cuenta que en ningún caso se facilitarán copias físicas de los documentos a partir de la entrada en vigor de la LPAC, por estar disponibles en el Punto de Acceso General electrónico correspondiente. Página - 7 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Todos los ciudadanos tenemos derecho a relacionarnos con las Administraciones Públicas por medios electrónicos:",
+      "options": [
+        "Verdadero, pero no puede llegar a constituir un deber en ningún caso.",
+        "Verdadero, y también constituye un deber en el supuesto de determinados sujetos (personas jurídicas, profesionales colegiados, etc) que podrá extenderse a determinados colectivos de personas físicas en virtud de Reglamento.",
+        "Falso, solo en el ámbito de la Administración General del Estado, pero no en el de las CC.AA. ni los Entes Locales, donde la posibilidad de ejercer este derecho dependerá de si disponen o no de los medios adecuados para ello.",
+        "Verdadero, y constituye un deber para todos los ciudadanos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuáles son las formas de iniciación de los procedimientos administrativos?:",
+      "options": [
+        "De oficio o a solicitud de la persona interesada.",
+        "Siempre mediante una instancia por escrito del ciudadano ante el órgano correspondiente.",
+        "De oficio, a instancia de parte o mediante denuncia.",
+        "Siempre de oficio, por acuerdo del órgano competente."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Si la solicitud de iniciación de un procedimiento administrativo no reúne los requisitos necesarios para que éste se produzca:",
+      "options": [
+        "El órgano administrativo debe requerirlos para que el interesado subsane las faltas o acompañe los documentos preceptivos.",
+        "El órgano administrativo está habilitado para mejorar de oficio la solicitud.",
+        "Continúa transcurriendo el plazo de iniciación, que además es de caducidad.",
+        "Se entiende desestimado el procedimiento."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los interesados en un procedimiento administrativo pueden presentar alegaciones:",
+      "options": [
+        "Solo durante el correspondiente trámite de alegaciones.",
+        "En cualquier momento del procedimiento anterior al trámite de audiencia, salvo por lo que se refiere a los defectos de tramitación, que podrán ser alegados en cualquier momento.",
+        "Solo durante el trámite de audiencia pública.",
+        "Dependerá del tipo de procedimiento de que se trate, y de lo que se diga al respecto en la legislación sectorial."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cómo se llama el acto por el cual un particular se aparta de un procedimiento administrativo, abandonando su solicitud pero sin renunciar a su derecho, que podrá hacer valer posteriormente en otro procedimiento distinto?:",
+      "options": [
+        "Renuncia.",
+        "Decaimiento de la acción.",
+        "Desistimiento.",
+        "Recusación. Página - 8 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la tramitación simplificada del procedimiento, se puede acordar:",
+      "options": [
+        "Por razones de índole humanitaria.",
+        "Por la complejidad del procedimiento.",
+        "Por razones de interés público.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La ejecución forzosa por las Administraciones Públicas se efectuará (señala la opción incorrecta):",
+      "options": [
+        "Apremio sobre el patrimonio.",
+        "Ejecución subsidiaria.",
+        "Multa sancionadora.",
+        "Compulsión sobre las personas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Cuando lo considere necesario, el instructor, a petición de los interesados, podrá decidir la apertura de un período extraordinario de prueba por un plazo:",
+      "options": [
+        "No superior a dos días.",
+        "No superior a cinco días.",
+        "No superior a siete días.",
+        "No superior a diez días."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El instructor del procedimiento:",
+      "options": [
+        "Podrá rechazar libremente las pruebas que considere innecesarias.",
+        "Solo podrá rechazar las pruebas propuestas por los interesados cuando sean manifiestamente improcedentes o innecesarias, mediante resolución motivada.",
+        "No podrá rechazar ninguna de las pruebas propuestas por los interesados.",
+        "Ninguna es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Respecto a los medios y período de prueba no es correcto:",
+      "options": [
+        "En los procedimientos de carácter sancionador, los hechos declarados probados por resoluciones judiciales penales firmes vincularán a las Administraciones Públicas respecto de los procedimientos sancionadores que substancien.",
+        "Los documentos formalizados por los funcionarios a los que se reconoce la condición de autoridad y en los que, observándose los requisitos legales correspondientes se recojan los hechos constatados por aquéllos harán prueba de éstos salvo que se acredite lo contrario.",
+        "Cuando la prueba consista en la emisión de un informe de un órgano administrativo, organismo público o Entidad de derecho público, se entenderá que éste tiene carácter facultativo.",
+        "Cuando la valoración de las pruebas practicadas pueda constituir el fundamento básico de la decisión que se adopte en el procedimiento, por ser pieza imprescindible para la correcta evaluación de los hechos, deberá incluirse en la propuesta de resolución. Página - 9 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Respecto a la petición de informes:",
+      "options": [
+        "A efectos de la resolución del procedimiento, se solicitarán aquellos informes que sean preceptivos por las disposiciones legales.",
+        "A efectos de la resolución del procedimiento, se solicitarán aquellos informes que se juzguen necesarios para resolver, citándose el precepto que los exija o fundamentando, en su caso, la conveniencia de reclamarlos.",
+        "En la petición de informe se concretará el extremo o extremos acerca de los que se solicitan.",
+        "Todas son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Salvo disposición expresa en contrario, los informes serán:",
+      "options": [
+        "Preceptivos y no vinculantes.",
+        "Facultativos y vinculantes.",
+        "Facultativos y no vinculantes.",
+        "Preceptivos y vinculantes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los informes serán emitidos a través de medios electrónicos y, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor, en el plazo de:",
+      "options": [
+        "Diez días.",
+        "Quince días.",
+        "Veinte días.",
+        "Treinta días."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "De no emitirse el informe en el plazo señalado, y sin perjuicio de la responsabilidad en que incurra el responsable de la demora:",
+      "options": [
+        "Se suspenderá el plazo máximo legal para resolver el procedimiento hasta que se emita el informe.",
+        "Se podrán proseguir las actuaciones salvo cuando se trate de un informe preceptivo, en cuyo caso se podrá suspender el transcurso del plazo máximo legal para resolver el procedimiento.",
+        "Supondrá el fin del procedimiento en caso de tratarse de informes preceptivos.",
+        "Se podrán continuar con el procedimiento y no se tendrá en cuenta el informe si se emitiera fuera de plazo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Si el informe debiera ser emitido por una Administración Pública distinta de la que tramita el procedimiento en orden a expresar el punto de vista correspondiente a sus competencias respectivas, y transcurriera el plazo sin que aquél se hubiera emitido:",
+      "options": [
+        "Se podrán proseguir las actuaciones.",
+        "Se suspenderá el procedimiento.",
+        "Se podrá ampliar el plazo para emitir el informe hasta 5 días más.",
+        "Se podrá ampliar el plazo para emitir el informe hasta 10 días más. Página - 10 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El informe emitido fuera de plazo:",
+      "options": [
+        "Será tenido en cuenta al adoptar la correspondiente resolución.",
+        "Podrá no ser tenido en cuenta al adoptar la correspondiente resolución.",
+        "Supondrá la anulación del procedimiento.",
+        "Supondrá la nulidad del procedimiento."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En el caso de los procedimientos de responsabilidad patrimonial será:",
+      "options": [
+        "Facultativo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indeminizable, no pudiendo exceder de 5 días el plazo de su emisión.",
+        "Preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indeminizable, no pudiendo exceder de 10 días el plazo de su emisión.",
+        "Facultativo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indeminizable, no pudiendo exceder de 10 días el plazo de su emisión.",
+        "Preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indeminizable, no pudiendo exceder de 5 días el plazo de su emisión."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Será preceptivo solicitar dictamen del Consejo de Estado o, en su caso, del órgano consultivo de la Comunidad Autónoma cuando las indemnizaciones reclamadas sean de cuantía igual o superior a:",
+      "options": [
+        "10.000 euros.",
+        "20.000 euros.",
+        "50.000 euros.",
+        "100.000 euros."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el caso de reclamaciones en materia de responsabilidad patrimonial del Estado por el funcionamiento anormal de la Administración de Justicia, será preceptivo el informe del Consejo General del Poder Judicial que será evacuado en el plazo máximo de:",
+      "options": [
+        "10 días.",
+        "Un mes.",
+        "Dos meses.",
+        "Tres meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El trámite de audiencia se realiza:",
+      "options": [
+        "Inmediatamente después de la práctica de la prueba.",
+        "Inmediatamente antes de la información pública.",
+        "Inmediatamente antes de redactar la propuesta de resolución.",
+        "Inmediatamente después del acuerdo de iniciación del procedimiento. Página - 11 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los interesados podrán alegar y presentar los documentos y justificantes que estimen pertinentes:",
+      "options": [
+        "En un plazo no inferior a 10 días ni superior a 30.",
+        "En un plazo no inferior a 10 días ni superior a 20.",
+        "En un plazo no inferior a 10 días ni superior a 15.",
+        "En un plazo no inferior a 15 días ni superior a 30."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Respecto al trámite de audiencia:",
+      "options": [
+        "Si antes del vencimiento del plazo los interesados manifiestan su decisión de no efectuar alegaciones ni aportar nuevos documentos o justificaciones, se tendrá por realizado el trámite.",
+        "Se podrá prescindir del trámite de audiencia cuando no figuren en el procedimiento ni sean tenidos en cuenta en la resolución otros hechos ni otras alegaciones y pruebas que las aducidas por el interesado.",
+        "En los procedimientos de responsabilidad patrimonial a los que se refiere el artículo 32.9 de la Ley de Régimen Jurídico del Sector Público, será necesario en todo caso dar audiencia al contratista, notificándole cuantas actuaciones se realicen en el procedimiento, al efecto de que se persone en el mismo, exponga lo que a su derecho convenga y proponga cuantos medios de prueba estime necesarios.",
+        "Todas son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Cuando la naturaleza del procedimiento lo requiera, podrá acordar un período de información pública:",
+      "options": [
+        "El órgano al que corresponda iniciar el procedimiento.",
+        "El órgano al que corresponda la instrucción del procedimiento.",
+        "El órgano al que corresponda la resolución del procedimiento.",
+        "Cualquiera de las anteriores."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Si se acuerda un período de información pública, se publicará un anuncio en:",
+      "options": [
+        "Un periódico local a fin de que cualquier persona física pueda examinar el expediente, o la parte del mismo que se acuerde.",
+        "El Diario oficial correspondiente a fin de que cualquier persona física o jurídica pueda examinar el expediente, o la parte del mismo que se acuerde.",
+        "El Diario oficial correspondiente a fin de que cualquier persona física pueda examinar el expediente, o la parte del mismo que se acuerde.",
+        "Un periódico local a fin de que cualquier persona física o jurídica pueda examinar el expediente, o la parte del mismo que se acuerde."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Pondrán fin al procedimiento (señala la opción incorrecta):",
+      "options": [
+        "La resolución.",
+        "El desistimiento.",
+        "La renuncia al derecho en que se funde la solicitud, cuando tal renuncia esté prohibida por el ordenamiento jurídico.",
+        "La declaración de caducidad. Página - 12 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La imposibilidad material de continuar un procedimiento por causas sobrevenidas:",
+      "options": [
+        "Producirá la terminación del procedimiento, la resolución que se dicte no necesitará ser motivada.",
+        "No producirá la terminación del procedimiento, pero se dictará resolución que deberá ser motivada en todo caso.",
+        "Producirá la terminación del procedimiento, la resolución que se dicte deberá ser motivada en todo caso.",
+        "No producirá la terminación del procedimiento, pero se dictará resolución que no necesitará ser motivada."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ley 39/2.015 en su artículo 85 establece respecto a la terminación en los procedimientos sancionadores:",
+      "options": [
+        "Iniciado un procedimiento sancionador, aunque el infractor no reconozca su responsabilidad, se podrá resolver el procedimiento con la imposición de la sanción que proceda.",
+        "Iniciado un procedimiento sancionador, si el infractor reconoce su responsabilidad, se podrá resolver el procedimiento con la imposición de la sanción que proceda.",
+        "Iniciado un procedimiento sancionador, en ningún caso se podrá resolver el procedimiento con la imposición de una sanción.",
+        "Iniciado un procedimiento sancionador, en todo caso se podrá resolver el procedimiento con la imposición de una sanción."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las Administraciones Públicas podrán celebrar acuerdos, pactos, convenios o contratos, siempre que:",
+      "options": [
+        "No sean contrarios al ordenamiento jurídico.",
+        "Versen sobre materias no susceptibles de transacción.",
+        "No tengan por objeto satisfacer el interés público que tienen encomendado.",
+        "Todas son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las Administraciones Públicas podrán celebrar acuerdos, pactos, convenios o contratos con:",
+      "options": [
+        "Personas de Derecho público.",
+        "Personas de Derecho privado.",
+        "Tanto personas de Derecho público como privado.",
+        "Ninguna es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los acuerdos, pactos, convenios o contratos que celebren las Administraciones Públicas deberán establecer como contenido mínimo (señala la incorrecta):",
+      "options": [
+        "La identificación de las partes intervinientes.",
+        "El ámbito personal, funcional y territorial.",
+        "El plazo de vigencia.",
+        "Las causas de su resolución. Página - 13 - de 16"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Respecto a las actuaciones complementarias:",
+      "options": [
+        "Antes de dictar resolución, el órgano competente para resolver podrá decidir, mediante acuerdo motivado, la realización de las actuaciones complementarias indispensables para resolver el procedimiento.",
+        "Los informes que preceden inmediatamente a la resolución final del procedimiento tendrán la consideración de actuaciones complementarias.",
+        "La realización de las actuaciones complementarias no supondrá la suspensión del plazo para resolver el procedimiento.",
+        "Todas son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Respecto a la resolución no es correcto:",
+      "options": [
+        "La resolución que ponga fin al procedimiento decidirá únicamente las cuestiones planteadas por los interesados.",
+        "En los procedimientos tramitados a solicitud del interesado, la resolución será congruente con las peticiones formuladas por éste, sin que en ningún caso pueda agravar su situación inicial.",
+        "Las resoluciones contendrán la decisión, que será motivada en los casos a que se refiere el artículo 35.",
+        "En los procedimientos tramitados a solicitud del interesado, la resolución será congruente con las peticiones formuladas por éste, sin perjuicio de la potestad de la Administración de incoar de oficio un nuevo procedimiento, si procede."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Respecto al contenido de la resolución cuando se trate de cuestiones conexas que no hubieran sido planteadas por los interesados, el órgano competente podrá pronunciarse sobre las mismas, poniéndolo antes de manifiesto a aquéllos para que formulen las alegaciones, que estimen pertinentes y aporten, en su caso, los medios de prueba por un plazo:",
+      "options": [
+        "Superior a 10 días.",
+        "No superior a 10 días.",
+        "Superior a 15 días.",
+        "No superior a 15 días."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "En los procedimientos iniciados a solicitud del interesado, cuando se produzca su paralización por causa imputable al mismo, la Administración le advertirá que se producirá la caducidad del procedimiento:",
+      "options": [
+        "Transcurrido un mes.",
+        "Trascurridos dos meses.",
+        "Transcurridos tres meses.",
+        "Transcurridos seis meses. Página - 14 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Respecto a la propuesta de resolución en los procedimientos de carácter sancionador, el órgano instructor resolverá la finalización del procedimiento, con archivo de las actuaciones, sin que sea necesaria la formulación de la propuesta de resolución, cuando en la instrucción del procedimiento se ponga de manifiesto que concurre alguna de las siguientes circunstancias (señala la incorrecta):",
+      "options": [
+        "La inexistencia de los hechos que pudieran constituir la infracción.",
+        "Cuando los hechos resulten acreditados.",
+        "Los hechos probados no constituyan, de modo manifiesto, infracción administrativa.",
+        "Todas son correctas. Página - 15 - de 16"
+      ],
+      "correct": 1
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "title": "Tema 1 - Test del PDF: Tema I. Test real (II)",
+  "sourcePdf": "Tema I. Test real (II).pdf",
+  "questions": [
+    {
+      "q": "El Defensor del Pueblo:",
+      "options": [
+        "Es designado por el Congreso de los Diputados, dando cuenta de su actividad al Rey.",
+        "Es designado por las Cortes Generales, a las que dará cuenta.",
+        "Es designado por el Gobierno de la Nación, al que dará cuenta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El derecho a sindicarse libremente:",
+      "options": [
+        "El ejercicio de tal derecho por parte de los funcionarios no presenta peculiaridad alguna.",
+        "Podrá ser limitado, o exceptuado, a las Fuerzas Armadas.",
+        "No podrá ser restringido su ejercicio a otros cuerpos aunque estén sometidos a la disciplina militar."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El art. 29 de la Constitución Española determina que:",
+      "options": [
+        "Todas las personas tienen derecho a obtener la tutela efectiva de los Jueces y Tribunales en el ejercicio de sus derechos e intereses legítimos sin que, en ningún caso, pueda producirse indefensión.",
+        "Se reconoce el derecho de asociación.",
+        "Todos los españoles tendrán el derecho de petición individual y colectiva, por escrito, en la forma y con los efectos que determine la ley."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué artículo de la Constitución recoge el derecho de Autonomía?",
+      "options": [
+        "El artículo 4.",
+        "El artículo 2.",
+        "El artículo 3.",
+        "Ninguna es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los partidos políticos:",
+      "options": [
+        "Expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política. Su creación y el ejercicio de su actividad son libres dentro del respeto a la Constitución y a la ley. Su estructura interna y funcionamiento deberán ser democráticos.",
+        "Expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política. Su creación y el ejercicio de su actividad son libres dentro del respeto a la Constitución y a las leyes. Su régimen interno y funcionamiento deberán ser democráticos.",
+        "Expresan el pluralismo político, concurren a la formación y manifestación de la voluntad general del pueblo y son instrumento de participación política. Su creación y el ejercicio de su actividad son libres dentro del respeto a la Constitución y a las leyes. Su régimen interno y funcionamiento deberán ser democráticos.",
+        "Ninguna respuesta es correcta Página - 2 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cómo se puede gozar del derecho de asilo en España?",
+      "options": [
+        "Según las declaraciones internacionales de derechos humanos.",
+        "De acuerdo con el derecho internacional.",
+        "De acuerdo con el principio de reciprocidad.",
+        "En los términos fijados por la ley."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "¿Cuál de los siguientes derechos constitucionales no tiene la consideración de fundamental?",
+      "options": [
+        "Derecho a la producción artística.",
+        "Derecho a la propiedad privada y a la herencia.",
+        "Los españoles tienen derecho a elegir libremente su residencia.",
+        "Los derechos de las letras a) y b) no son fundamentales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En la Constitución Española de 1.978, la defensa de los consumidores y usuarios se regula:",
+      "options": [
+        "En el Título primero, Capítulo primero, artículo 50.",
+        "En el Título primero, Capítulo segundo Derechos y Libertades, artículo 51.",
+        "En el Título primero, Capítulo tercero, artículo 51.",
+        "En el Título VII, Economía y Hacienda."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuántas Disposiciones Finales tiene la Constitución de 1.978?:",
+      "options": [
+        "1.",
+        "2.",
+        "4.",
+        "3."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El derecho a la protección de la salud está recogido en la Constitución Española en artículo 43.1",
+      "options": [
+        "Capítulo tercero, de los principios rectores de la política social y económica",
+        "Capítulo segundo sección 1ª de los derechos fundamentales y de las libertades públicas",
+        "Capítulo segundo sección 2ª de los derechos y deberes de los ciudadanos",
+        "Capítulo cuarto, de las garantías de las libertades y derechos fundamentales"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Dónde reside la “soberanía nacional”, a tenor de lo establecido en el artículo 1.2. de la Constitución Española de 1978?",
+      "options": [
+        "En las Cortes Generales.",
+        "En el pueblo español.",
+        "En el Jefe del Estado.",
+        "En el Senado. Página - 3 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Cuál es el Título de la Constitución Española de 1978 donde queda recogido que ‘La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado’:",
+      "options": [
+        "Título Preliminar.",
+        "Título I",
+        "Título II",
+        "Título III"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de la Sección Segunda del Capítulo Segundo del Título Primero de la Constitución Española “De los Derechos Fundamentales y de las libertades públicas”, no se define que:",
+      "options": [
+        "Todos los españoles tienen el deber de trabajar.",
+        "Todos los españoles tienen derecho a la libre elección de profesión u oficio y a la promoción a través del trabajo.",
+        "Todos los españoles tienen derecho a una remuneración mínima regulada a través del Salario Mínimo Interprofesional.",
+        "Todos los españoles tienen derecho al trabajo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Dónde se recoge, como uno de los principios rectores de la política social y económica, que los poderes públicos velarán por la seguridad e higiene en el trabajo?:",
+      "options": [
+        "En el artículo 43 de la Constitución Española",
+        "En el artículo 40 de la Constitución Española",
+        "En el artículo 39 de la Constitución Española",
+        "En el artículo 46 de la Constitución Española"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El artículo 30.1 de la Constitución Española establece lo siguiente:",
+      "options": [
+        "Los españoles tienen el derecho y el deber de defender a España.",
+        "Los españoles tienen el derecho de defender a España.",
+        "Los españoles tienen el deber de defender a España.",
+        "Los ciudadanos mayores de edad de nacionalidad española tienen el derecho y el deber de defender a España."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El derecho a la protección de la salud en la Constitución Española de 1978 está recogido:",
+      "options": [
+        "En el capítulo II del Título I (Sección 1ª): De los derechos fundamentales y de las libertades públicas.",
+        "En el capítulo II del Título I (Sección 2ª): De los derechos y deberes de los ciudadanos.",
+        "En el capítulo III del Título I: De los principios rectores de la política social y económica.",
+        "En el capítulo IV del Título I: De las garantías de las libertades. Página - 4 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 15 de la Constitución Española, queda abolida la pena de muerte:",
+      "options": [
+        "En cualquier caso.",
+        "Salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.",
+        "Salvo lo que puedan disponer las leyes penales civiles para tiempos de guerra."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Qué título de la Constitución Española regula las relaciones entre el Gobierno y las Cortes Generales:",
+      "options": [
+        "El título V.",
+        "El título VI.",
+        "El título IV."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Constitución Española, la institución del Defensor del Pueblo podrá supervisar la actividad de la Administración, dando cuenta a:",
+      "options": [
+        "El Congreso de los Diputados.",
+        "Las Cortes Generales.",
+        "Los Tribunales de Justicia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según el artículo 21 de la Constitución Española, el ejercicio del derecho de reunión pacífica y sin armas:",
+      "options": [
+        "No necesita autorización previa.",
+        "Estará regulado por Ley orgánica.",
+        "Necesita autorización previa judicial."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Constitución Española, ¿los españoles de origen pueden ser privados de su nacionalidad?",
+      "options": [
+        "En los casos que establecidos por la Ley.",
+        "En ningún caso.",
+        "Cuando sea establecido por un Tratado Internacional."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las garantías de los derechos fundamentales y de las libertades públicas se encuentran reguladas en la Constitución Española en:",
+      "options": [
+        "El artículo 53.",
+        "El artículo 55.",
+        "El artículo 56. Página - 5 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Constitución Española establece que las normas relativas a los derechos fundamentales y a las libertades que reconoce, se interpretan de conformidad con:",
+      "options": [
+        "Los dictámenes del Consejo de Estado.",
+        "Los informes del Consejo General del Poder Judicial.",
+        "La Declaración Universal de Derechos Humanos y los Tratados y acuerdos internacionales sobre las mismas materias ratificados por España."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En cuántos capítulos está estructurado el título I de la Constitución Española?:",
+      "options": [
+        "Tres.",
+        "Cuatro.",
+        "Cinco."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los derechos fundamentales y las libertades públicas establecidos en la Constitución Española están contenidos en:",
+      "options": [
+        "El título I, capítulo I, sección 2ª.",
+        "El título I, capítulo II, sección 1ª.",
+        "El título I, capítulo II, sección 2ª."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Constitución Española, ¿en qué ámbito están prohibidos los Tribunales de Honor?:",
+      "options": [
+        "En el de la Administración civil y militar.",
+        "En el de la Administración civil y de las organizaciones profesionales.",
+        "En el de la Administración civil, únicamente."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Constitución Española, la institución del Defensor del Pueblo:",
+      "options": [
+        "Está regulada por ley ordinaria.",
+        "Defiende los derechos comprendidos en el Título I de la Constitución Española.",
+        "Es un alto comisionado del Congreso."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En el marco de la Constitución Española de 1.978, uno de los siguientes derechos es susceptible de protección mediante recurso de amparo ante el Tribunal Constitucional:",
+      "options": [
+        "Negociación colectiva laboral.",
+        "Objeción de conciencia.",
+        "Derecho a la propiedad privada.",
+        "Derecho al trabajo. Página - 6 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El artículo 27 de la Constitución Española de 1978 reconoce como derecho fundamental:",
+      "options": [
+        "El derecho al trabajo.",
+        "El derecho a la educación.",
+        "El derecho a la protección de la salud.",
+        "El derecho a la propiedad privada y a la herencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El estado de alarma será declarado por:",
+      "options": [
+        "El Gobierno mediante decreto del Consejo de Ministros, por un plazo máximo de 15 días, dando cuenta al Congreso de los Diputados.",
+        "Mayoría absoluta del Congreso de los Diputados, a propuesta exclusiva del Gobierno.",
+        "El Gobierno mediante decreto del Consejo de Ministros, previa autorización del Congreso de los Diputados, por un plazo máximo de 15 días.",
+        "Mayoría absoluta del Congreso de los Diputados, a propuesta exclusiva del Gobierno, por un plazo máximo de 15 días."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuál es el artículo de la Constitución Española, afectado por la reforma constitucional promulgada el 27 de septiembre de 2.011, que introduce de forma urgente en la Carta Magna el principio de estabilidad financiera y que limita el déficit de las Administraciones del Estado, Comunidades Autónomas y Ayuntamientos?:",
+      "options": [
+        "Artículo 47.",
+        "Artículo 135.",
+        "Artículo 50.",
+        "Artículo 39."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El ejercicio de las libertades y derechos reconocidos en la Sección 1ª del Capítulo 2º de la Constitución, se tutelará, en su caso, a través del:",
+      "options": [
+        "Recurso de inconstitucionalidad ante el Consejo General del Poder Judicial.",
+        "Recurso de amparo ante el Tribunal Constitucional.",
+        "Recurso contencioso-administrativo ante el Ministerio Fiscal.",
+        "Recurso de protección jurisdiccional de los derechos fundamentales de los ciudadanos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Constitución española de 1978 reconoce el derecho a expresar y difundir libremente los pensamientos, ideas y opiniones. Con respecto a este derecho, señale cuál de las siguientes respuestas es incorrecta:",
+      "options": [
+        "Este derecho se encuadra, de acuerdo con la propia Constitución, dentro de los denominados derechos fundamentales y libertades públicas",
+        "Al tratarse de un derecho fundamental, su ejercicio no podrá ser sometido a límite alguno",
+        "Su ejercicio no podrá verse restringido mediante ningún tipo de censura previa",
+        "El ejercicio de este derecho tiene límites, entre otros el respeto a la intimidad y al honor Página - 7 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Constitución Española, para suspender los derechos fundamentales de forma individual:",
+      "options": [
+        "Se necesita intervención administrativa.",
+        "Se necesita intervención judicial.",
+        "Se necesita autorización judicial.",
+        "Se necesita autorización administrativa o judicial."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Constitución Español de 1978:",
+      "options": [
+        "Fue ratificada en referéndum el 6 de diciembre de 1978, siendo posteriormente sancionada y promulgada por el rey Juan Carlos I el 27 de diciembre y publicada en el Boletín Oficial del Estado el 29 de diciembre del mismo año.",
+        "Fue ratificada en referéndum el 15 de diciembre de 1978, siendo posteriormente sancionada y promulgada por el rey Juan Carlos I el 27 de diciembre y publicada en el Boletín Oficial del Estado el 29 de diciembre del mismo año.",
+        "Fue ratificada en referéndum el 6 de diciembre de 1978, siendo posteriormente sancionada y promulgada por el rey Juan Carlos I el 27 de diciembre y publicada en el Boletín Oficial del Estado el 29 de diciembre del año 1979.",
+        "Fue ratificada en referéndum el 6 de diciembre de 1978, siendo posteriormente sancionada y promulgada por el rey Juan Carlos I el 27 de diciembre, no habiendo sido publicada en el Boletín Oficial del Estado."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la nacionalidad, la Constitución Española de 1978 en el artículo 11 determina que:",
+      "options": [
+        "El Estado podrá concertar tratados de doble nacionalidad con los países iberoamericanos o con aquellos que hayan tenido o tengan una particular vinculación con España. En estos mismos países, solamente cuando reconozcan a sus ciudadanos un derecho recíproco, podrán naturalizarse los españoles sin perder su nacionalidad de origen.",
+        "Ningún español de origen podrá ser privado de su nacionalidad.",
+        "La nacionalidad española se adquiere, se conserva y se pierde de acuerdo con lo establecido por los reglamentos.",
+        "Ningún español por carta de naturaleza podrá ser privado de su nacionalidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Sobre el derecho de reunión y manifestación, en el artículo 21 de la Constitución Española de 1978, se indica:",
+      "options": [
+        "Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio de este derecho no necesitará autorización previa.",
+        "Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio de este derecho necesitará autorización previa.",
+        "En los casos de reuniones en lugares de tránsito público y manifestaciones no se dará comunicación previa a la autoridad.",
+        "En los casos de reuniones en lugares de tránsito público y manifestaciones se dará comunicación previa a la autoridad, que podrá prohibirlas cuando estime oportuno. Página - 8 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Constitución Española de 1978 en el artículo 18 determina en el apartado 2 que:",
+      "options": [
+        "El domicilio es inviolable. Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial.",
+        "El domicilio es inviolable. Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito.",
+        "El domicilio es inviolable. Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular, salvo en caso de flagrante delito o riesgo para la vida e integridad de las personas.",
+        "El domicilio es inviolable. Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular, salvo en caso de flagrante delito."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Constitución Española de 1978 en el artículo 17 determina en el apartado 2 que:",
+      "options": [
+        "La detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y, en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.",
+        "La detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y, en todo caso, en el plazo máximo de cuarenta y ocho horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.",
+        "La detención preventiva podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones siempre y cuando sea necesario para el esclarecimiento de los hechos.",
+        "La detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y, en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad, a disposición de la autoridad judicial o de los organismos internacionales que los reclamen en virtud del principio de extradición."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a los derechos y libertades de los extranjeros en España, la Constitución Española de 1978 en el artículo 13 determina que:",
+      "options": [
+        "Solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales.",
+        "La extradición sólo se concederá en cumplimiento de un tratado o de la ley. Quedan excluidos de la extradición los delitos políticos, no considerándose como tales los actos de terrorismo.",
+        "Los españoles y extranjeros serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo en las elecciones municipales.",
+        "La extradición sólo se concederá en cumplimiento de un tratado o de la ley, atendiendo al principio de reciprocidad. No quedando excluidos de la extradición ningún tipo de delitos. Página - 9 - de 10"
+      ],
+      "correct": 0
+    }
+  ]
+}

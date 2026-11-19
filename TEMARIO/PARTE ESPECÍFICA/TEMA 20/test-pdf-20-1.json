@@ -1,0 +1,456 @@
+{
+  "title": "Tema 20 - Test del PDF: Tema 20. Test. Seguridad Social.",
+  "sourcePdf": "Tema 20. Test. Seguridad Social..pdf",
+  "questions": [
+    {
+      "q": "Desde un punto de vista económico, la Seguridad Social cumple una función fundamental relacionada con:",
+      "options": [
+        "La garantía de prestaciones y pensiones económicas a los ciudadanos.",
+        "La distribución de la renta a través de un sistema público de pensiones y prestaciones económicas.",
+        "La garantía de un conjunto de prestaciones que tienen una incidencia directa en la sociedad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Seguridad Social, en la Constitución, se recoge como:",
+      "options": [
+        "Un derecho fundamental de los ciudadanos.",
+        "Un derecho fundamental de los trabajadores.",
+        "Un principio rector de la policía económica y social."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo de la Constitución se hace referencia a la Seguridad Social?:",
+      "options": [
+        "En el artículo 40.",
+        "En el artículo 41.",
+        "En el artículo 42."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la opción correcta:",
+      "options": [
+        "Los poderes públicos mantendrán un régimen público de Seguridad Social para todos los ciudadanos, que garantice la asistencia y prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de desempleo.",
+        "Los poderes públicos mantendrán un régimen público de Seguridad Social para todos los ciudadanos, que garantice la asistencia y prestaciones sociales y sanitarias suficientes ante situaciones de necesidad, especialmente en caso de desempleo.",
+        "Los poderes públicos mantendrán un régimen público de Seguridad Social para todos los ciudadanos, que garantice la asistencia y prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de enfermedad o invalidez."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Entre las características del sistema de la Seguridad Social español, tal y como se concluye de la lectura del texto constitucional, podemos señalar (elige la opción incorrecta):",
+      "options": [
+        "Carácter mixto del régimen de la Seguridad Social.",
+        "Suficiencia de las prestaciones.",
+        "Universalidad en el ámbito personal de cobertura."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Seguridad Social en España es competencia:",
+      "options": [
+        "Del Estado.",
+        "De las Comunidades Autónomas.",
+        "Del Estado y de las Comunidades Autónomas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El actual sistema de Seguridad Social en España se rige por:",
+      "options": [
+        "Una Ley Orgánica.",
+        "Una Ley Ordinaria.",
+        "Un Real Decreto Legislativo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año se aprueba la actual Ley de la Seguridad Social?:",
+      "options": [
+        "En el año 2.011.",
+        "En el año 2.015.",
+        "No se ha aprobado ninguna nueva Ley de la Seguridad Social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El sistema de la Seguridad Social se rige por los principios de:",
+      "options": [
+        "Universalidad, unidad, solidaridad e igualdad.",
+        "Universalidad, descentralización, solidaridad e igualdad.",
+        "Universalidad, desconcentración, solidaridad e igualdad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La acción protectora de la Seguridad Social se estructura en dos modalidades:",
+      "options": [
+        "Contributiva y asistencial.",
+        "Contributiva y no contributiva.",
+        "Son tres modalidades: contributiva, no contributiva y asistencial."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Están comprendidos –es uno de los requisitos- en el sistema de la Seguridad Social, a efectos de las prestaciones contributivas:",
+      "options": [
+        "Los españoles que residan en España.",
+        "Los extranjeros que residan o se encuentren legalmente en España.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No pertenecen al sistema de la Seguridad Social, a efectos de las prestaciones contributivas:",
+      "options": [
+        "Los trabajadores por cuenta propia o autónomos.",
+        "Los jubilados.",
+        "Los estudiantes."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Sistema de la Seguridad Social viene integrado por los siguientes Regímenes:",
+      "options": [
+        "Régimen General y Regímenes Especiales.",
+        "Régimen Contributivo y Régimen no Contributivo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La afiliación a la Seguridad Social es:",
+      "options": [
+        "Obligatoria y única para toda la vida y en todo el sistema.",
+        "Obligatoria, pero puede variar si cambia el régimen en el que está el trabajador.",
+        "Voluntaria y única para toda la vida y en todo el sistema."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La afiliación a la Seguridad Social puede realizarse:",
+      "options": [
+        "A petición de las personas y entidades obligadas o a instancia de los interesados.",
+        "De oficio por la Administración del Sistema Público de Servicios Sociales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La cotización a la Seguridad Social es obligatoria:",
+      "options": [
+        "En el Régimen Especial.",
+        "En los Regímenes Especiales.",
+        "Es obligatoria en todos los regímenes del sistema."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La acción protectora del sistema de la Seguridad Social no incluye:",
+      "options": [
+        "Formación profesional.",
+        "Prestaciones familiares.",
+        "Asistencia sanitaria."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las prestaciones de Servicios Sociales en el ámbito de la Seguridad Social no hacen referencia:",
+      "options": [
+        "A la formación y rehabilitación de personas con discapacidad.",
+        "A la protección de menores.",
+        "A la asistencia de personas mayores."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se consideran prestaciones económicas de la Seguridad Social (señala la opción incorrecta):",
+      "options": [
+        "La prestación por nacimiento y cuidado de menor.",
+        "La prestación de orfandad.",
+        "La prestación no contributiva por desempleo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Son embargables las prestaciones de la Seguridad Social?:",
+      "options": [
+        "No, en ningún caso.",
+        "Sí, en función de lo establecido en la Ley de Enjuiciamiento Criminal.",
+        "Sí, en función de lo establecido en la Ley de Enjuiciamiento Civil."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La gestión y administración de la Seguridad Social se desarrolla bajo los principios de:",
+      "options": [
+        "Simplificación, racionalización, economía de costes, solidaridad financiera y unidad de caja, eficacia social y concentración.",
+        "Simplificación, racionalización, economía de costes, solidaridad financiera y unidad de caja, calidad y descentralización.",
+        "Simplificación, racionalización, economía de costes, solidaridad financiera y unidad de caja, eficacia social y descentralización."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son Entidades Gestoras de la Seguridad Social (señala la opción incorrecta):",
+      "options": [
+        "El Instituto Nacional de la Seguridad Social.",
+        "El Instituto Nacional de Gestión Sanitaria.",
+        "El Instituto Nacional de Servicios Sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se entiende por accidente de trabajo:",
+      "options": [
+        "Toda lesión corporal que el trabajador sufra con ocasión o por consecuencia del trabajo que ejercite por cuenta ajena.",
+        "Toda lesión corporal que el trabajador sufra con ocasión o por consecuencia del trabajo que ejercite por cuenta propia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son considerados accidente de trabajo:",
+      "options": [
+        "Los que sufra el trabajador con ocasión o como consecuencia del desempeño de cargos electivos de carácter sindical, así como los ocurridos al ir o al volver del lugar en que se ejerciten las funciones propias de dichos cargos.",
+        "Las enfermedades o defectos, padecidos con anterioridad por el trabajador, que se agaven como consecuencia de la lesión constitutiva del accidente.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se consideran accidentes de trabajo:",
+      "options": [
+        "Las que sean debidas a dolo del trabajador accidentado.",
+        "Las que sean debidas a imprudencia temeraria del trabajador accidentado.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El accidente que no tiene consideración de accidente de trabajo se denomina:",
+      "options": [
+        "Accidente particular.",
+        "Accidente privado.",
+        "Accidente no laboral."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No se exigirán períodos previos de cotización para el derecho a las prestaciones derivadas:",
+      "options": [
+        "De accidente, sea o no de trabajo.",
+        "De enfermedad, sea o no profesional.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El período de suspensión con reserva del puesto de trabajo para supuestos de violencia de género tendrá la consideración de período de cotización efectiva a efectos de:",
+      "options": [
+        "Las prestaciones por jubilación, incapacidad permanente, muerte y supervivencia.",
+        "Las prestaciones por maternidad, desempleo y cuidado de menores afectados por cáncer u otra enfermedad grave.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Constituyen enfermedad común, las alteraciones de la salud que:",
+      "options": [
+        "No son accidentes de trabajo.",
+        "Son enfermedades profesionales.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se entiende por enfermedad profesional la contraída a consecuencia:",
+      "options": [
+        "Del trabajo ejercido por cuenta propia.",
+        "Del trabajo ejercido por cuenta ajena.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se consideran situaciones protegidas para la prestación de nacimiento y cuidado de menor:",
+      "options": [
+        "La adopción y la guarda con fines de adopción.",
+        "El acogimiento familiar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Si la trabajadora tiene menos de 21 años, ¿Qué período mínimo de cotización se exige para ser beneficiaria de la prestación de nacimiento y cuidado del menor?:",
+      "options": [
+        "No se exige período mínimo de cotización.",
+        "90 días cotizados dentro de los 7 años inmediatamente anteriores.",
+        "180 días cotizados dentro de los 7 años inmediatamente anteriores."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La prestación económica por nacimiento y cuidado del menor es un subsidio equivalente:",
+      "options": [
+        "Al 100% de la base reguladora correspondiente.",
+        "Al 90% de la base reguladora correspondiente.",
+        "Al 80% de la base reguladora correspondiente."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La duración máxima de la incapacidad temporal es de:",
+      "options": [
+        "365 días, prorrogables otros 60 días, cuando se prevea el alta médica por curación en ese período.",
+        "365 días, prorrogables otros 120 días, cuando se prevea el alta médica por curación en ese período.",
+        "365 días, prorrogables otros 180 días, cuando se prevea el alta médica por curación en ese período."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se considera situación protegida por riesgo durante el embarazo:",
+      "options": [
+        "La suspensión del contrato de trabajo en los supuestos que, debiendo la mujer trabajadora cambiar de puesto de trabajo por otro compatible con su estado, no resulte técnica u objetivamente posible.",
+        "La prestación es un subsidio equivalente al 100% de la base reguladora correspondiente.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La prestación económica por riesgo durante la lactancia natural se extingue en el momento:",
+      "options": [
+        "En que el hijo cumple tres meses.",
+        "En que el hijo cumple seis meses.",
+        "En que el hijo cumple nueve meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La situación del trabajador, que después de haber estado sometido al tratamiento prescrito, presenta reducciones anatómicas o funcionales graves, previsiblemente definitivas, que disminuyen o anulan su capacidad laboral, es:",
+      "options": [
+        "La incapacidad permanente.",
+        "La discapacidad permanente.",
+        "La invalidez permanente."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son grados de la incapacidad permanente:",
+      "options": [
+        "La incapacidad permanente parcial, la incapacidad permanente total y la incapacitación.",
+        "La incapacidad permanente parcial, la incapacidad permanente total y la incapacidad permanente contributiva.",
+        "La incapacidad permanente parcial, la incapacidad permanente total, la incapacidad permanente absoluta y la gran invalidez."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La prestación económica correspondiente a la incapacidad permanente total consiste:",
+      "options": [
+        "En una pensión vitalicia.",
+        "La pensión vitalicia podrá, en todos los casos, ser sustituida por una indemnización a tanto alzado.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Tienen derecho a la pensión de jubilación en su modalidad contributiva, las personas que hayan cumplido (señala la opción incorrecta):",
+      "options": [
+        "70 años.",
+        "67 años.",
+        "65 años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Podrán acceder a la pensión de jubilación, las personas que hayan cumplido 65 años",
+      "options": [
+        "En todos los casos.",
+        "Cuando se acrediten 38 años y seis meses de cotización.",
+        "Cualquiera sea el tiempo de cotización."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El disfrute la pensión de jubilación en su modalidad contributiva es compatible:",
+      "options": [
+        "Con la realización de cualquier trabajo por cuenta ajena.",
+        "Con la realización de cualquier trabajo por cuenta propia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se puede acceder a la jubilación parcial:",
+      "options": [
+        "Siempre que se produzca una reducción de la jornada de trabajo comprendida entre un mínimo del 10% y un máximo del 20%.",
+        "Siempre que se produzca una reducción de la jornada de trabajo comprendida entre un mínimo del 25% y un máximo del 50%.",
+        "Siempre que se produzca una reducción de la jornada de trabajo comprendida entre un mínimo del 30 y un máximo del 60%."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son prestaciones en caso de muerte (señala la opción incorrecta):",
+      "options": [
+        "El auxilio por defunción.",
+        "La indemnización por lesiones permanentes no incapacitantes.",
+        "La prestación temporal de viudedad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podrán acceder a la pensión de viudedad las parejas de hecho:",
+      "options": [
+        "Si, en cualquier caso.",
+        "No, en ningún caso.",
+        "Sí, si acreditan convivencia estable con la persona fallecida con una duración ininterrumpida no inferior a 5 años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Tienen derecho a la pensión de orfandad los hijos del causante:",
+      "options": [
+        "Siempre que sean menores de 18 años.",
+        "Siempre que sean menores de 21 años.",
+        "Siempre que sean menores de 25 años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podrán ser beneficiarios de la pensión de orfandad, los hijos del causante si fueran menores de 25 años:",
+      "options": [
+        "Si no efectúan trabajo lucrativo por cuenta ajena o propia.",
+        "Si efectúan trabajo lucrativo, pero los ingresos son inferiores, en cómputo anual, a la cuantía vigente establecida para el salario mínimo interprofesional.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es una prestación familiar de la Seguridad Social en su modalidad no contributiva, la asignación económica por cada hijo menor de 18 años o mayor de edad:",
+      "options": [
+        "Con discapacidad.",
+        "Con un grado de discapacidad igual o superior al 33%.",
+        "Con un grado de discapacidad igual o superior al 65%."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se entiende que existe parto o adopción múltiple cuando el número de nacidos o adoptados:",
+      "options": [
+        "Es igual o superior a dos.",
+        "Es igual o superior a tres.",
+        "Es igual o superior a cuatro."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Tienen derecho a la pensión de invalidez no contributiva:",
+      "options": [
+        "Las personas mayores de 18 años y menores de 65 años de edad.",
+        "Las personas que acrediten residir legalmente en territorio español durante diez años, de los cuales cinco deben ser inmediatamente anteriores a la fecha de solicitud de la pensión.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    }
+  ]
+}

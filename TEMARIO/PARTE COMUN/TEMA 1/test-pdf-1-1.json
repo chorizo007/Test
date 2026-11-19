@@ -1,0 +1,856 @@
+{
+  "title": "Tema 1 - Test del PDF: Tema I. Test nº 1. Estructura CE. Derechos y deberes.",
+  "sourcePdf": "Tema I. Test nº 1. Estructura CE. Derechos y deberes..pdf",
+  "questions": [
+    {
+      "q": "Entre las características que los autores del Derecho Constitucional han asignado a la Constitución Española de 1.978. no vamos a encontrar:",
+      "options": [
+        "Es una Constitución flexible.",
+        "Es una Constitución extensa.",
+        "Es una Constitución en ocasiones ambigua.",
+        "Es una Constitución “derivada”."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a las fechas más significativas de la Constitución, señala la afirmación correcta:",
+      "options": [
+        "La Constitución fue aprobada por el Senado el 31 de octubre de 1.978.",
+        "La Constitución fue ratificada por el Rey el 6 de diciembre de 1.978.",
+        "La Constitución entra en vigor el 28 de diciembre de 1.978.",
+        "Todas las opciones anteriores son falsas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La Constitución Española fue sancionada y promulgada:",
+      "options": [
+        "Por el pueblo español.",
+        "Por las Cortes Generales, el Congreso y el Senado.",
+        "Por el Rey.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Constitución entra en vigor:",
+      "options": [
+        "El día que fue aprobada por ambas Cámaras.",
+        "El día que fue sometida a referéndum.",
+        "El día que fue sancionada y promulgada por el Rey.",
+        "El día que fue publicada en el BOE."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La Constitución ha tenido dos reformas:",
+      "options": [
+        "En la primera, en 1.992, se reconoce el sufragio activo a los extranjeros en las elecciones municipales.",
+        "En la segunda, en 2.011, se busca lograr el principio de estabilidad presupuestaria.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Constitución se estructura en dos grandes bloques, que son:",
+      "options": [
+        "La parte dogmática y la parte ordinaria.",
+        "La parte orgánica y la parte ordinaria.",
+        "La parte dogmática y la parte orgánica.",
+        "La parte dogmática y la parte jurídica. Página - 2 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la parte orgánica de la Constitución se recogen:",
+      "options": [
+        "Todos los Títulos, excepto el Título Preliminar.",
+        "El Título Preliminar y el Título I.",
+        "Los Títulos II al IX.",
+        "Los Títulos II al X."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Señala la opción correcta en relación a la estructura de la Constitución:",
+      "options": [
+        "Consta de 169 artículos que se distribuyen en 10 Títulos.",
+        "Consta de 179 artículos que se distribuyen en 10 Títulos.",
+        "Consta de 169 artículos que se distribuyen en 11 Títulos.",
+        "Consta de 179 artículos que se distribuyen en 11 Títulos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la Constitución se recogen:",
+      "options": [
+        "4 disposiciones adicionales, 9 disposiciones transitorias, 1 disposición derogatoria y 1 disposición final.",
+        "4 disposiciones adicionales, 7 disposiciones transitorias, 1 disposición derogatoria y 2 disposiciones finales.",
+        "7 disposiciones adicionales, 7 disposiciones transitorias, 1 disposición derogatoria y 1 disposición final.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la Constitución, tienen tres capítulos:",
+      "options": [
+        "El Título I, el Título II y el Título III.",
+        "El Título III y el Título IV.",
+        "El Título IV y el Título VIII.",
+        "El Título III y el Título VIII."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El Poder Judicial se regula:",
+      "options": [
+        "En el Título IV de la Constitución.",
+        "En el Título V de la Constitución.",
+        "En el Título VI de la Constitución.",
+        "No se regula en la Constitución al ser una competencia de las Comunidades Autónomas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuál es el contenido del Título V de la Constitución?:",
+      "options": [
+        "De la Economía y Hacienda.",
+        "Del Poder Judicial.",
+        "De las relaciones entre el Gobierno y las Cortes Generales.",
+        "Del Gobierno y la Administración. Página - 3 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Título VIII de la Constitución se titula:",
+      "options": [
+        "Principios generales.",
+        "La Administración Local.",
+        "Las Comunidades Autónomas.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El Título más extenso, en cuanto al número de artículos de la Constitución es:",
+      "options": [
+        "El Título II.",
+        "El Título V.",
+        "El Título VIII.",
+        "El Título I."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Forman parte del Título III de la Constitución -Las Cortes Generales- (señala la opción incorrecta):",
+      "options": [
+        "Las Cámaras.",
+        "Las relaciones entre el Gobierno y las Cortes Generales.",
+        "La elaboración de las Leyes.",
+        "Los Tratados Internacionales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Afirmamos que el Preámbulo de la Constitución:",
+      "options": [
+        "Tiene valor preceptivo, pero no valor declarativo.",
+        "Tiene valor declarativo, pero no preceptivo.",
+        "Tiene valor declarativo y preceptivo.",
+        "No tiene valor declarativo ni preceptivo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son afirmaciones que recoge el Preámbulo de la Constitución:",
+      "options": [
+        "España se consolida como una economía capitalista.",
+        "La forma política del Estado Español es la monarquía parlamentaria.",
+        "Se promoverá el progreso de la cultura y de la economía.",
+        "España se integra en la Comunidad Económica Europea."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Preámbulo de la Constitución recoge:",
+      "options": [
+        "Los tres primeros artículos.",
+        "Los seis primeros artículos.",
+        "Los nueve primeros artículos.",
+        "El Preámbulo de la Constitución no está formado por artículos. Página - 4 - de 19"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Dentro de las afirmaciones recogidas en el artículo 1 de la Constitución, no es correcto afirmar que:",
+      "options": [
+        "España se constituye como un Estado social y democrático.",
+        "La soberanía nacional reside en las Cortes Generales.",
+        "Los poderes del Estado emanan del pueblo.",
+        "La forma política del Estado español es la Monarquía parlamentaria."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son valores superiores del ordenamiento jurídico español:",
+      "options": [
+        "La libertad, la igualdad y la dignidad.",
+        "La libertad, la justicia, la solidaridad y el pluralismo político.",
+        "La libertad, la justicia, la igualdad y el pluralismo político.",
+        "La libertad, la justicia, la igualdad, la solidaridad y el pluralismo político."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 2 de la Constitución se reconoce y garantiza:",
+      "options": [
+        "El derecho a la autonomía de las nacionalidades y regiones.",
+        "El derecho a la autonomía de los municipios y nacionalidades.",
+        "El derecho a la autonomía de municipios, nacionalidades y regiones.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala la opción correcta:",
+      "options": [
+        "El español es la lengua oficial del Estado.",
+        "Todos los españoles tienen el deber de conocer y de usar el castellano.",
+        "Las demás lenguas españolas serán oficiales en las respectivas Comunidades Autónomas de acuerdo con lo que establece la Constitución.",
+        "La riqueza de las distintas modalidades lingüísticas de España es un patrimonio cultural."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La capital del Estado es:",
+      "options": [
+        "Madrid.",
+        "La ciudad de Madrid.",
+        "El municipio de Madrid.",
+        "Todas las opciones anteriores son falsas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Son expresión del pluralismo político:",
+      "options": [
+        "Los partidos políticos.",
+        "Los sindicatos de trabajadores.",
+        "Las asociaciones empresariales.",
+        "Todas las opciones anteriores son correctas. Página - 5 - de 19"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Deben ser democráticos la estructura y el funcionamiento interno de:",
+      "options": [
+        "Los partidos políticos.",
+        "Los sindicatos de trabajadores.",
+        "Las asociaciones empresariales.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Según la Constitución, las Fuerzas Armadas:",
+      "options": [
+        "Garantizan la soberanía e independencia de España.",
+        "Defienden la integridad territorial.",
+        "Defienden el ordenamiento constitucional.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Están sujetos a la Constitución y al resto del ordenamiento jurídico:",
+      "options": [
+        "Todas las personas.",
+        "Los ciudadanos y los poderes públicos.",
+        "El Gobierno y la Administración.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas es responsabilidad de:",
+      "options": [
+        "El Estado de Bienestar.",
+        "Los Servicios Sociales.",
+        "Los poderes públicos.",
+        "Los poderes políticos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Constitución garantiza:",
+      "options": [
+        "El principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.",
+        "El principio de legalidad, la jerarquía normativa, la publicidad de las normas, la retroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.",
+        "El principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.",
+        "Ninguna de las opciones anteriores es correcta. Página - 6 - de 19"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Título I de la Constitución:",
+      "options": [
+        "Está formado por 3 capítulos.",
+        "Está formado por 4 capítulos.",
+        "Está formado por 5 capítulos.",
+        "Está formado por 6 capítulos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Título I de la Constitución abarca:",
+      "options": [
+        "Desde el artículo 9 hasta el artículo 55, ambos inclusive.",
+        "Desde el artículo 10 hasta el artículo 55, ambos inclusive.",
+        "Desde el artículo 15 hasta el artículo 55, ambos inclusive.",
+        "Desde el artículo 10 hasta el artículo 65, ambos inclusive,"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Título I de la Constitución:",
+      "options": [
+        "Forma parte de la parte dogmática de la Constitución.",
+        "Forma parte de la parte orgánica de la Constitución.",
+        "Algunos capítulos forman parte de la parte dogmática y otros de la parte ordinaria.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Entre las siguientes opciones señala cuál no corresponde a uno de los capítulos del Título I de la Constitución:",
+      "options": [
+        "De los españoles y extranjeros.",
+        "Derechos fundamentales y libertades.",
+        "Principios rectores de la política social y económica.",
+        "Suspensión de derechos y libertades."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Capítulo II del Título I de la Constitución está formado por:",
+      "options": [
+        "Una Sección.",
+        "Dos Secciones.",
+        "Tres Secciones.",
+        "Cuatro Secciones."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro del Capítulo I del Título I no vamos a encontrar referencias a:",
+      "options": [
+        "La nacionalidad.",
+        "La mayoría de edad.",
+        "Los derechos de los extranjeros.",
+        "La libertad de residencia y de circulación. Página - 7 - de 19"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "No es un derecho fundamental reconocido en la Constitución:",
+      "options": [
+        "El honor, la intimidad personal y familiar, la propia imagen.",
+        "La protección a la salud.",
+        "La tutela judicial.",
+        "La participación."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No es un principio rector de la política social y económica:",
+      "options": [
+        "La protección de los trabajadores migrantes.",
+        "La participación de la juventud.",
+        "La protección a disminuidos físicos y psíquicos.",
+        "La protección a la tercera edad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La garantía de las libertades y derechos fundamentales se recoge en:",
+      "options": [
+        "El Título I, Capitulo I.",
+        "El Título I, Capítulo II, Sección Tercera.",
+        "El Título I, Capítulo III.",
+        "El Título I, Capítulo IV."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Los derechos fundamentales y los deberes se recogen en:",
+      "options": [
+        "La Sección 1ª del Capítulo II del Título I de la Constitución.",
+        "La Sección 2ª del Capítulo II del Título I de la Constitución.",
+        "El Capítulo III del Título I de la Constitución.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "“Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con la Declaración Universal de Derechos Humanos”. ¿En qué artículo de la Constitución se recoge esta afirmación?:",
+      "options": [
+        "En el artículo 9.3.",
+        "En el artículo 14.",
+        "En el artículo 10.2.",
+        "En el artículo 13.2."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son fundamento del orden político y de la paz social (señala la opción incorrecta):",
+      "options": [
+        "La dignidad de la persona.",
+        "El libre desarrollo de la personalidad.",
+        "El reparto de la riqueza.",
+        "El respeto a la ley. Página - 8 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Un español podrá ser privado de su nacionalidad:",
+      "options": [
+        "Por sentencia judicial.",
+        "Por resolución administrativa.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "¿Quién establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo en España?:",
+      "options": [
+        "Las Cortes Generales.",
+        "Las Fuerzas de Seguridad.",
+        "La Ley.",
+        "El Gobierno."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son iguales ante la ley:",
+      "options": [
+        "Todas las personas.",
+        "Los ciudadanos.",
+        "Los españoles.",
+        "Las personas que tienen vecindad administrativa en un municipio dentro del Estado Español."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala la opción correcta:",
+      "options": [
+        "Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, género, religión, opinión o cualquier otra condición o circunstancia personal y social.",
+        "Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal y social.",
+        "Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, etnia, sexo, religión, opinión o cualquier otra condición o circunstancia personal y social.",
+        "Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal y económica."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El reconocimiento del derecho a la igualdad jurídica de los españoles está incluido en:",
+      "options": [
+        "El Capítulo I del Título I.",
+        "La Sección I del Capítulo II del Título I.",
+        "La Sección II del Capítulo II del Título I.",
+        "Ninguna de las opciones anteriores es correcta. Página - 9 - de 19"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El plazo máximo de la detención preventiva según se recoge en la Constitución es:",
+      "options": [
+        "De 24 horas.",
+        "De 48 horas.",
+        "De 72 horas.",
+        "Según lo que disponga la autoridad judicial."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El procedimiento por el cual se produce la puesta inmediata de una persona detenida a disposición judicial se denomina:",
+      "options": [
+        "“De iure condito”.",
+        "“Habeas corpus”.",
+        "“In dubito reo”.",
+        "“Ad maiori ad minus”."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Constitución hace referencia a la limitación del uso de la informática para garantizar el honor y la intimidad personal y familiar. Este derecho se recoge en:",
+      "options": [
+        "En el artículo 18.1.",
+        "En el artículo 18.2.",
+        "En el artículo 18.4.",
+        "Ninguna de las opciones es correcta ya que cuando se aprueba la Constitución aun no se planteaban los riesgos relacionados con un mal uso de la informática."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Tienen derecho a elegir libremente su residencia y a circular por el territorio nacional:",
+      "options": [
+        "Las personas.",
+        "Los españoles.",
+        "Los ciudadanos.",
+        "Los extranjeros."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se reconoce el derecho a expresar y difundir libremente los pensamientos, ideas y opiniones, así como a la producción y creación literaria, artística … En relación a estos derechos (señala la opción incorrecta):",
+      "options": [
+        "Tienen su límite en el respeto a los derechos reconocidos en el Título I.",
+        "Se tendrá especialmente en cuenta el derecho al honor, la intimidad, a la propia imagen y a la protección de la juventud y de la infancia.",
+        "Solo mediante resolución judicial se podrá ejercer la censura previa.",
+        "Solo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial. Página - 10 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El derecho de reunión pacífica y sin armas:",
+      "options": [
+        "Requiere la autorización previa.",
+        "Requiere la comunicación previa a la autoridad.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El derecho a las reuniones en lugares de tránsito público y manifestaciones:",
+      "options": [
+        "Requiere la autorización previa.",
+        "Requiere la comunicación previa a la autoridad.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las asociaciones solo podrán ser disueltas o suspendidas en sus actividades en virtud de:",
+      "options": [
+        "Resolución administrativa.",
+        "Resolución administrativa motivada.",
+        "Resolución judicial.",
+        "Resolución judicial motivada."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Tiene derecho a obtener la tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos:",
+      "options": [
+        "Todas las personas.",
+        "Los ciudadanos.",
+        "Los españoles.",
+        "Los españoles y las personas en situación administrativa regularizada."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Tienen derecho a participar en los asuntos públicos, directamente o por medio de representantes:",
+      "options": [
+        "Todas las personas.",
+        "Los ciudadanos.",
+        "Los españoles.",
+        "Los españoles y las personas en situación administrativa regularizada."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las personas condenadas a penas de prisión tienen derecho a:",
+      "options": [
+        "A un trabajo remunerado.",
+        "A los beneficios correspondientes de la Seguridad Social.",
+        "Al acceso a la cultura y al desarrollo integral de su personalidad.",
+        "Todas las opciones anteriores son correctas. Página - 11 - de 19"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "¿En qué artículo de la Constitución se reconoce el derecho a la educación?:",
+      "options": [
+        "En el artículo 17.",
+        "En el artículo 27.",
+        "En el artículo 37.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la opción falsa en relación al derecho a la educación:",
+      "options": [
+        "Todos tienen el derecho a la educación. Se reconoce la libertad de enseñanza.",
+        "La educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales.",
+        "Toda la enseñanza es obligatoria y gratuita.",
+        "Los poderes públicos inspeccionarán y homologarán el sistema educativo para garantizar el cumplimiento de las leyes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El derecho a sindicarse podrá ser limitado:",
+      "options": [
+        "A las fuerzas o institutos armados y demás cuerpos sometidos a disciplina militar.",
+        "A los servicios de emergencia.",
+        "A los servicios considerados esenciales.",
+        "En ningún caso podrá limitarse el derecho a sindicarse."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El derecho de petición individual y colectiva podrá ser ejercido por:",
+      "options": [
+        "Todas las personas.",
+        "Los ciudadanos.",
+        "Los españoles.",
+        "Los españoles y las personas en situación administrativa regularizada."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Tienen el derecho y el deber de defender a España:",
+      "options": [
+        "Todas las personas.",
+        "Los ciudadanos.",
+        "Los españoles.",
+        "Los españoles y las personas en situación administrativa regularizada."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Todos contribuirán al sostenimiento de los gastos públicos …",
+      "options": [
+        "De acuerdo con su capacidad económica mediante un sistema tributario justo (…)",
+        "(…) inspirado en los principios de igualdad y regresividad (…)",
+        "(…) con alcance confiscatorio.",
+        "Todas las opciones anteriores son correctas. Página - 12 - de 19"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El derecho al trabajo viene reconocido en la Constitución:",
+      "options": [
+        "En su artículo 35, como un derecho fundamental.",
+        "En su artículo 35, como un derecho.",
+        "En su artículo 35, como un principio rector de la política social y económica.",
+        "La Constitución no reconoce el derecho al trabajo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El derecho al trabajo le corresponde a:",
+      "options": [
+        "Todas las personas.",
+        "Los ciudadanos.",
+        "Los españoles.",
+        "Los españoles y las personas en situación administrativa regularizada."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Constitución reconoce:",
+      "options": [
+        "El deber de trabajar, pero no el derecho al trabajo.",
+        "El derecho a trabajar, pero no el deber de trabajar.",
+        "El deber de trabajar y el derecho al trabajo.",
+        "Ni el deber de trabajar ni el derecho al trabajo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los españoles tienen derecho:",
+      "options": [
+        "A la libre elección de profesional u oficio.",
+        "A la promoción a través del trabajo.",
+        "A una remuneración suficiente.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El Capítulo III del Título I de la Constitución –“Principios rectores de la política social y económica” comienza con:",
+      "options": [
+        "El artículo 37.",
+        "El artículo 38.",
+        "El artículo 39.",
+        "Ninguna de las opciones anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la familia, la Constitución afirma que (señala la opción incorrecta):",
+      "options": [
+        "Los poderes públicos aseguran la protección social, económica y jurídica de la familia.",
+        "Los poderes públicos aseguran la protección integral de los hijos y de las madres.",
+        "Los padres deben prestar asistencia de todo orden a los hijos cuando se han tenido dentro del matrimonio.",
+        "Los niños gozarán de la protección prevista en los acuerdos internacionales. Página - 13 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el artículo 40 la Constitución garantiza:",
+      "options": [
+        "El empleo.",
+        "El pleno empleo.",
+        "Las políticas orientadas al pleno empleo.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 41 de la Constitución, el régimen público de Seguridad Social garantiza la asistencia y prestaciones sociales suficientes:",
+      "options": [
+        "Ante situaciones de discapacidad.",
+        "Ante situaciones de dependencia.",
+        "Ante situaciones de necesidad.",
+        ". Todas las opciones anteriores son correctas,"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Estado velará por la salvaguarda de los derechos económicos y sociales de los trabajadores españoles en el extranjero y:",
+      "options": [
+        "Garantizará su inserción laboral.",
+        "Orientará su política hacia su retorno.",
+        "Fomentará su reagrupación familiar.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según el artículo 43 los poderes públicos promoverán:",
+      "options": [
+        "La protección de la salud.",
+        "El acceso a la cultura.",
+        "La protección del medio ambiente.",
+        "La promoción del patrimonio histórico, cultural y artístico."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la protección de la salud, los poderes públicos fomentarán (señala la opción incorrecta):",
+      "options": [
+        "La educación sanitaria.",
+        "La superación de las desigualdades en la salud.",
+        "La educación física y el deporte.",
+        "La adecuada utilización del ocio."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Tienen derecho a disfrutar de una vivienda digna y adecuada:",
+      "options": [
+        "Todas las personas.",
+        "Los ciudadanos.",
+        "Los españoles.",
+        "Los españoles y las personas en situación administrativa regularizada. Página - 14 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo de la Constitución aparece la referencia a los servicios sociales?:",
+      "options": [
+        "En el artículo 41.",
+        "En el artículo 49.",
+        "En el artículo 50.",
+        "En el artículo 148.1.20."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Servicios Sociales en la Constitución se recogen en relación:",
+      "options": [
+        "A la familia.",
+        "A las personas mayores.",
+        "A las personas con discapacidad.",
+        "A la juventud."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Constitución, los poderes públicos promoverán el bienestar de las personas mayores mediante un sistema de servicios sociales que atenderá sus problemas específicos de (señala la opción incorrecta):",
+      "options": [
+        "Salud.",
+        "Vivienda.",
+        "Cultura y ocio.",
+        "Envejecimiento activo."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Pueden recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y en la Sección Primera del Capítulo Segundo del Título I de la Constitución:",
+      "options": [
+        "Cualquier persona.",
+        "Cualquier ciudadano.",
+        "Cualquier español.",
+        "Los españoles y las personas en situación administrativa regularizada."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los derechos y libertades reconocidos en el Capítulo segundo del Título I:",
+      "options": [
+        "Vinculan a todos los poderes públicos.",
+        "Solo por Ley Orgánica podrá regularse el ejercicio de estos derechos y libertades.",
+        "Son correctas las opciones a y b.",
+        "Son falsas las opciones a y b. Página - 15 - de 19"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala la opción correcta en relación al artículo 53 de la Constitución:",
+      "options": [
+        "Cualquier español podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional.",
+        "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Supremo.",
+        "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional.",
+        "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección segunda del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los principios reconocidos en el Capítulo tercero del Título I de la Constitución informan:",
+      "options": [
+        "La legislación positiva.",
+        "La práctica judicial.",
+        "La actuación de los poderes públicos.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La institución del Defensor del Pueblo se regula mediante:",
+      "options": [
+        "Ley orgánica.",
+        "Ley estatal.",
+        "Se regula mediante las Leyes de las Comunidades Autónomas.",
+        "Quedo regulada en el artículo 54 de la Constitución."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Defensor del Pueblo:",
+      "options": [
+        "Es un alto comisiona del Congreso.",
+        "Es designado por el Congreso de los Diputados.",
+        "Supervisa la actividad del Gobierno.",
+        "Da cuenta a las Cortes Generales. Página - 16 - de 19"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El Estado de alarma es un régimen excepcional que se declara para asegurar el restablecimiento de la normalidad de los poderes en una sociedad democrática (señala la opción incorrecta):",
+      "options": [
+        "El Gobierno lo puede declarar en todo o en parte del territorio nacional.",
+        "Es declarado por el Gobierno mediante decreto.",
+        "Se podrá acordar por un plazo máximo de 3 meses.",
+        "Se puede decretar cuando de produzcan situaciones que implican alteraciones graves de la normalidad, como crisis sanitarias o paralización de los servicios públicos esenciales para la comunidad. Página - 17 - de 19"
+      ],
+      "correct": 2
+    }
+  ]
+}

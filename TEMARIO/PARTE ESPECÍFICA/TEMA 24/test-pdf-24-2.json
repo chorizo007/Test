@@ -1,0 +1,276 @@
+{
+  "title": "Tema 24 - Test del PDF: Tema 24. Test . Ley Dependencia.",
+  "sourcePdf": "Tema 24. Test . Ley Dependencia..pdf",
+  "questions": [
+    {
+      "q": "¿En qué fecha se aprueba la Ley de Promoción de la Autonomía Personal y Atención a las Personas en Situación de Dependencia?:",
+      "options": [
+        "El 4 de diciembre de 2.006.",
+        "El 14 de diciembre de 2.006.",
+        "El 24 de diciembre de 2.006."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la UE las políticas de dependencia deben basarse:",
+      "options": [
+        "En la particularidad, la alta calidad y las intervenciones puntuales.",
+        "En la globalidad, la solidaridad y la alta calidad.",
+        "En la universalidad, la alta calidad y la sostenibilidad en el tiempo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La dependencia en España está fundamentalmente asociada:",
+      "options": [
+        "Al envejecimiento.",
+        "A la discapacidad.",
+        "A la siniestralidad vial y laboral."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El modelo de cuidado de personas dependientes, en nuestro país, ha estado fundamentalmente basado:",
+      "options": [
+        "El modelo sanitario.",
+        "El modelo subsidiario.",
+        "El modelo de apoyo informal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ley de Dependencia es:",
+      "options": [
+        "Una Ley Estatal.",
+        "Son un conjunto de Leyes aprobadas por las Comunidades Autónomas.",
+        "Es normativa de la Unión Europea."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Quién va a garantizar a los ciudadanos los derechos mínimos relacionados con la aplicación de la Ley de Dependencia?:",
+      "options": [
+        "El Estado.",
+        "Las Comunidades Autónomas.",
+        "Las Entidades Locales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el concepto de dependencia, la Ley hace referencia a:",
+      "options": [
+        "Su carácter crónico.",
+        "Su carácter puntual.",
+        "Su carácter permanente. Página - 2 - de 7"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la Ley 39/2.006, el concepto de “necesidades de apoyo para la autonomía personal” son las que requieren:",
+      "options": [
+        "Todas las personas con discapacidad.",
+        "Las personas con discapacidad física.",
+        "Las personas con discapacidad mental o intelectual."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los cuidados no profesionales son prestados:",
+      "options": [
+        "Por personas pertenecientes a la familia de personas en situación de dependencia.",
+        "Por personas del entorno de personas en situación de dependencia.",
+        "Las opciones a y b son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los cuidados profesionales pueden ser prestados:",
+      "options": [
+        "Por instituciones con ánimo de lucro.",
+        "Por profesionales autónomos.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Una de las siguientes opciones no es considerada como un principio de la Ley de Dependencia:",
+      "options": [
+        "La integración de las prestaciones establecidas en esta Ley en las redes de Servicios Sanitarios de las Comunidades Autónomas.",
+        "La inclusión de la perspectiva de género, teniendo en cuenta las distintas necesidades de mujeres y hombres.",
+        "La atención preferente a las personas en situación de gran dependencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los titulares de los derechos relacionados con la Ley de Dependencia deben haber residido en territorio español?:",
+      "options": [
+        "Durante 10 años, de los cuales 5 deben ser inmediatamente anteriores a la fecha de la presentación de la solicitud.",
+        "Durante 5 años, de los cuales 2 deben ser inmediatamente anteriores a la fecha de la presentación de la solicitud.",
+        "Durante 8 años, de los cuales 3 deben ser inmediatamente anteriores a la fecha de la presentación de la solicitud."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cómo se denomina el instrumento que permite la cooperación para la articulación del Sistema de Atención a la Dependencia?:",
+      "options": [
+        "El Consejo Sectorial del SAAD.",
+        "El Consejo Territorial del SAAD.",
+        "El Consejo Territorial de Servicios Sociales y del SAAD. Página - 3 - de 7"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es función del Consejo Territorial de Servicios Sociales y del SAAD?:",
+      "options": [
+        "Aprobar el presupuesto anual dedicado a la atención a la dependencia.",
+        "Acordar el baremo en relación a los criterios básicos del procedimiento de valoración y de las características de los órganos de valoración.",
+        "Acordar planes, proyectos y programas conjuntos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Es función de la Administración General del Estado:",
+      "options": [
+        "Determinar el nivel mínimo de protección garantizado para cada beneficiario del Sistema.",
+        "Determinar la financiación pública anualmente en la Ley de Presupuestos Generales del Estado.",
+        "Las opciones a y b son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la dependencia, pueden aportar niveles de protección adicionales al fijado por la Administración General del Estado:",
+      "options": [
+        "Las Comunidades Autónomas.",
+        "Las Entidades Locales.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es una competencia de las Entidades Locales en relación con la Dependencia:",
+      "options": [
+        "Asegurar la elaboración de los correspondientes Programas Individuales de Atención.",
+        "Participar en la gestión de los servicios de atención a las personas en situación de dependencia.",
+        "Participar en el Consejo Territorial."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las prestaciones de atención a la dependencia, pueden tener la naturaleza de:",
+      "options": [
+        "Servicios y prestaciones económicas.",
+        "Servicios y pensiones.",
+        "Pensiones y prestaciones económicas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la dependencia, tienen carácter prioritario:",
+      "options": [
+        "Las prestaciones económicas vinculadas al servicio.",
+        "Los servicios del Catálogo.",
+        "Las prestaciones económicas para ser atendidos por cuidadores no profesionales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación al servicio de Teleasistencia, la Ley señala que:",
+      "options": [
+        "Se presta a personas que no reciban servicios de atención residencial.",
+        "Se presta a personas que reciban servicios de atención residencial.",
+        "No señala nada al respecto. Página - 4 - de 7"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ley de Dependencia no prevé:",
+      "options": [
+        "Centros de Día para menores de 65 años.",
+        "Centros de Día para mayores de 80 años.",
+        "Centros de Noche."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las prestaciones y servicios recogidos en la Ley de Dependencia se integran en:",
+      "options": [
+        "La red de Servicios Sociales de las respectivas Comunidades Autónomas.",
+        "La red de Servicios Sanitarios de las respectivas Comunidades Autónomas.",
+        "La red de Servicios Sociales de las respectivas Entidades Locales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es una característica de la prestación económica vinculada al servicio:",
+      "options": [
+        "Es una prestación de pago único.",
+        "Solamente se reconocen cuando no sea posible el acceso a un servicio público de atención y cuidado.",
+        "Están en todo caso vinculadas a la adquisición de un servicio."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La prestación económica de asistencia personal tiene como finalidad:",
+      "options": [
+        "La promoción de personas con dependencia en cuyo entorno no pueden encontrarse los servicios necesarios.",
+        "La promoción de personas con dependencia que no pueden ser atendidos por cuidadores no profesionales.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuántos grados de dependencia reconoce la Ley?:",
+      "options": [
+        "Tres grados.",
+        "Cuatro grados.",
+        "Cinco grados."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Quién determina los órganos de valoración de la situación de dependencia?:",
+      "options": [
+        "El Estado.",
+        "El Consejo Territorial.",
+        "Las Comunidades Autónomas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El inicio del procedimiento para el reconocimiento de la dependencia puede hacerse:",
+      "options": [
+        "A instancia de la persona interesada.",
+        "A instancia del representante de la persona interesada.",
+        "Las opciones a y b son correctas. Página - 5 - de 7"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El reconocimiento de la dependencia:",
+      "options": [
+        "Tiene validez en toda la Unión Europea.",
+        "Tiene validez en todo el Estado.",
+        "Tiene validez en la Comunidad Autónoma."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación al PIA, una de las siguientes opciones no es correcta:",
+      "options": [
+        "Es establecido desde los Servicios Sociales correspondientes.",
+        "Es establecido desde los Servicios Sanitarios correspondientes.",
+        "Determina las modalidades de atención más adecuadas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El PIA será revisado:",
+      "options": [
+        "A instancia de la persona interesada.",
+        "De oficio o con motivo del traslado a otra Comunidad Autónoma.",
+        "Todas las opciones anteriores son correctas. Página - 6 - de 7"
+      ],
+      "correct": 2
+    }
+  ]
+}

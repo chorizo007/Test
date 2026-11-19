@@ -1,0 +1,951 @@
+{
+  "title": "Tema 27 - Test del PDF: Tema 27. Test . RMI.",
+  "sourcePdf": "Tema 27. Test . RMI..pdf",
+  "questions": [
+    {
+      "q": "¿En que país europeo se aprobó la primera renta mínima?:",
+      "options": [
+        "En Bélgica.",
+        "En Francia.",
+        "En Dinamarca."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué Comunidad Autónoma se aprobó por primera vez una renta mínima en España?:",
+      "options": [
+        "En el País Vasco.",
+        "En Navarra.",
+        "En Madrid."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En qué año se aprobó la primera renta mínima en España?:",
+      "options": [
+        "En 1.989.",
+        "En 1.990.",
+        "En 1.991."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cómo se denomina la renta mínima en la Comunidad de Madrid?:",
+      "options": [
+        "Renta Garantizada de Ciudadanía.",
+        "Renta Mínima Garantizada.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son características de las rentas mínimas en nuestro país:",
+      "options": [
+        "Que constituyen la última barrera en la lucha contra la pobreza y la exclusión social.",
+        "Que se desarrollan en nuestro país a lo largo de la primera década del 2.000.",
+        "Que han conformado en las diferentes Comunidades Autónomas un conjunto homogéneo de instrumentos de política social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a las rentas mínimas podemos afirmar que:",
+      "options": [
+        "Es una prestación del sistema público de desempleo.",
+        "Es una prestación del sistema público de la Seguridad Social.",
+        "Es una prestación del sistema público de servicios sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La renta mínima:",
+      "options": [
+        "Depende de la legislación específica de Servicios Sociales de las Comunidades Autónomas.",
+        "Los presupuestos de las rentas mínimas dependen del Estado.",
+        "Ambas opciones son correctas. Página - 2 - de 19"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El antecedente a la Renta Mínima de Inserción de la Comunidad de Madrid:",
+      "options": [
+        "Fue el Ingreso Madrileño de Integración.",
+        "Fue establecido en el año 1.990.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Como prestación de servicios sociales, la renta mínima (señala la opción incorrecta):",
+      "options": [
+        "Implica un derecho subjetivo.",
+        "Supone un derecho personal, intransferible e inembargable.",
+        "Es un derecho ligado a situación de desempleo o discapacidad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las rentas mínimas se centran en la lucha:",
+      "options": [
+        "Contra la pobreza.",
+        "Contra la marginación.",
+        "Contra la exclusión social."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podemos definir la exclusión social como un fenómeno (señala la opción incorrecta):",
+      "options": [
+        "Estructural.",
+        "Económico.",
+        "Multidimensional."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué artículo de la Declaración Universal de Derechos Humanos se recoge que “toda persona tiene derecho a un nivel de vida adecuado”?:",
+      "options": [
+        "En el artículo 11.",
+        "En el artículo 14.",
+        "En el artículo 25."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo del Pacto Internacional de Derechos Económicos, Sociales y Políticos se establece el derecho “a un nivel de vida adecuado” como fundamento de la protección social en casos de vulnerabilidad o exclusión social?:",
+      "options": [
+        "En el artículo 11.",
+        "En el artículo 14.",
+        "En el artículo 25."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuál de los siguientes principios del crecimiento definido en la Estrategia Europa 2.020 está definido de manera específica con las políticas de rentas mínimas?:",
+      "options": [
+        "El crecimiento inteligente.",
+        "El crecimiento sostenible.",
+        "El crecimiento integrador. Página - 3 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué documento de la Unión Europea reconoce en su artículo 34 el derecho de los ciudadanos a un apoyo social para combatir la exclusión social y la pobreza?:",
+      "options": [
+        "La Carta Social Europea.",
+        "La Carta de los Derechos Fundamentales de la Unión Europea.",
+        "El Pilar Europeo de los Derechos Sociales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala cuál es la Ley que regula en nuestra Comunidad la renta mínima de inserción?:",
+      "options": [
+        "La Ley 11/2.002 de 27 de diciembre.",
+        "La Ley 15/2.001 de 27 de diciembre.",
+        "La Ley 21/2.001, de 27 de diciembre."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El antecedente de la renta mínima de inserción de la Comunidad de Madrid es:",
+      "options": [
+        "El Ingreso Mínimo de Integración.",
+        "El Ingreso Mínimo de Inserción.",
+        "El Ingreso Madrileño de Integración."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ley de Renta Mínima de Inserción de la Comunidad de Madrid:",
+      "options": [
+        "Reconoce un derecho.",
+        "Reconoce dos derechos.",
+        "Reconoce tres derechos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley de Renta Mínima de Inserción se desarrolla a lo largo de:",
+      "options": [
+        "4 Títulos y 43 artículos.",
+        "5 Títulos y 53 artículos.",
+        "6 Títulos y 63 artículos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ley de Renta Mínima de Inserción de la Comunidad de Madrid fue aprobada:",
+      "options": [
+        "Por la Junta de Gobierno de la Ciudad de Madrid.",
+        "Por la Asamblea Legislativa de la Comunidad de Madrid.",
+        "Por el Pleno de la Ciudad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El desarrollo reglamentario de la Renta Mínima de Inserción de la Comunidad de Madrid fue aprobado mediante:",
+      "options": [
+        "Real Decreto.",
+        "Decreto.",
+        "Decreto Ley. Página - 4 - de 19"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El reglamento de la Renta Mínima de la Comunidad de Madrid es desarrollado en:",
+      "options": [
+        "El Decreto 147/2.002.",
+        "El Decreto 126/2.014.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley de Renta Mínima de Inserción de la Comunidad de Madrid se estructura:",
+      "options": [
+        "En tres Títulos.",
+        "En cuatro Títulos.",
+        "En cinco Títulos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El derecho a la Renta Mínima de Inserción de la Comunidad de Madrid se regula:",
+      "options": [
+        "En el Título I de la Ley.",
+        "En el Título II de la Ley.",
+        "En el Título III de la Ley."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El derecho a las medidas de inserción de la Comunidad de Madrid se regulan:",
+      "options": [
+        "En el Título I de la Ley.",
+        "En el Título II de la Ley.",
+        "En el Título III de la Ley."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No se regulan en el Título IV de la Ley 15/2.001:",
+      "options": [
+        "El procedimiento de la prestación económica.",
+        "Los órganos de seguimiento y coordinación.",
+        "La financiación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La prestación económica de la renta mínima podrá ser percibida:",
+      "options": [
+        "Por aquellas personas que acrediten tener residencia legal en la Comunidad de Madrid.",
+        "Por aquellas personas que residan habitualmente en la Comunidad de Madrid.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los apoyos personalizados para la inserción social y laboral podrán ser garantizados:",
+      "options": [
+        "A aquellas personas que acrediten tener residencia legal en la Comunidad de Madrid.",
+        "A aquellas personas que residan habitualmente en la Comunidad de Madrid.",
+        "Ninguna de las opciones anteriores es correcta. Página - 5 - de 19"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los apoyos personalizados previstos en la Ley de Renta Mínima de Inserción de la Comunidad de Madrid tienen como finalidad:",
+      "options": [
+        "Prevenir la exclusión social.",
+        "Favorecer la incorporación al empleo y a la integración social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La renta mínima tiene por finalidad satisfacer las necesidades:",
+      "options": [
+        "Contempladas en el artículo 140 del Código Civil.",
+        "Contempladas en el artículo 141 del Código Civil.",
+        "Contempladas en el artículo 142 del Código Civil."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a las pensiones a las que los perceptores de la renta mínima pudieran tener derecho, la renta mínima:",
+      "options": [
+        "Tiene carácter subsidiario.",
+        "Tiene carácter complementario.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a los ingresos que pudieran tener los perceptores de la renta mínima, la renta mínima:",
+      "options": [
+        "Tiene carácter subsidiario.",
+        "Tiene carácter complementario.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La renta mínima se otorga con carácter alimenticio:",
+      "options": [
+        "A su titular.",
+        "A todos los miembros de la unidad de convivencia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La renta mínima tiene carácter intransferible, con lo que:",
+      "options": [
+        "No puede ser objeto de cesión, retención o embargo.",
+        "No puede ofrecerse en garantía de obligaciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El requisito de residencia en la Comunidad de Madrid para acceder a la prestación económica de la RMI es de:",
+      "options": [
+        "Dos años.",
+        "Un año.",
+        "Seis meses. Página - 6 - de 19"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para acceder a la RMI es necesario acreditar:",
+      "options": [
+        "Residencia efectiva y continuada en la Comunidad de Madrid.",
+        "Residencia legal y continuada en la Comunidad de Madrid.",
+        "Residencia efectiva y legal en la Comunidad de Madrid."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se puede acceder a la renta mínima de inserción de la Comunidad de Madrid:",
+      "options": [
+        "A partir de los 21 años.",
+        "A partir de los 23 años.",
+        "A partir de los 25 años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La edad máxima para acceder a la renta mínima de inserción de la Comunidad de Madrid es:",
+      "options": [
+        "De 55 años.",
+        "De 60 años.",
+        "De 65 años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se puede acceder a la RMI siendo menor de 25 años y mayor de 65, si:",
+      "options": [
+        "Tienen menores a su cargo.",
+        "Tienen personas con discapacidad a su cargo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se podría acceder a la renta mínima de inserción teniendo entre 18 y 25 años:",
+      "options": [
+        "Si se ha estado tutelado por la Comunidad de Madrid antes de alcanzar la mayoría de edad.",
+        "Si se encuentra en situación de orfandad absoluta.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se puede ser titular de la prestación económica de renta mínima:",
+      "options": [
+        "Si se acredita situación de necesidad.",
+        "Si se acredita no ser titular de pensión o prestación análoga de ingresos mínimos.",
+        "Si se acredita ser cuidador de una persona en situación de dependencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para acceder a la RMI es necesario acreditar constituir unidad de convivencia:",
+      "options": [
+        "Por un período no inferior a los tres meses.",
+        "Por un período no inferior a los seis meses.",
+        "Por un período no inferior a los doce meses. Página - 7 - de 19"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para acceder a la RMI deben solicitar previamente de los organismos correspondientes las pensiones o prestaciones:",
+      "options": [
+        "La persona solicitante titular.",
+        "Los miembros de la unidad de convivencia que pudieran tener derecho a ellas.",
+        "Ambas opciones con correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es requisito para acceder a la RMI:",
+      "options": [
+        "Formalizar el plan individual de inserción preceptivo.",
+        "Formalizar el programa individual de inserción preceptivo.",
+        "Formalizar el proyecto individual de inserción preceptivo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En situaciones de extrema necesidad se podrá acceder a la RMI sin cumplir alguno de los requisitos exigidos en la Ley. ¿Qué requisito no se puede excepcionar en ningún caso?:",
+      "options": [
+        "El requisito de residencia permanente.",
+        "El requisito de formar unidad de convivencia.",
+        "Todos los requisitos se pueden excepcionar."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se considera unidad de convivencia a la persona solicitante y quienes vivan con ella:",
+      "options": [
+        "Por unión matrimonial.",
+        "Por unión de hecho.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se considera unidad de convivencia a los parientes del solicitante:",
+      "options": [
+        "Hasta el cuarto grado de consanguinidad.",
+        "Hasta el tercer grado de consanguinidad.",
+        "Hasta el segundo grado de consanguinidad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se considera unidad de convivencia a los parientes del solicitante:",
+      "options": [
+        "Hasta el cuarto grado de afinidad.",
+        "Hasta el tercer grado de afinidad.",
+        "Hasta el segundo grado de afinidad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Pueden constituirse como miembros de una unidad de convivencia personas que residan en centros de titularidad pública de estancia permanente?:",
+      "options": [
+        "En ningún caso.",
+        "Solo de manera excepcional.",
+        "Solo si no cumplen los requisitos para acceder a las pensiones no contributivas. Página - 8 - de 19"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El principal criterio para constituirse como unidad de convivencia independiente es:",
+      "options": [
+        "Tener a su cargo hijos menores de edad no emancipados.",
+        "Tener a su cargo personas con discapacidad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se entiende que la persona solicitante carece de recursos económicos, si sus rendimientos mensuales son inferiores:",
+      "options": [
+        "A la cuantía vigente de la pensión no contributiva de la Seguridad Social en cómputo anual prorrateado a catorce meses.",
+        "A la cuantía vigente de la pensión no contributiva de la Seguridad Social en cómputo anual prorrateado a doce meses.",
+        "A la cuantía vigente de la pensión no contributiva de la Seguridad Social en cómputo anual prorrateado a diez meses."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se concederá la prestación de RMI cuando la obligación civil de prestar alimentos no pueda hacerse efectiva:",
+      "options": [
+        "Por la existencia de malos tratos.",
+        "Por relaciones familiares deterioradas o inexistentes.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se considera que la unidad de convivencia dispone de recursos suficiente si cualquiera de sus integrantes:",
+      "options": [
+        "Es despedido de un trabajo.",
+        "Rechaza una oferta de empleo adecuada.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Entre los requisitos relacionados con la RMI no se pueden rechazar ofertas de empleo adecuadas:",
+      "options": [
+        "A las capacidades.",
+        "A las habilidades.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es requisito aceptar ofertas de empleo adecuadas:",
+      "options": [
+        "Únicamente al solicitar la prestación económica.",
+        "Mientras se percibe la prestación.",
+        "Ninguna de las opciones anteriores es correcta. Página - 9 - de 19"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "A los efectos del reconocimiento de la prestación, se considera que la unidad de convivencia dispone de recursos económicos suficientes si cualquiera de sus miembros ha causado baja voluntaria en un trabajo o rechazan una oferta de empleo adecuada:",
+      "options": [
+        "En los doce meses inmediatamente anteriores a la tramitación de la solicitud.",
+        "En los seis meses inmediatamente anteriores a la tramitación de la solicitud.",
+        "En el mes inmediatamente anterior a la tramitación de la solicitud."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La cuantía de la renta mínima de inserción está integrada por la suma de una prestación mensual básica y un complemento mensual variable, que está en función:",
+      "options": [
+        "De los miembros que forman la unidad de convivencia.",
+        "De los ingresos de la unidad de convivencia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El importe de la RMI se fijará:",
+      "options": [
+        "Mensualmente en la Ley de Presupuestos Generales de la Comunidad de Madrid.",
+        "Anualmente en la Ley de Presupuestos de la Consejería con competencias en materia de servicios sociales.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La renta mínima de inserción no podrá tener un importe superior:",
+      "options": [
+        "Al salario mínimo interprofesional, en cómputo mensual.",
+        "A la prestación básica de desempleo de nivel contributivo, en cómputo mensual.",
+        "A la prestación básica de desempleo de nivel no contributivo, en cómputo mensual."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El importe mensual de la prestación se reducirá proporcionalmente si en el mismo alojamiento conviven varias unidades de convivencia:",
+      "options": [
+        "Si existen entre ellos vínculos de parentesco.",
+        "Si no existen entre ellos vínculos de parentesco.",
+        "En ambos casos se reducirá proporcionalmente la cuantía del importe mensual de la RMI."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El derecho a la percepción de la renta mínima se prolongará:",
+      "options": [
+        "Por un período máximo de dos años.",
+        "Por un período máximo de cinco años.",
+        "Ninguna de las respuestas anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los perceptores de la renta mínima deben acreditar el cumplimiento de los requisitos:",
+      "options": [
+        "Cada seis meses.",
+        "Cada año.",
+        "Al finalizar la concesión de la prestación. Página - 10 - de 19"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál de las siguientes obligaciones de los perceptores de RMI debe ser asumida por todos los miembros de la unidad de convivencia?:",
+      "options": [
+        "Acudir personalmente a las entrevistas concertadas por los profesionales de los servicios sociales.",
+        "No causar baja voluntaria en un trabajo ni rechazar oferta de empleo adecuada.",
+        "Reintegrar, en su caso, las prestaciones indebidamente percibidas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Es una obligación de los titulares de la prestación económica de la RMI garantizar la asistencia a la escuela:",
+      "options": [
+        "Activa.",
+        "Continuada.",
+        "Además de las opciones anteriores, permanente."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El plazo máximo de suspensión temporal de la renta mínima nunca podrá ser superior:",
+      "options": [
+        "A doce meses.",
+        "A seis meses.",
+        "A tres meses."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Será necesaria la resolución administrativa motivada para adoptar:",
+      "options": [
+        "La suspensión temporal de la renta mínima.",
+        "La suspensión cautelar de la renta mínima.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La suspensión cautelar de la RMI se puede adoptar por un plazo máximo:",
+      "options": [
+        "De un mes.",
+        "De tres meses.",
+        "De seis meses."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Tiene la condición de medida provisional:",
+      "options": [
+        "La suspensión temporal.",
+        "La suspensión cautelar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se podrá imponer una suspensión temporal de la RMI (señala la opción incorrecta):",
+      "options": [
+        "Por la pérdida transitoria u ocasional de alguno de los requisitos exigidos.",
+        "Por imposición de sanción por infracción grave.",
+        "Por imposición de sanción por infracción leve. Página - 11 - de 19"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se podrá imponer la suspensión temporal de la RMI:",
+      "options": [
+        "Por la realización de un trabajo de duración inferior a doce meses, por el que se perciba una retribución igual o superior al de la prestación económica.",
+        "Por la realización de un trabajo de duración inferior a diez meses, por el que se perciba una retribución igual o superior al de la prestación económica.",
+        "Por la realización de un trabajo de duración superior a doce meses, por el que se perciba una retribución igual o superior al de la prestación económica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Sera necesaria la previa audiencia del interesado:",
+      "options": [
+        "En la suspensión temporal de la RMI.",
+        "En la extinción de la RMI.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Será causa de extinción de la prestación económica de RMI:",
+      "options": [
+        "La imposición de sanción por infracción grave.",
+        "La imposición de sanción por infracción muy grave.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El procedimiento para la concesión de la RMI se iniciará:",
+      "options": [
+        "Siempre mediante solicitud de los interesados.",
+        "De oficio en casos de extrema necesidad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La solicitud de la RMI deberá presentarse preferentemente:",
+      "options": [
+        "En cualquier centro municipal de servicios sociales.",
+        "En la Consejería con competencias en materia de servicios sociales.",
+        "En el centro municipal de servicios sociales correspondiente al domicilio de la persona solicitante."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las solicitudes de la prestación de RMI deben ir acompañadas:",
+      "options": [
+        "De los documentos que se determinen para justificar el cumplimiento de los requisitos exigidos.",
+        "De cuantos documentos los solicitantes estimen convenientes para precisar o completar los datos requeridos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El centro municipal de servicios sociales, en relación al procedimiento de tramitación de la renta mínima, asume:",
+      "options": [
+        "La iniciación del procedimiento.",
+        "La instrucción del procedimiento.",
+        "Ambas opciones son correctas. Página - 12 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué plazo tiene el centro municipal de servicios sociales para realizar la instrucción de las solicitudes de RMI?:",
+      "options": [
+        "Un mes desde la fecha de presentación de la solicitud.",
+        "Dos meses desde la fecha de presentación de la solicitud.",
+        "Tres meses desde la fecha de presentación de la solicitud."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Es competencia de la Consejería con competencias en materia de Servicios Sociales:",
+      "options": [
+        "La valoración de la RMI.",
+        "La resolución de la RMI.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la valoración de la prestación económica de la RMI los interesados pueden aportar, antes de la resolución:",
+      "options": [
+        "Alegaciones.",
+        "Documentos y otros elementos de juicio.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El plazo de resolución de la solicitud de RMI, desde la fecha de entrada del expediente en la Consejería será:",
+      "options": [
+        "De un mes.",
+        "De tres meses.",
+        "De cuatro meses."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Debe estar suficiente motivada:",
+      "options": [
+        "La resolución de concesión de la RMI.",
+        "La resolución de denegación de la RMI.",
+        "Ambas resoluciones requieren resolución motivada."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Contra las resoluciones administrativas de concesión, denegación, modificación, suspensión o extinción del derecho a la prestación de la renta de inserción se podrán interponer:",
+      "options": [
+        "Recursos administrativos.",
+        "Recursos jurisdiccionales.",
+        "Ambas opciones son correctas. Página - 13 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La negativa injustificada a cumplir el programa individual de inserción es considerada:",
+      "options": [
+        "Una infracción leve.",
+        "Una infracción grave.",
+        "Una infracción muy grave."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La negativa reiterada a cumplir el programa individual de inserción es considerada:",
+      "options": [
+        "Una infracción leve.",
+        "Una infracción grave.",
+        "Una infracción muy grave."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La utilización de la prestación de RMI para fines distintos a los establecidos en el artículo 142 del Código Civil es considerada:",
+      "options": [
+        "Una infracción leve.",
+        "Una infracción grave.",
+        "Una infracción muy grave."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La actuación fraudulenta del beneficiario en la percepción inicial y mantenimiento de la prestación, es considerada:",
+      "options": [
+        "Una infracción leve.",
+        "Una infracción grave.",
+        "Una infracción muy grave."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué tipo de infracciones serán sancionadas mediante apercibimiento escrito?:",
+      "options": [
+        "Las infracciones leves.",
+        "Las infracciones graves.",
+        "Las infracciones muy graves."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las infracciones leves serán sancionadas con la suspensión del pago de la prestación:",
+      "options": [
+        "Por un período de uno a tres meses.",
+        "Por un período de uno a cuatro meses.",
+        "Por un período de uno a seis meses."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las infracciones graves se sancionan con la extinción de la prestación, que no podrá ser solicitada de nuevo hasta que hayan transcurrido:",
+      "options": [
+        "Entre uno y tres meses.",
+        "Entre uno y seis meses.",
+        "Entre tres y seis meses. Página - 14 - de 19"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las infracciones muy graves se sancionan con la extinción de la prestación, que no podrá ser solicitada de nuevo hasta que hayan transcurrido:",
+      "options": [
+        "Entre seis y ocho meses.",
+        "Entre seis y diez meses.",
+        "Entre seis y doce meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La finalidad del programa individual de inserción es favorecer:",
+      "options": [
+        "La incorporación laboral.",
+        "La integración sanitaria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los programas individuales de inserción son elaborados:",
+      "options": [
+        "Por el centro municipal de servicios sociales.",
+        "Por entidades sin ánimo de lucro.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los programas individuales de inserción son elaborados:",
+      "options": [
+        "Exclusivamente para las personas titulares de la prestación de RMI.",
+        "Exclusivamente para las personas titulares de la prestación de RMI y el resto de los miembros de la unidad de convivencia.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La elaboración de los programas individuales de inserción debe contar con:",
+      "options": [
+        "La participación de los usuarios.",
+        "El consentimiento de los usuarios.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "De manera excepcional los programas individuales de inserción podrán ser elaborados por:",
+      "options": [
+        "Entidades administrativas distintas de los centros municipales de servicios sociales.",
+        "Entidades sociales distintas de los centros municipales de servicios sociales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En todo caso se elaborará un programa individual de inserción:",
+      "options": [
+        "Para las personas titulares de la prestación de la RMI.",
+        "Para otros miembros de la unidad de convivencia que sean mayores de edad.",
+        "Ambas opciones son correctas. Página - 15 - de 19"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los programas individuales de inserción recogerán actuaciones relacionadas:",
+      "options": [
+        "Con la búsqueda de empleo.",
+        "Con el acceso a servicios de salud.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En los supuestos de perceptores de la renta mínima, el PII se iniciará:",
+      "options": [
+        "Dentro del mes siguiente a la fecha de concesión de la prestación.",
+        "Dentro de los dos meses siguientes a la fecha de concesión de la prestación.",
+        "Dentro de los tres meses siguientes a la fecha de concesión de la prestación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los PII de las personas perceptoras de la RMI tendrán una duración semestral, que será revisada semestralmente. Se elaborará un nuevo PII:",
+      "options": [
+        "En el plazo de dos años.",
+        "En el plazo de tres años.",
+        "En el plazo de cuatro años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los proyectos de integración son actividades organizadas dirigidas:",
+      "options": [
+        "A las familias.",
+        "A los grupos.",
+        "A las comunidades."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Proyectos de Integración podrán ser promovidos (señala la opción incorrecta):",
+      "options": [
+        "Por los centros de educación de personas adultas.",
+        "Por las Corporaciones Locales.",
+        "Por las entidades de iniciativa social sin ánimo de lucro."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Planes contra la Exclusión podrán ser elaborados:",
+      "options": [
+        "Por la Comunidad de Madrid.",
+        "Por los Ayuntamientos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es competencia Autonómica en relación a la RMI:",
+      "options": [
+        "La prestación de los servicios de apoyo personalizados.",
+        "La elaboración de las normas de desarrollo.",
+        "La aprobación de los Planes Regionales. Página - 16 - de 19"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son competencias municipales en materia de aplicación de la RMI (señala la opción falsa):",
+      "options": [
+        "La tramitación administrativa de la prestación económica en sus fases de iniciación y suspensión.",
+        "El seguimiento de la participación de las personas incluidas en los programas individuales de inserción.",
+        "La cooperación con el Gobierno regional en la aplicación de las medidas contempladas en la Ley."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ley contempla, como órganos de seguimiento y coordinación de la Ley 15/2.001 las siguientes Comisiones (señala la opción falsa):",
+      "options": [
+        "Comisión de Transparencia.",
+        "Comisión de Coordinación.",
+        "Comisión de Valoración. Página - 17 - de 19"
+      ],
+      "correct": 0
+    }
+  ]
+}

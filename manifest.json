@@ -1,31 +1,248 @@
 {
   "parteComun": [
-    "TEMARIO/PARTE COMUN/TEMA 1/test1.json",
-    "TEMARIO/PARTE COMUN/TEMA 2/test2.json",
-    "TEMARIO/PARTE COMUN/TEMA 3/test3.json",
-    "TEMARIO/PARTE COMUN/TEMA 4/test4.json",
-    "TEMARIO/PARTE COMUN/TEMA 5/test5.json",
-    "TEMARIO/PARTE COMUN/TEMA 6/test6.json",
-    "TEMARIO/PARTE COMUN/TEMA 7/test7.json",
-    "TEMARIO/PARTE COMUN/TEMA 8/test8.json",
-    "TEMARIO/PARTE COMUN/TEMA 9/test9.json",
-    "TEMARIO/PARTE COMUN/TEMA 10/test10.json"
+    {
+      "title": "Parte Común - Tema I: Constitución, Gobierno y Administración",
+      "test": "TEMARIO/PARTE COMUN/TEMA 1/test1.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 1/test-pdf-1-1.json"
+        },
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 1/test-pdf-1-2.json"
+        },
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 1/test-pdf-1-3.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema II: Organización Territorial del Estado",
+      "test": "TEMARIO/PARTE COMUN/TEMA 2/test2.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 2/test-pdf-2-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema III: Organización política y administrativa del Ayuntamiento",
+      "test": "TEMARIO/PARTE COMUN/TEMA 3/test3.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 3/test-pdf-3-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema IV: Organización administrativa del Ayuntamiento de Madrid",
+      "test": "TEMARIO/PARTE COMUN/TEMA 4/test4.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 4/test-pdf-4-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema V: Reglamento Orgánico del Gobierno y Administración del Ayuntamiento de Madrid",
+      "test": "TEMARIO/PARTE COMUN/TEMA 5/test5.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 5/test-pdf-5-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema VI: Distritos de Madrid",
+      "test": "TEMARIO/PARTE COMUN/TEMA 6/test6.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 6/test-pdf-6-1.json"
+        },
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 6/test-pdf-6-2.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema VII: Estatuto Básico del Empleado Público",
+      "test": "TEMARIO/PARTE COMUN/TEMA 7/test7.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 7/test-pdf-7-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema VIII: Transparencia y acceso a la información",
+      "test": "TEMARIO/PARTE COMUN/TEMA 8/test8.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 8/test-pdf-8-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema IX: Procedimiento Administrativo Común",
+      "test": "TEMARIO/PARTE COMUN/TEMA 9/test9.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 9/test-pdf-9-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Común - Tema X: Régimen Jurídico del Sector Público",
+      "test": "TEMARIO/PARTE COMUN/TEMA 10/test10.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE COMUN/TEMA 10/test-pdf-10-1.json"
+        }
+      ]
+    }
   ],
   "parteEspecifica": [
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 15/test15.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 16/test16.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 17/test17.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 18/test18.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 19/test19.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 20/test20.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 21/test21.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 22/test22.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 23/test23.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 24/test24.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 25/test25.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 26/test26.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 27/test27.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 28/test28.json",
-    "TEMARIO/PARTE ESPECÍFICA/TEMA 29/test29.json"
+    {
+      "title": "Parte Específica - Tema 15: Sistemas de protección social en España",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 15/test15.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 16: Sistema público de servicios sociales y bienestar",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 16/test16.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 16/test-pdf-16-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 17: Los servicios sociales como sistema público de protección",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 17/test17.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 17/test-pdf-17-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 18: Política social en el marco europeo",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 18/test18.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 18/test-pdf-18-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 19: Ministerios con competencias en servicios sociales e igualdad",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 19/test19.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 19/test-pdf-19-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 20: Seguridad Social en España",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 20/test20.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 20/test-pdf-20-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 21: Voluntariado y legislación",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 21/test21.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 21/test-pdf-21-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 22: Consejería competente en servicios sociales de la Comunidad de Madrid",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 22/test22.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 22/test-pdf-22-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 23: Ley de Servicios Sociales de la Comunidad de Madrid",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 23/test23.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 23/test-pdf-23-1.json"
+        },
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 23/test-pdf-23-2.json"
+        },
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 23/test-pdf-23-3.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 24: Atención a la dependencia",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 24/test24.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 24/test-pdf-24-1.json"
+        },
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 24/test-pdf-24-2.json"
+        },
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 24/test-pdf-24-3.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 25: Área de Gobierno de Políticas Sociales y distritos",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 25/test25.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 25/test-pdf-25-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 26: Participación ciudadana en Madrid",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 26/test26.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 26/test-pdf-26-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 27: Renta Mínima de Inserción e Ingreso Mínimo Vital",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 27/test27.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 27/test-pdf-27-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 28: Cooperación al desarrollo",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 28/test28.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 28/test-pdf-28-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 29: Exclusión socioresidencial",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 29/test29.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 29/test-pdf-29-1.json"
+        }
+      ]
+    }
   ]
 }
