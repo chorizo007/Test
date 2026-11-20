@@ -1,0 +1,26 @@
+{
+  "title": "Parte Común - Tema XII: Haciendas Locales",
+  "source": "Test elaborado a partir del Real Decreto Legislativo 2/2004 y del temario local.",
+  "questions": [
+    {"q":"¿Qué norma contiene el régimen jurídico básico de las Haciendas Locales en el temario?", "options":["Real Decreto Legislativo 2/2004, por el que se aprueba el Texto Refundido de la Ley Reguladora de las Haciendas Locales","Ley 9/2017","Ley 31/1995"], "correct":0},
+    {"q":"¿Qué principio constitucional exige que las Haciendas Locales dispongan de medios suficientes?", "options":["Suficiencia de medios","Autarquía absoluta","Reserva presupuestaria"], "correct":0},
+    {"q":"¿Qué artículo constitucional establece la potestad originaria del Estado para establecer tributos?", "options":["Artículo 133","Artículo 14","Artículo 103"], "correct":0},
+    {"q":"¿Qué clase de potestad tributaria tienen las Corporaciones Locales?", "options":["Derivada","Originaria","Exclusiva"], "correct":0},
+    {"q":"¿Mediante qué instrumento ejercen las Entidades locales su potestad reglamentaria tributaria?", "options":["Ordenanzas fiscales","Decretos ministeriales","Sentencias judiciales"], "correct":0},
+    {"q":"¿Qué ordenanzas pueden regular la gestión, recaudación e inspección tributaria?", "options":["Ordenanzas generales de gestión, recaudación e inspección","Ordenanzas urbanísticas","Ordenanzas de circulación"], "correct":0},
+    {"q":"¿Qué recursos integran la Hacienda de las Entidades Locales según el artículo 2 del TRLRHL?", "options":["Tributos propios y participación en tributos estatales y autonómicos","Solo multas","Solo transferencias privadas"], "correct":0},
+    {"q":"¿Cuáles son tributos propios municipales según el temario?", "options":["Tasas, contribuciones especiales e impuestos","Solo tasas","Solo contribuciones"], "correct":0},
+    {"q":"¿Qué tributos constituyen ingresos sin contraprestación directa?", "options":["Los impuestos","Las tasas","Las subvenciones"], "correct":0},
+    {"q":"¿Qué tributos se exigen por la utilización privativa o aprovechamiento especial del dominio público?", "options":["Las tasas","Los impuestos","Las operaciones de crédito"], "correct":0},
+    {"q":"¿Qué tributo se basa en el aumento de valor de bienes como consecuencia de una obra pública?", "options":["La contribución especial","El precio público","La tasa"], "correct":0},
+    {"q":"¿Qué ingreso exige una prestación de servicios o realización de actividad bajo el Derecho público?", "options":["Tasa","Impuesto directo","Subvención"], "correct":0},
+    {"q":"¿Qué prestación puede exigirse por servicios solicitados voluntariamente pero no prestados en régimen de Derecho privado?", "options":["Precio público","Impuesto","Contribución especial"], "correct":0},
+    {"q":"¿Cuál es un impuesto municipal propio mencionado en el temario?", "options":["Impuesto sobre Bienes Inmuebles","IVA","Impuesto sobre la Renta"], "correct":0},
+    {"q":"¿Qué impuesto municipal grava las actividades económicas?", "options":["Impuesto sobre Actividades Económicas","Impuesto sobre Sociedades","IRPF"], "correct":0},
+    {"q":"¿Qué impuesto municipal grava los vehículos de tracción mecánica?", "options":["Impuesto sobre Vehículos de Tracción Mecánica","Impuesto de Circulación estatal","Impuesto sobre Hidrocarburos"], "correct":0},
+    {"q":"¿Qué impuesto municipal grava el incremento de valor de terrenos de naturaleza urbana?", "options":["Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana","Impuesto sobre Sucesiones","Impuesto sobre Donaciones"], "correct":0},
+    {"q":"¿Qué recurso local procede del patrimonio en régimen de Derecho privado?", "options":["Ingresos patrimoniales","Contribuciones especiales","Recargos tributarios"], "correct":0},
+    {"q":"¿Qué recursos financieros permiten financiar inversiones mediante devolución?", "options":["Operaciones de crédito","Sanciones","Prestaciones personales"], "correct":0},
+    {"q":"¿Qué tributos participan las Entidades locales además de sus recursos propios?", "options":["Participaciones en impuestos estatales y autonómicos","Únicamente impuestos municipales","Solo tasas locales"], "correct":0}
+  ]
+}

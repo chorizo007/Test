@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 33: Políticas de empleo",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "¿Cuál de los siguientes artículos de la Constitución no hace referencia al empleo?:",
+      "options": [
+        "El artículo 35.",
+        "El artículo 40.",
+        "El artículo 50."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 35 de la Constitución, tienen derecho al trabajo:",
+      "options": [
+        "Todas las personas.",
+        "Todos los ciudadanos.",
+        "Todos los españoles."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 35 de la Constitución, el trabajo:",
+      "options": [
+        "Es un derecho.",
+        "Es un deber.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Constitución en su artículo 40 garantiza:",
+      "options": [
+        "El pleno empleo.",
+        "Políticas orientadas al pleno empleo.",
+        "El empleo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según el artículo 41 de la Constitución las prestaciones ante situaciones de desempleo dependerán:",
+      "options": [
+        "Del régimen público de la Seguridad Social.",
+        "Del sistema público de Servicios Sociales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala cual es la actual Ley estatal de empleo:",
+      "options": [
+        "La Ley 1/2.021.",
+        "La Ley 2/2.022.",
+        "La Ley 3/2.023."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El contrato de trabajo puede celebrarse:",
+      "options": [
+        "Por escrito.",
+        "De palabra.",
+        "Ambas opciones son correctas. -- 2 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 3 -"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al período de prueba establecido en los contratos:",
+      "options": [
+        "Es obligatorio.",
+        "Si se acuerda debe fijarse por escrito en el contrato.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley 3/2.023 entiende en su ámbito de aplicación como “persona joven”:",
+      "options": [
+        "A las personas demandante de empleo menores de 35 años.",
+        "A las personas demandantes de empleo menores de 30 años.",
+        "A las personas demandantes de empleo menores de 25 años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La legislación estatal básica de empleo se regula mediante:",
+      "options": [
+        "Una Ley Orgánica.",
+        "Una Ley Ordinaria.",
+        "Una Real Decreto Legislativo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Ley 3/2.023 no se consideran como demandantes de los servicios públicos de empleo:",
+      "options": [
+        "Las Administraciones Públicas.",
+        "Las personas desempleadas u ocupadas.",
+        "Las personas, empresas o entidades empleadoras."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El conjunto de competencias y cualificaciones que refuerzan la capacidad de las personas para encontrar y conservar un trabajo decente, progresar profesionalmente y adaptarse a las condiciones del mercado de trabajo:",
+      "options": [
+        "Habilidades prelaborales.",
+        "Empleabilidad.",
+        "Formación profesional."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para que las acciones de intermediación o colocación laboral se consideren como tales:",
+      "options": [
+        "Deben llevarse a cabo exclusivamente por medios automatizados.",
+        "No deben llevarse exclusivamente por medios automatizados.",
+        "Pueden llevarse exclusivamente por medios automatizados."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se considera “colocación adecuada”:",
+      "options": [
+        "La colocación en la profesión demandada, de acuerdo con la formación, características profesionales, experiencia previa o intereses laborales de la persona trabajadora.",
+        "La colocación que corresponde con la profesión habitual de la persona trabajadora.",
+        "Ambas opciones son correctas. -- 3 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 4 -"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Pueden considerarse entidades colaboradoras aquellas personas físicas o jurídicas que colaboran con los servicios públicos de empleo, como, por ejemplo:",
+      "options": [
+        "Las entidades locales.",
+        "Los centros y entidades de formación.",
+        "Además de las anteriores, los interlocutores sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El contrato de trabajo puede ser firmado (señala la opción incorrecta):",
+      "options": [
+        "Por los mayores de edad.",
+        "Por los mayores de 16 años, con la autorización de sus padres.",
+        "Por los extranjeros, en cualquier caso."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Deben obligatoriamente constar por escrito:",
+      "options": [
+        "Todos los contratos, con independencia de su duración.",
+        "Todos los contratos con una duración superior a cuatro semanas.",
+        "Todos los contratos con una duración superior a dos semanas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los contratos indefinidos pueden ser:",
+      "options": [
+        "Siempre escritos.",
+        "Siempre a jornada completa.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los servicios públicos de empleo prestan servicios:",
+      "options": [
+        "A las personas ocupadas.",
+        "A las empresas.",
+        "Además de las opciones anteriores, a las personas desempleadas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El itinerario personalizado de empleo se constituye como un proceso:",
+      "options": [
+        "Individual.",
+        "Grupal.",
+        "Individual y grupal."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El itinerario individual y personalizado de empleo se constituye como:",
+      "options": [
+        "Un derecho para las personas desempleadas.",
+        "Un deber de los servicios públicos de empleo.",
+        "Ambas opciones son correctas. -- 4 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 5 -"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El acceso de las personas desempleadas a los servicios públicos de empleo se efectúa:",
+      "options": [
+        "De oficio.",
+        "Mediante su inscripción y recogida de datos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para acceder a la prestación contributiva por desempleo se requiere haber trabajado y cotizado:",
+      "options": [
+        "Al menos 420 días durante los seis años anteriores a la situación de desempleo.",
+        "Al menos 360 días durante los seis años anteriores a la situación de desempleo.",
+        "Al menos 280 días durante los seis años anteriores a la situación de desempleo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para acceder la prestación contributiva por desempleo, es requisito (señala la opción incorrecta):",
+      "options": [
+        "Inscribirse como demandante de empleo.",
+        "Mantener la inscripción durante todo el período de percepción.",
+        "En su caso, suscribir el compromiso de actividad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala cual es la temporalidad de la prestación contributiva por desempleo:",
+      "options": [
+        "Como mínimo, 120 días y como máximo, 520 días.",
+        "Como mínimo, 120 días y como máximo, 620 días.",
+        "Como mínimo 120 días y como máximo, 720 días."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La prestación por desempleo hay que solicitarla:",
+      "options": [
+        "En el plazo de los 15 días hábiles siguientes al último día trabajado.",
+        "En el plazo de los 30 días hábiles siguientes al último día trabajado.",
+        "En el plazo de los 60 días hábiles siguientes al último día trabajado."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El pago único es una medida de fomento de empleo que pretende facilitar:",
+      "options": [
+        "La puesta en marcha de iniciativas de formación permanente.",
+        "La puesta en marcha de iniciativas de autoempleo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El subsidio por desempleo es una ayuda económica para los desempleados:",
+      "options": [
+        "Que hayan agotado la prestación contributiva.",
+        "Que no cumplan todas las condiciones para recibir la prestación contributiva.",
+        "Ambas opciones son correctas. -- 5 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 6 -"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se puede solicitar el subsidio por desempleo si los ingresos propios:",
+      "options": [
+        "No superan el 85% del SMI.",
+        "No superan el 75% del SMI.",
+        "No superan el 65% del SMI."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Como criterio general el requisito de edad para acceder a la Renta Activa de Inserción es:",
+      "options": [
+        "Ser mayor de 35 años.",
+        "Ser mayor de 45 años.",
+        "Ser mayor de 55 años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para acceder a la Renta Activa de Inserción hay que ser demandante de empleo, inscrito de manera ininterrumpida en la oficina de empleo:",
+      "options": [
+        "Durante 6 o más meses.",
+        "Durante 12 o más meses.",
+        "Durante 18 o más meses."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se puede acceder a la renta activa de inserción teniendo menos de 65 años, si se acredita una discapacidad:",
+      "options": [
+        "De cualquier grado.",
+        "Igual o superior al 33%.",
+        "Igual o superior al 65%."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se puede acceder a la renta activa de inserción, sin cumplir el requisito de edad:",
+      "options": [
+        "Si se acredita la condición de víctima de violencia de género.",
+        "Si no se convive con el agresor.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La cuantía de la renta activa de inserción será igual:",
+      "options": [
+        "Al 80% del IPREM vigente en cada momento.",
+        "Al 75% del IPREM vigente en cada momento.",
+        "Al 70% del IPREM vigente en cada momento."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La duración máxima de la RAI será:",
+      "options": [
+        "De 11 meses.",
+        "Únicamente se puede solicitar una sola vez.",
+        "Ambas opciones son correctas. -- 6 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 7 -"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El programa de renta activa de inserción implica acciones de inserción laboral que se desarrollan a través del desarrollo de un itinerario personalizado de inserción laboral, que debe iniciarse:",
+      "options": [
+        "Inmediatamente tras haber sido admitido en el programa.",
+        "En el plazo máximo de 15 días a partir de la admisión en el programa.",
+        "En el plazo máximo de 30 días a partir de la admisión en el programa."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Como se denomina el organismo del Ayuntamiento de Madrid que tiene como finalidad la gestión de las políticas municipales de empleo:",
+      "options": [
+        "Servicios Municipales de Empleo.",
+        "Servicios Locales de Empleo.",
+        "La Agencia para el Empleo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Agencia para el Empleo se crea mediante:",
+      "options": [
+        "Estatutos, aprobados en el año 2.004.",
+        "Carta de Servicios, aprobada en el año 2.009.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de la Carta de Servicios de la Agencia para el Empleo, no son servicios prestados a las personas usuarias:",
+      "options": [
+        "La orientación profesional.",
+        "El autoempleo.",
+        "La prospección empresarial."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Carta de Servicios, cual de los siguientes servicios se presta tanto a las personas usuarias como a las empresas:",
+      "options": [
+        "La intermediación laboral.",
+        "La orientación profesional.",
+        "La formación y el empleo."
+      ],
+      "correct": 0
+    }
+  ]
+}

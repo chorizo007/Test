@@ -1,0 +1,26 @@
+{
+  "title": "Parte Común - Tema XIII: Prevención de Riesgos Laborales",
+  "source": "Test elaborado a partir de la Ley 31/1995 y del acuerdo-convenio municipal.",
+  "questions": [
+    {"q":"¿Qué ley constituye el marco básico de prevención de riesgos laborales en España?", "options":["Ley 31/1995, de Prevención de Riesgos Laborales","Ley 9/2017","Ley 7/1985"], "correct":0},
+    {"q":"¿Qué artículo constitucional ordena velar por la seguridad e higiene en el trabajo?", "options":["Artículo 40.2","Artículo 14","Artículo 47"], "correct":0},
+    {"q":"¿Cuál es el objeto principal de la Ley 31/1995?", "options":["Promover la seguridad y salud de los trabajadores","Regular los contratos públicos","Organizar las haciendas locales"], "correct":0},
+    {"q":"¿Cómo se define la prevención en el temario?", "options":["Conjunto de actividades destinadas a evitar o disminuir riesgos derivados del trabajo","Cualquier prestación económica","Una sanción administrativa"], "correct":0},
+    {"q":"¿Qué es el riesgo laboral?", "options":["La posibilidad de sufrir un daño derivado del trabajo","Toda actividad económica","Una enfermedad previa"], "correct":0},
+    {"q":"¿Qué elementos se valoran para calificar la gravedad de un riesgo laboral?", "options":["Probabilidad y severidad","Antigüedad y salario","Número de empleados y turno"], "correct":0},
+    {"q":"¿Qué comprende el concepto de daños derivados del trabajo?", "options":["Lesiones, enfermedades y patologías","Solo accidentes graves","Únicamente daños materiales"], "correct":0},
+    {"q":"¿Cuándo se considera que existe un riesgo grave e inminente?", "options":["Cuando resulta probable racionalmente que se materialice en breve","Cuando existe algún riesgo teórico","Cuando no hay actividad preventiva"], "correct":0},
+    {"q":"¿A quiénes se aplica la Ley 31/1995?", "options":["Trabajadores por cuenta ajena y personal al servicio de las Administraciones públicas","Solo funcionarios","Solo trabajadores autónomos"], "correct":0},
+    {"q":"¿Qué principio básico exige la eliminación o disminución de riesgos?", "options":["Principio de prevención","Principio de jerarquía","Principio de subsidiariedad"], "correct":0},
+    {"q":"¿Qué representación tienen los trabajadores en materia preventiva?", "options":["Delegados de prevención","Inspectores municipales","Síndicos de cuentas"], "correct":0},
+    {"q":"¿Quién debe consultar y participar con los trabajadores en materia preventiva?", "options":["El empresario","El delegado municipal","El sindicato exclusivo"], "correct":0},
+    {"q":"¿Qué órgano constituye una participación especial en prevención?", "options":["Comité de Seguridad y Salud","Consejo Social","Junta de Gobierno"], "correct":0},
+    {"q":"¿Qué derecho tiene todo trabajador en materia preventiva?", "options":["Recibir información y formación","Elegir el puesto sin evaluación","Prescindir de medidas preventivas"], "correct":0},
+    {"q":"¿Qué obligación básica tiene el empresario?", "options":["Garantizar la seguridad y salud de los trabajadores","Solo pagar salarios","Facilitar información a terceros"], "correct":0},
+    {"q":"¿Qué disciplina técnica integra el Servicio de Prevención?", "options":["La prevención técnica y sanitaria necesaria","Solo la inspección tributaria","Únicamente la medicina privada"], "correct":0},
+    {"q":"¿Qué debe incluir un plan de prevención?", "options":["Identificación de riesgos y medidas preventivas","Solo el organigrama","Únicamente el presupuesto"], "correct":0},
+    {"q":"¿Qué medidas pueden adoptarse para adaptar el trabajo a la salud del empleado público?", "options":["Adaptaciones de puesto y movilidad","Despido automático","Modificación unilateral"], "correct":0},
+    {"q":"¿Qué contempla el acuerdo municipal además de la prevención general?", "options":["Salud laboral, representación y recursos económicos","Solo sanciones","Solo contratos públicos"], "correct":0},
+    {"q":"¿Qué principio caracteriza la actuación preventiva en las Administraciones públicas?", "options":["Eficacia, coordinación y participación","Exclusividad y reserva","Economía sin control"], "correct":0}
+  ]
+}

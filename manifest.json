@@ -98,6 +98,26 @@
           "test": "TEMARIO/PARTE COMUN/TEMA 10/test-pdf-10-1.json"
         }
       ]
+    },
+    {
+      "title": "Parte Común - Tema XI: Ley de Contratos del Sector Público",
+      "test": "TEMARIO/PARTE COMUN/TEMA 11/test11.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Común - Tema XII: Haciendas Locales",
+      "test": "TEMARIO/PARTE COMUN/TEMA 12/test12.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Común - Tema XIII: Prevención de Riesgos Laborales",
+      "test": "TEMARIO/PARTE COMUN/TEMA 13/test13.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Común - Tema XIV: Igualdad efectiva de mujeres y hombres",
+      "test": "TEMARIO/PARTE COMUN/TEMA 14/test14.json",
+      "pdfTests": []
     }
   ],
   "parteEspecifica": [
@@ -241,6 +261,352 @@
       "pdfTests": [
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 29/test-pdf-29-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 30: La vivienda en el municipio de Madrid",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 30/test30.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 30/test-pdf-30-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 31: El sistema educativo",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 31/test31.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 31/test-pdf-31-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 32: Salud Pública y Madrid Salud",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 32/test32.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 32/test-pdf-32-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 33: Políticas de empleo",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 33/test33.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 33/test-pdf-33-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 34: Necesidades sociales",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 34/test34.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 34/test-pdf-34-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 35: Servicios Sociales del Ayuntamiento de Madrid",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 35/test35.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 35/test-pdf-35-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 36: Red de Atención Social Primaria",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 36/test36.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 36/test-pdf-36-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 37: Intervención en situaciones de urgencia y emergencia",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 37/test37.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 37/test-pdf-37-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 38: Atención social a la infancia",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 38/test38.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 38/test-pdf-38-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 39: Legislación sobre infancia",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 39/test39.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 39/test-pdf-39-1.json"
+        },
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 39/test-pdf-39-2.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 40: Menores infractores",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 40/test40.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 41: Adolescencia y juventud",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 41/test41.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 41/test-pdf-41-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 42: Políticas públicas para la igualdad",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 42/test42.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 42/test-pdf-42-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 43: Violencia de género y libertad sexual",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 43/test43.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 43/test-pdf-43-1.json"
+        },
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 43/test-pdf-43-2.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 44: Normativa LGTBI y programas municipales",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 44/test44.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 44/test-pdf-44-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 45: Las personas mayores",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 45/test45.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 45/test-pdf-45-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 46: Atención social a las personas mayores",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 46/test46.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 46/test-pdf-46-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 47: Ordenanza de ayuda a domicilio",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 47/test47.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 47/test-pdf-47-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 48: Ordenanza de prestaciones económicas",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 48/test48.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 48/test-pdf-48-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 49: Adicciones y Plan de Adicciones de Madrid",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 49/test49.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 49/test-pdf-49-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 50: Atención social a las adicciones",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 50/test50.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 50/test-pdf-50-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 51: Atención a la discapacidad",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 51/test51.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 51/test-pdf-51-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 52: Las personas sin hogar",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 52/test52.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 52/test-pdf-52-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 53: Atención social a las personas sin hogar",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 53/test53.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 53/test-pdf-53-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 54: Minorías étnicas e integración social",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 54/test54.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 55: Movimientos migratorios",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 55/test55.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 55/test-pdf-55-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 56: Población migrante y legislación",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 56/test56.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 56/test-pdf-56-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 57: Atención social a la población inmigrante",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 57/test57.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 57/test-pdf-57-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 58: Salud mental",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 58/test58.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 59: Trabajo social como disciplina",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 59/test59.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 59/test-pdf-59-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 60: Ética del trabajo social y Código Deontológico",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 60/test60.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 60/test-pdf-60-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 61: Intervención individual y familiar",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 61/test61.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 61/test-pdf-61-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 62: Trabajo social grupal",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 62/test62.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 62/test-pdf-62-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 63: Trabajo social comunitario",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 63/test63.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 64: Trabajo social en red",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 64/test64.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 65: Técnicas de trabajo social",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 65/test65.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 66: Planificación y evaluación",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 66/test66.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 66/test-pdf-66-1.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 67: Tecnologías de la información y protección de datos",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 67/test67.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 68: Planificación y gestión presupuestaria",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 68/test68.json",
+      "pdfTests": []
+    },
+    {
+      "title": "Parte Específica - Tema 69: Calidad y cartas de servicios",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 69/test69.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 69/test-pdf-69-1.json"
+        },
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 69/test-pdf-69-2.json"
+        }
+      ]
+    },
+    {
+      "title": "Parte Específica - Tema 70: La mediación",
+      "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 70/test70.json",
+      "pdfTests": [
+        {
+          "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 70/test-pdf-70-1.json"
         }
       ]
     }

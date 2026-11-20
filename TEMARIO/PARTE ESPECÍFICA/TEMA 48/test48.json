@@ -1,0 +1,365 @@
+{
+  "title": "Parte Específica - Tema 48: Ordenanza de prestaciones económicas",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "¿En que año se aprueba la actual Ordenanza Municipal de prestaciones económicas?:",
+      "options": [
+        "En el año 1.998.",
+        "En el año 2.003.",
+        "En el año 2.004."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué organismo propuso modificaciones en el año 2.012 al Ayuntamiento de Madrid para la reformulación de la Ordenanza?:",
+      "options": [
+        "El Departamento responsable de la gestión de la RMI de la Comunidad de Madrid.",
+        "El Colegio Oficial de Trabajo Social de Madrid.",
+        "La Plataforma contra la Pobreza de la Comunidad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ordenanza de prestaciones económicas ha sido modificada recientemente, en marzo del 2.021, con motivo de:",
+      "options": [
+        "La crisis social originada por el COVID.",
+        "La articulación de la tarjeta prepago con el sistema de ayudas económicas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las prestaciones económicas del sistema público de servicios sociales municipales se articulan en base a dos modalidades, señala la opción incorrecta:",
+      "options": [
+        "Ayudas económicas de emergencia social.",
+        "Ayudas económicas para personas dependientes.",
+        "Ayudas económicas temporales de especial necesidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Todas las ayudas económicas que otorgue el Ayuntamiento de Madrid tienen que estar:",
+      "options": [
+        "Incardinadas en un proceso de intervención social.",
+        "Previamente derivadas desde los servicios de emergencia social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El análisis para conceder las prestaciones económicas municipales se documentará mediante:",
+      "options": [
+        "Escala de valoración social.",
+        "Diseño de intervención social.",
+        "Informe social."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Tiene carácter de dictamen técnico para la concesión de las prestaciones económicas municipales el informe social municipal elaborado y firmado:",
+      "options": [
+        "Por una trabajadora social.",
+        "Por un auxiliar de servicios sociales.",
+        "Ambas opciones son correctas. -- 2 of 10 -- TS. Ayuntamiento de Madrid. Página - 3 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las ayudas económicas municipales serán:",
+      "options": [
+        "Siempre temporales.",
+        "Normalmente temporales.",
+        "Solo puntualmente podrán ser permanentes."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La ayuda económica municipal cubrirá como máximo:",
+      "options": [
+        "El 80% del servicio que se subvenciona.",
+        "El 90% del servicio que se subvenciona.",
+        "La totalidad del servicio que se subvenciona."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Podrá la prestación económica municipal cubrir la totalidad del servicio que se subvenciona?:",
+      "options": [
+        "Sí, en ayudas de emergencia social.",
+        "Sí, en situaciones especialmente graves, cuando no se solvente la necesidad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La necesidad objeto de la ayuda subvencionada por las prestaciones económicas municipales:",
+      "options": [
+        "Debe estar valorada por cualquier trabajador social municipal.",
+        "Debe estar integrada en un proceso de intervención social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El pago de la ayuda se efectuará:",
+      "options": [
+        "A la entidad o profesional prestador del servicio.",
+        "Al solicitante de la ayuda.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La justificación del pago de la ayuda realizada con las prestaciones económicas municipales:",
+      "options": [
+        "Será previa al abono.",
+        "Será posterior al abono.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las ayudas para la prestación sanitaria solo podrán otorgarse si están incluidas:",
+      "options": [
+        "En el catálogo de prestaciones del Sistema Nacional de Salud.",
+        "En el catálogo de prestaciones del Sistema Nacional de Atención a la Dependencia.",
+        "Ambas opciones son correctas. -- 3 of 10 -- TS. Ayuntamiento de Madrid. Página - 4 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las ayudas económicas municipales serán incompatibles:",
+      "options": [
+        "Con el disfrute gratuito de servicios que cubran las mismas necesidades.",
+        "Con ayudas concedidas por el mismo concepto que hayan sido concedidas por otras Administraciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se excluyen las ayudas económicas:",
+      "options": [
+        "Para adquisiciones y deudas contraídas con anterioridad a la petición de la ayuda.",
+        "Excepto en situaciones de emergencia social con graves repercusiones para la unidad familiar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las ayudas económicas de emergencia social (señala la opción incorrecta):",
+      "options": [
+        "Están dirigidas a superar situaciones de necesidad económica coyuntural y urgente.",
+        "Tienen carácter extraordinario.",
+        "Son periódicas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las ayudas económicas temporales de especial necesidad (señala la opción incorrecta):",
+      "options": [
+        "Están dirigidas a apoyar procesos de integración social.",
+        "Están dirigidas a apoyar procesos de desarrollo personal.",
+        "Son de pago único."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las ayudas económicas de emergencia social y las ayudas económicas temporales de especial necesidad pueden ser para (señala la opción incorrecta):",
+      "options": [
+        "Necesidades básicas de alojamiento.",
+        "Alojamiento temporal para personas con discapacidad.",
+        "Actividades preventivas para menores en riesgo de exclusión."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las adaptaciones geriátricas y las reparaciones de la vivienda requieren:",
+      "options": [
+        "Informe previo de los servicios competentes sobre la adecuación de las obras.",
+        "Informe previo de los servicios sanitarios competentes.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los gastos excepcionales y otros gastos, tales como medicinas, enseres o gafas, deben ser valorados como indispensables para prevenir la marginación:",
+      "options": [
+        "Por los trabajadores sociales.",
+        "Por los auxiliares de servicios sociales.",
+        "Por los educadores sociales. -- 4 of 10 -- TS. Ayuntamiento de Madrid. Página - 5 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Pueden ser beneficiarios de las ayudas económicas municipales:",
+      "options": [
+        "Las personas jurídicas.",
+        "Las unidades familiares.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se considera unidad familiar aquellos que están relacionados por consanguinidad:",
+      "options": [
+        "De hasta primer grado.",
+        "De hasta segundo grado.",
+        "De hasta tercer grado."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se considera unidad familiar aquellos que están relacionados por consanguinidad:",
+      "options": [
+        "De hasta primer grado.",
+        "De hasta segundo grado.",
+        "De hasta tercer grado."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A efectos de la prestación económica municipal se entiende por unidad de convivencia independiente, cuando en una unidad de convivencia existen personas que tienen a su cargo:",
+      "options": [
+        "Ascendientes mayores de 65 años.",
+        "Menores de edad no emancipados o menores en acogimiento familiar o tutela.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para acceder a las prestaciones económicas municipales es requisito: a- Estar empadronado en el distrito.",
+      "options": [
+        "Estar empadronado en el municipio de Madrid.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los beneficiarios de las prestaciones económicas están exonerados del requisito de hallarse al corriente del cumplimiento:",
+      "options": [
+        "De las obligaciones tributarias.",
+        "De las obligaciones con la Seguridad Social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los beneficiarios deben aceptar, de manera expresa, las condiciones que figuren:",
+      "options": [
+        "En el proyecto de intervención social y educativo familiar.",
+        "En la historia social.",
+        "En el diseño de intervención social. -- 5 of 10 -- TS. Ayuntamiento de Madrid. Página - 6 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los prestadores del servicio objeto de la ayuda no podrán tener:",
+      "options": [
+        "Relación de amistad con el solicitante de la ayuda.",
+        "Relación de parentesco con el solicitante de la ayuda.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La documentación que deberá presentarse para obtener cualquier ayuda económica municipal estará relacionada con (señala la opción incorrecta):",
+      "options": [
+        "La identidad.",
+        "La escolarización efectiva de los menores en edad de escolarización obligatoria.",
+        "La situación económica."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La documentación requerida para las ayudas de emergencia social:",
+      "options": [
+        "Deberá ser siempre aportada con la solicitud.",
+        "Podrá aportarse en cualquier momento durante el procedimiento.",
+        "Podrá aportarse con carácter previo a la propuesta de resolución."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La solicitud para la concesión de las ayudas económicas deberá solicitarse:",
+      "options": [
+        "En el distrito.",
+        "En el área de gobierno competente en materia de servicios sociales.",
+        "Ambas son correctas, dependiendo de que organismo municipal gestiona la ayuda."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El estudio y valoración de la petición de ayuda económica y de la situación familiar será realizado por (señala la opción incorrecta):",
+      "options": [
+        "La trabajadora social del Centro de Servicios Sociales del Distrito.",
+        "La trabajadora social de Centros del Área de Gobierno competente en materia de servicios sociales.",
+        "El departamento de contabilidad del Distrito."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La resolución de las prestaciones económicas municipales deberá realizarse por el órgano competente en un plazo máximo:",
+      "options": [
+        "De 20 días hábiles.",
+        "De 15 días hábiles.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La resolución de las prestaciones económicas municipales deberá realizarse por el órgano competente en un plazo máximo:",
+      "options": [
+        "De 20 días naturales.",
+        "De 15 días naturales.",
+        "De 10 días naturales. -- 6 of 10 -- TS. Ayuntamiento de Madrid. Página - 7 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La resolución de las ayudas económicas de emergencia social deberá realizarse por el órgano competente en un plazo máximo:",
+      "options": [
+        "De 10 días hábiles.",
+        "De 5 días hábiles.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La resolución de las ayudas económicas de emergencia social deberá realizarse por el órgano competente en un plazo máximo:",
+      "options": [
+        "De 15 días naturales.",
+        "De 10 días naturales.",
+        "De 5 días naturales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La gestión presupuestaria de las ayudas recogidas en la Ordenanza:",
+      "options": [
+        "Se efectuará en los Distritos.",
+        "No está sujeta a presupuestos, son un derecho de los vecinos madrileños.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Podrá imputarse una ayuda económica al ejercicio posterior a aquel en que tenga lugar la resolución de otorgamiento?:",
+      "options": [
+        "No, en ningún caso.",
+        "Sí, si así lo estima la trabajadora social correspondiente.",
+        "Sí, siempre que su ejecución se inicie en el propio ejercicio en que se haya producido la concesión."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el procedimiento de cuenta justificativa simplificada deberá comprobarse, en todo caso:",
+      "options": [
+        "Aquel justificante que supere el 65% de la ayuda concedida.",
+        "Aquel justificante que supere el 55% de la ayuda concedida.",
+        "Aquel justificante que supere el 50% de la ayuda concedida."
+      ],
+      "correct": 2
+    }
+  ]
+}

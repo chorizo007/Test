@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 47: Ordenanza de ayuda a domicilio",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "La nueva Ordenanza que regula el acceso a la Ayuda a Domicilio del Ayuntamiento de Madrid recoge como novedad la regulación del acceso a:",
+      "options": [
+        "Los Centros Municipales de Salud Comunitaria.",
+        "Los Centros Municipales de Atención Integral Neurocognitiva.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ordenanza 10/2.022 incorpora en su redacción los principios de (señala la opción incorrecta):",
+      "options": [
+        "Necesidad y eficacia.",
+        "Descentralización y desconcentración.",
+        "Transparencia y eficiencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ordenanza 10/2.022 consta de:",
+      "options": [
+        "44 artículos.",
+        "33 artículos.",
+        "22 artículos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ordenanza 10/2.022 recoge en un baremo:",
+      "options": [
+        "La valoración social.",
+        "La valoración física.",
+        "La valoración psicológica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ordenanza 10/2.022 se dicta al amparo de (señala la opción incorrecta):",
+      "options": [
+        "La Ley de Servicios Sociales de la Comunidad de Madrid.",
+        "La Ley de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia.",
+        "La Ley de los Derechos de las personas con discapacidad y su inclusión social."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El título segundo de la Ordenanza 10/2.022 regula:",
+      "options": [
+        "El título preliminar.",
+        "El título relativo a los servicios sociales municipales.",
+        "El título relativo al procedimiento aplicable a la tramitación de los servicios."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ordenanza 10/2.022 determina los requisitos y condiciones de acceso para personas mayores y personas con discapacidad:",
+      "options": [
+        "A los servicios de ayuda a domicilio.",
+        "A los centros de día.",
+        "A las residencias. -- 2 of 14 -- TS. Ayuntamiento de Madrid. Página - 3 - de 14"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ordenanza 10/2.022 determina los requisitos y condiciones de acceso para las personas con discapacidad:",
+      "options": [
+        "A los servicios de ayuda a domicilio.",
+        "A los centros de día.",
+        "A las residencias."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ordenanza 10/2.022 tiene como objeto:",
+      "options": [
+        "Determinar los requisitos y condiciones para el acceso a los servicios de ayuda a domicilio, a los centros de día, a las residencias y a los apartamentos para personas mayores y personas con discapacidad y a los centros municipales de Atención Integral Neurocognitiva.",
+        "Establecer el procedimiento aplicable para la tramitación y adjudicación de los citados servicios, así como determinar su intensidad y el régimen de incompatibilidades.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podrán acceder a los servicios regulados en la Ordenanza 10/2.022:",
+      "options": [
+        "Personas que, no siendo tutelares de derechos reconocidos a las personas en situación de dependencia, se encuentren en una situación de necesidad o vulnerabilidad, de deterioro físico o psíquico o de violencia de género.",
+        "Personas que tengan reconocida una situación de dependencia, hasta tanto les corresponda la efectividad de las prestaciones o servicios establecidos en el PIA en cualquier caso.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las circunstancias de necesidad, vulnerabilidad, deterioro físico o psíquico se valorará y justificará:",
+      "options": [
+        "A través de un informe técnico de una trabajadora social.",
+        "A través de un informe técnico de los servicios sociales.",
+        "A través de un informe técnico de los servicios sociales municipales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El servicio de ayuda a domicilio regulado en la Ordenanza 10/2.022 se presta (señala la opción incorrecta):",
+      "options": [
+        "A personas mayores.",
+        "A personas con discapacidad.",
+        "A familias con menores."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El servicio de ayuda a domicilio regulado en la Ordenanza 10/2.022 se presta (señala la opción incorrecta):",
+      "options": [
+        "Mediante atenciones o cuidados de carácter doméstico.",
+        "Mediante atenciones o cuidados de carácter social.",
+        "Mediante atenciones o cuidados de carácter sanitario. -- 3 of 14 -- TS. Ayuntamiento de Madrid. Página - 4 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La modalidad de atención doméstica del SAD incluye:",
+      "options": [
+        "Apoyo al desplazamiento dentro del hogar.",
+        "Preparación de comidas adecuadas a la dieta de la persona beneficiaria.",
+        "Adquisición de alimentos y otros productos básicos a cargo de la entidad prestadora de la ayuda a domicilio."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La modalidad de atención personal del SAD incluye (señala la opción incorrecta):",
+      "options": [
+        "Lavado, planchado, repaso y ordenación de la ropa dentro del hogar.",
+        "Apoyo en la higiene personal.",
+        "Ayuda en la ingesta de alimentos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El servicio de centro de día para personas mayores se presta en dos modalidades. \tSeñala la opción incorrecta:",
+      "options": [
+        "Centro de día para personas con deterioro físico o relacional.",
+        "Centro de día para personas con deterioro cognitivo.",
+        "Centro de día para personas con medidas de apoyo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es un servicio prestado desde los centros de día para personas mayores:",
+      "options": [
+        "El servicio de alojamiento.",
+        "El servicio de apoyo a la familia.",
+        "El servicio de alimentación y nutrición."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es un servicio prestado desde las residencias para personas mayores:",
+      "options": [
+        "El servicio de atención social, sanitaria, preventiva y rehabilitadora.",
+        "El servicio de apoyo a la familia.",
+        "El servicio de transporte adaptado."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los apartamentos para mayores están destinados a personas mayores autónomas:",
+      "options": [
+        "Que carecen de vivienda propia.",
+        "Que tienen problemas de convivencia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Centros municipales de Atención Integral Neurocognitiva son recursos municipales orientados:",
+      "options": [
+        "Para personas mayores.",
+        "Para personas con discapacidad.",
+        "Ambas opciones son falsas. -- 4 of 14 -- TS. Ayuntamiento de Madrid. Página - 5 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El perfil de edad de los centros de Atención Integral Neurocognitiva es:",
+      "options": [
+        "De 18 a 65 años.",
+        "De 22 a 65 años.",
+        "De 30 a 65 años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Unidad de Atención Ambulatoria es un servicio que prestan:",
+      "options": [
+        "Los centros de día y las residencias.",
+        "Los apartamentos para mayores.",
+        "Los centros de Atención Integral Neurocognitiva."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Unidad de Atención Ambulatoria de los Centros de Atención Integral Neurocognitiva no presta:",
+      "options": [
+        "Terapias de mantenimiento de actividades de la vida diaria.",
+        "Atención psiquiátrica.",
+        "Psicoterapia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los servicios previstos en la Ordenanza 10/2.022:",
+      "options": [
+        "Tienen carácter de prestaciones técnicas y materiales.",
+        "Pueden ser de carácter temporal o permanente.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El reconocimiento del acceso a los servicios previstos en la Ordenanza 10/2.022:",
+      "options": [
+        "Están garantizados siempre que se acrediten los requisitos.",
+        "Se llevan a cabo en función de los recursos públicos disponibles.",
+        "Se llevan a cabo en función de la demanda realizada."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los servicios de centro de día y de residencias para personas mayores:",
+      "options": [
+        "Se concederán por un período de tres meses, revisables por períodos de igual plazo.",
+        "Se concederán por un período de seis meses, revisables por períodos de igual plazo.",
+        "Se concederán por un período de nueve meses, revisables por períodos de igual plazo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podrán acceder a los servicios regulados en la Ordenanza 10/2.022:",
+      "options": [
+        "Personas empadronadas en un municipio de la Comunidad de Madrid.",
+        "Personas empadronadas en un municipio de la Comunidad de Madrid por un período de tres meses.",
+        "Ninguna de las opciones anteriores es correcta. -- 5 of 14 -- TS. Ayuntamiento de Madrid. Página - 6 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podrán acceder a los servicios regulados en la Ordenanza 10/2.022:",
+      "options": [
+        "Personas empadronadas en el municipio de Madrid.",
+        "Personas empadronadas el municipio de Madrid por un período de tres meses.",
+        "Personas empadronadas el municipio de Madrid por un período de seis meses."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Es requisito para todos los servicios contemplados en la Ordenanza 10/2.022 (señala la opción incorrecta):",
+      "options": [
+        "Tener nacionalidad española, o ser nacional de cualquier Estado miembro de la Unión Europea, o nacional de un país extranjero no comunitario, con residencia legal en España.",
+        "Estar empadronada en el municipio de Madrid en la fecha de la presentación de la solicitud.",
+        "Haber obtenido, por aplicación de los baremos de valoración, la puntuación mínima exigida para acceder a la prestación solicitada."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son requisitos específicos para el acceso al servicio de la ayuda a domicilio según la Ordenanza 10/2.022:",
+      "options": [
+        "Tener cumplidos 60 años.",
+        "Precisar de un apoyo especial para la permanencia en su medio habitual por razones de edad, discapacidad, salud o situación familiar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podrán acceder al servicio de ayuda a domicilio personas que no cumplan el requisito de tener cumplidos 65 años, si:",
+      "options": [
+        "Tienen reconocida una discapacidad por el órgano competente de la Comunidad de Madrid.",
+        "Acceden a los centros municipales de atención integral neurocognitiva.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para acceder a los centros de día para personas mayores del Ayuntamiento de Madrid hay que tener:",
+      "options": [
+        "65 años.",
+        "60 años.",
+        "65 años para los centros de día de deterioro físico o relacional y 60 años para los centros de día de deterioro cognitivo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Excepcionalmente podrán acceder a los centros de día para personas mayores personas menores de 60 años cuando se encuentren en situación que aconseje este recurso, previo informe:",
+      "options": [
+        "De los servicios sociales municipales.",
+        "De los servicios sociales especializados.",
+        "De los servicios sanitarios. -- 6 of 14 -- TS. Ayuntamiento de Madrid. Página - 7 - de 14"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Pueden acceder a los centros municipales de atención integral neurocognitiva personas con daño cerebral adquirido por ingesta de sustancias o medicamentos:",
+      "options": [
+        "Si cumple una abstinencia superior a un año.",
+        "Si cumple una abstinencia superior a dos años.",
+        "No pueden acceder personas con daño adquirido por ingesta de sustancias o medicamentos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El criterio de edad para acceder a las residencias de mayores según la Ordenanza 10/2.022 es:",
+      "options": [
+        "Tener 65 años.",
+        "Tener 60 años.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para acceder a las residencias para personas mayores con deterioro físico o relacional se requiere:",
+      "options": [
+        "Tener cumplidos 65 años.",
+        "Tener cumplidos 60 años.",
+        "Tener cumplidos 55 años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para acceder a las residencias para personas mayores con deterioro cognitivo se requiere:",
+      "options": [
+        "Tener cumplidos 65 años.",
+        "Tener cumplidos 60 años.",
+        "Tener cumplidos 55 años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El perfil de edad para acceder a los apartamentos municipales para personas mayores es:",
+      "options": [
+        "Tener cumplidos 65 años, tanto el residente como su cónyuge o pareja de hecho.",
+        "Tener cumplidos 60 años, tanto el residente como su cónyuge o pareja de hecho.",
+        "Tener cumplidos 65 años. El cónyuge o pareja de hecho puede acceder cuando tenga cumplidos 60 años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son obligaciones de las personas beneficiarias en los servicios previstos en la Ordenanza 10/2.022 (señala la opción incorrecta):",
+      "options": [
+        "Facilitar la información que le sea requerida y que resulte necesaria para reconocer o mantener el derecho al servicio.",
+        "Informar sobre cualquier modificación que afecte a las circunstancias que originaron el acceso a los servicios.",
+        "Comunicar, en su caso, de forma inmediata al órgano municipal concedente de los servicios, la resolución del reconocimiento de la discapacidad. -- 7 of 14 -- TS. Ayuntamiento de Madrid. Página - 8 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para llevar a cabo la valoración de las situaciones carenciales o de necesidad de las personas solicitantes se utilizarán dos baremos:",
+      "options": [
+        "Baremo de la valoración de la situación física/psíquica y baremo de valoración de la situación social.",
+        "Baremo de la valoración de la situación física/psíquica y baremo de valoración de la situación económica.",
+        "Baremo de la valoración de la situación física y baremo de valoración de la situación psíquica."
+      ],
+      "correct": 0
+    }
+  ]
+}

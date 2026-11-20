@@ -1,0 +1,984 @@
+{
+  "title": "Tema 43 - Test del PDF: Violencia de género y libertad sexual",
+  "sourcePdf": "43-Tema 43. Test . VG. Legislación. Recursos..pdf.txt",
+  "questions": [
+    {
+      "q": "¿Qué autor va a proponer el denominado “ciclo de la violencia de género”?:",
+      "options": [
+        "Susan Sutil.",
+        "Leonore Walker.",
+        "Domenique Wills."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuántas fases o etapas forman el denominado ciclo de la violencia de género?:",
+      "options": [
+        "Tres etapas.",
+        "Cuatro etapas.",
+        "No define un número cerrado de etapas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los síntomas de reexperimentación o los síntomas de evitación suelen aparecer asociados a:",
+      "options": [
+        "Los trastornos de la personalidad.",
+        "Los trastornos de la alimentación.",
+        "Los trastornos de estrés postraumático."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ley Estatal sobre medidas de protección integral contra la violencia de género es:",
+      "options": [
+        "Una Ley Orgánica.",
+        "Una Ley Ordinaria.",
+        "Dada su urgencia se aprobó mediante Real Decreto."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La L.O. 1/2004 pretende, en relación a los Servicios Sociales:",
+      "options": [
+        "Reforzar los servicios sociales de información, de atención, de emergencia, de apoyo y de recuperación integral.",
+        "Establecer un sistema para la más eficaz coordinación de los servicios ya existentes a nivel municipal y autonómico.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La publicidad que utilice la imagen de la mujer con carácter vejatorio o discriminatorio, se considerará:",
+      "options": [
+        "Inmoral.",
+        "Ilícita.",
+        "Un delito."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La L.O. 1/2004 prevé la creación de una Comisión contra la Violencia de Género en el ámbito:",
+      "options": [
+        "De la Educación.",
+        "Del Empleo.",
+        "De la Salud. -- 2 of 17 -- TS. Ayuntamiento de Madrid. Página - 3 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la L.O. 1/2004, las mujeres víctimas de violencia de género tienen derecho a recibir una atención integral y multidisciplinar. Ello implica (señala la opción incorrecta):",
+      "options": [
+        "Atención psiquiátrica.",
+        "Apoyo educativo a la unidad familiar e información a las víctimas.",
+        "Apoyo a la formación e inserción laboral."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las trabajadoras víctimas de violencia de género tienen derecho a:",
+      "options": [
+        "La movilidad geográfica.",
+        "La extinción del contrato de trabajo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ley Estatal relacionada con la violencia de género plantea la creación de:",
+      "options": [
+        "La Delegación Especial de Gobierno contra la Violencia sobre la Mujer.",
+        "El Observatorio Estatal de Violencia sobre la Mujer.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Mediante cuál de las siguientes Leyes se van a regular las órdenes de protección de las víctimas de violencia doméstica?:",
+      "options": [
+        "Mediante la Ley 11/2.003.",
+        "Mediante la Ley 27/2.003.",
+        "Mediante la la Ley 1/2004."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La orden de protección de las víctimas de violencia de género tiene un planteamiento:",
+      "options": [
+        "De amparo de las víctimas de estos delitos y faltas.",
+        "De tutela de las víctimas de estos delitos y faltas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las órdenes de protección pueden plantear acciones cautelares:",
+      "options": [
+        "Solo de naturaleza civil.",
+        "Solo de naturaleza penal.",
+        "Tanto de naturaleza civil como de naturaleza penal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las órdenes de protección se sustancian ante:",
+      "options": [
+        "Los Juzgados de lo Civil.",
+        "Los Juzgados de Instrucción.",
+        "Los Juzgados de lo Penal. -- 3 of 17 -- TS. Ayuntamiento de Madrid. Página - 4 - de 17"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los procedimientos relacionados con las órdenes de protección pueden ser iniciados:",
+      "options": [
+        "Por los representantes legales de las víctimas.",
+        "Por personas del entorno familiar de las víctimas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La orden de protección es acordada por el Juez:",
+      "options": [
+        "De oficio.",
+        "A instancia de la víctima.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La orden de protección puede solicitarse ante:",
+      "options": [
+        "Las Fuerzas y Cuerpos de Seguridad.",
+        "Los Servicios Sociales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el procedimiento relacionado con las órdenes de protección el Juez de Guardia debe convocar en audiencia urgente (señala la opción incorrecta):",
+      "options": [
+        "A la víctima.",
+        "Al solicitante.",
+        "A los hijos de la víctima."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La audiencia a la que se refiere la pregunta anterior debe realizarse:",
+      "options": [
+        "En un plazo máximo de 24 horas desde la presentación de la solicitud.",
+        "En un plazo máximo de 48 horas desde la presentación de la solicitud.",
+        "En un plazo máximo de 72 horas desde la presentación de la solicitud."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las medidas cautelares civiles recogidas en la orden de protección tienen una vigencia temporal:",
+      "options": [
+        "De 30 días.",
+        "De 60 días.",
+        "De 90 días."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No se considera un objetivo general de la Red Municipal de atención a mujeres víctimas de violencia de género:",
+      "options": [
+        "El apoyo a la toma de decisiones.",
+        "El empoderamiento.",
+        "La inserción laboral. -- 4 of 17 -- TS. Ayuntamiento de Madrid. Página - 5 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El acceso al SAVG se puede realizar:",
+      "options": [
+        "Por decisión propia.",
+        "Por derivación de otros recursos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Zona de Estancia Temporal permite un alojamiento protegido durante un plazo máximo de:",
+      "options": [
+        "3 días.",
+        "4 días.",
+        "5 días."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Centros de Emergencia del Municipio de Madrid permiten un alojamiento:",
+      "options": [
+        "Por un período máximo de 1 mes",
+        "Por un período máximo de 2 meses.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuántos Puntos Municipales del Observatorio Regional de Violencia de Género funcionan en la Ciudad de Madrid?:",
+      "options": [
+        "21, uno por distrito.",
+        "Tantos como Centros Municipales de Servicios Sociales.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El recurso CAPSEM va a atender:",
+      "options": [
+        "A mujeres víctimas de violencia de pareja o expareja.",
+        "A hijos de mujeres víctimas de violencia de pareja o expareja.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El acceso al CAPSEM es a través de:",
+      "options": [
+        "El SAVG 24 horas.",
+        "Los Puntos Municipales del Observatorio Regional de la Violencia de Género.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la actualidad, en el municipio de Madrid están trabajando:",
+      "options": [
+        "Un Centro CAPSEM.",
+        "Dos Centros CAPSEM.",
+        "Tres Centros CAPSEM. -- 5 of 17 -- TS. Ayuntamiento de Madrid. Página - 6 - de 17"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Unidad de Atención y Protección a la Familia, UAPF, pertenece:",
+      "options": [
+        "A la Policía Municipal.",
+        "A la Policía Autonómica.",
+        "A la Policía Nacional."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Qué periodicidad tiene el actual Plan Municipal contra la explotación sexual se encuentra actualmente en vigor?:",
+      "options": [
+        "2.018-2.020.",
+        "2.018-2.022.",
+        "2.020-2.024."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Observatorio Municipal de Violencia contra las Mujeres es creado:",
+      "options": [
+        "En el año 2.022.",
+        "En el año 2.020.",
+        "En el año 1.996. 32.-Actualmente, las competencias municipales en materia de violencia de género dependen de:",
+        "El Área de Gobierno de Equidad, Derechos Sociales y Empleo.",
+        "El Área de Gobierno de Políticas de Género y Diversidad.",
+        "Ninguna de las opciones anteriores es correcta. 33.- Según la Ley de la Comunidad de Madrid, los Centros de Acogida ofrecerán un tiempo máximo de estancia de:",
+        "Seis meses.",
+        "Dieciocho meses.",
+        "Doce meses. 34.- El tiempo máximo de estancia en los Pisos Tutelados es:",
+        "De 16 meses.",
+        "De 18 meses.",
+        "De 21 meses. 35.- La Ley 5/2.005, integral contra la Violencia de Género de la Comunidad de Madrid incluye conductas como:",
+        "El acoso sexual en el ámbito laboral.",
+        "Las detenciones ilegales, amenazas y coacciones.",
+        "Ambas opciones son correctas. -- 6 of 17 -- TS. Ayuntamiento de Madrid. Página - 7 - de 17 36.- La valoración individualizada que se realiza desde la Red del Servicio de Atención a la Violencia de Género va a incluir:",
+        "La valoración del testimonio.",
+        "La valoración de la veracidad.",
+        "La valoración del riesgo. 37.- La detección de situaciones de riesgo o existencia de violencia contra las mujeres podrá ser detectada a través de:",
+        "Los servicios sociales.",
+        "Los servicios sanitarios.",
+        "Además de las anteriores, los servicios educativos. 38.- Los Talleres Cauces son de apoyo:",
+        "A la inserción psicosocial.",
+        "A la inserción socioeducativa.",
+        "A la inserción sociolaboral. 39.- Cuando el personal de los centros y servicios sociales, sanitarios y escolares de la Comunidad de Madrid tengan fundadas sospechas de situaciones de violencia o riesgo para las mujeres, deberá comunicarlo a los Puntos Municipales del Observatorio Regional de Violencia de Género:",
+        "Siempre con el conocimiento de ésta.",
+        "Siempre con el consentimiento de ésta.",
+        "Ambas opciones son correctas. 40.- Se considera título habilitante para acreditar la violencia de género en la Comunidad de Madrid, en caso de que no se haya presentado denuncia:",
+        "Sentencia condenatoria por violencia de género, aunque no sea firme.",
+        "Resolución administrativa por acoso sexual o acoso por razón de sexo.",
+        "Orden de protección o medida cautelar vigente. 41.- Los PMORVS son servicios de (señala la opción incorrecta):",
+        "Atención psicológica.",
+        "Atención sanitaria.",
+        "Asesoramiento jurídico especializado. 42.- El Servicio “ATENPRO” está relacionado con:",
+        "La atención de emergencia a las mujeres víctimas de violencia de género.",
+        "El servicio telefónico de atención y protección para víctimas de violencia de género.",
+        "No está relacionado con mujeres víctimas de violencia de género. -- 7 of 17 -- TS. Ayuntamiento de Madrid. Página - 8 - de 17 43.- ¿Con qué artículo de la Constitución relacionarías la lucha contra la violencia de género?:",
+        "Con el artículo 15.",
+        "Con el artículo 1.3.",
+        "Con el artículo 22. 44.- Según la Ley Orgánica 1/2.024, los servicios de información y orientación, atención psicosocial inmediata, telefónica y en línea. Asesoramiento jurídico 24 joras, servicios de acogida y asistencia social integral … son considerados:",
+        "Servicios municipales.",
+        "Servicios municipales y autonómicos.",
+        "Servicios esenciales. 45.- El Ayuntamiento de Madrid elaboró en el año 2.019 un Diagnóstico de Seguridad de las mujeres y niñas en la ciudad de Madrid, que recoge, entre otras conclusiones, la siguiente afirmación:",
+        "El aislamiento de las personas mayores se debe a la ruptura de las redes vecinales, a la desaparición del pequeño comercio o a la lejanía de los equipamientos, e influye en su sensación de inseguridad.",
+        "La respuesta inadecuada de las instituciones ante las agresiones y los abusos sexuales.",
+        "Ambas opciones son correctas. 46.- Suelen ser características de las situaciones de violencia de género sufridas por las mujeres mayores en la ciudad de Madrid (señala la opción incorrecta):",
+        "Una mayor dependencia hacia el agresor a nivel económico.",
+        "Un número reducido de años sufriendo violencia en la pareja.",
+        "Una mayor presión de los imperativos culturales sobre lo que implica el matrimonio. 47.- Son factores que suelen contribuir a que las mujeres mayores mantengan relaciones violentas:",
+        "Las creencias religiosas.",
+        "La mayor presión familiar y social.",
+        "Ambas opciones son correctas. 48.- Las formas más habituales de violencia de género que sufren las mujeres mayores son (señala la opción incorrecta):",
+        "El maltrato psicológico y emocional.",
+        "La violencia económica.",
+        "El maltrato físico. -- 8 of 17 -- TS. Ayuntamiento de Madrid. Página - 9 - de 17 49.- Podemos considerar como el principal instrumento de carácter internacional en materia de violencia de género:",
+        "La IV Conferencia Mundial de la Mujer.",
+        "El Convenio de Estambul.",
+        "El Convenio de Palermo. 50.- ¿En qué año se plantea la creación de los Juzgados de Violencia sobre la Mujer?:",
+        "En el año 1.995.",
+        "En el año 2.005.",
+        "En el año 2.000. 51.- La Ley 1/2.021, de medidas urgentes en materia de protección y asistencia a las víctimas de violencia de género entiende la prestación de los servicios de violencia de género como:",
+        "Servicios descentralizados.",
+        "Servicios integrales.",
+        "Servicios esenciales. 52.- ¿Qué día se conmemora el Día Internacional de la Eliminación de la Violencia contra las Mujeres?:",
+        "El 8 de marzo.",
+        "El 25 de noviembre.",
+        "El 14 de febrero. 53.- Actualmente, en el Ayuntamiento de Madrid, la lucha contra la violencia de género es asumida desde:",
+        "La Dirección General de Igualdad y contra la Violencia de Género.",
+        "La Dirección General de lucha contra la Violencia de Género y Discriminación.",
+        "La Dirección General de Inclusión y de lucha contra la Violencia de Género. 54.- En materia de prevención y atención frente a la violencia de género, el Ayuntamiento de Madrid desarrolla actuaciones de prevención:",
+        "De la violencia de género contra las mujeres.",
+        "De la violencia contra el colectivo LGTBI.",
+        "Ambas opciones son correctas. 55.- En noviembre de 2.019 el Pleno del Ayuntamiento de Madrid aprobó un documento con:",
+        "21 medidas dirigidas a combatir la violencia contra las mujeres.",
+        "31 medidas dirigidas a combatir la violencia contra las mujeres.",
+        "18 medidas dirigidas a combatir la violencia contra las mujeres. -- 9 of 17 -- TS. Ayuntamiento de Madrid. Página - 10 - de 17 56.- Las medidas referidas en la pregunta anterior se agrupan en cuatro bloques. Señala la opción correcta:",
+        "Sensibilización y prevención / Detección de casos y atención a las víctimas / Medidas para lograr la autonomía socioeconómica de las víctimas / Coordinación de recursos entre las Administraciones.",
+        "Sensibilización y prevención / Educación / Inserción socio-laboral/ Vivienda.",
+        "Detección de casos y atención a las víctimas / Justicia gratuita / Coordinación de recursos entre las Administraciones. 57.- Entre las 21 medidas contempladas se prevé impulsar programas de formación dirigidos a mujeres de otros países y a mujeres de etnia gitana en relación a la detección y abordaje de posibles situaciones de:",
+        "Mutilación genital femenina.",
+        "Matrimonios forzados.",
+        "Ambas opciones son correctas. 58.- Se promoverá en los Espacios de Igualdad las acciones dirigidas a hombres:",
+        "Para la prevención de la violencia machista.",
+        "Para la promoción de la igualdad.",
+        "Ambas opciones son correctas. 59.- Se consideran grupos de mujeres vulnerables en las medidas adoptadas por el Ayuntamiento de Madrid (señala la opción incorrecta):",
+        "Mujeres desempleadas.",
+        "Mujeres transexuales.",
+        "Niñas. 60.- Cada vez que se produzca un asesinato machista en el municipio de Madrid, está previsto que se reúna:",
+        "El Pleno Municipal.",
+        "La Junta de Gobierno.",
+        "El Comité de Crisis. 61.- El actual Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid asume como ámbito de actuación, la “Ciudad libre de violencias machistas”. Dentro de este ámbito se proponen cuatro líneas de actuación. Señala cuál es incorrecta:",
+        "Investigación y concienciación.",
+        "Escolarización de los menores y acceso a la vivienda.",
+        "Detección y coordinación. -- 10 of 17 -- TS. Ayuntamiento de Madrid. Página - 11 - de 17 62.- El Pacto de Estado contra la violencia de género se aprueba mediante Real Decreto Ley en el año:",
+        "2.018.",
+        "2.015.",
+        "2.012. 63.- No son recursos municipales que formen parte de la red de alojamiento protegido para mujeres víctimas de violencia de género:",
+        "La Zona de Estancia Temporal.",
+        "Los Centros de Emergencia.",
+        "CAPSEM I y II. 64.- La Unidad Móvil del Servicio de Atención a la Violencia de Género se crea para facilitar el acceso a la red a mujeres:",
+        "Que no terminan de reconocer la situación de maltrato y no se ven preparadas para acudir por sí mismas al centro 24 horas.",
+        "Cuando se contacta desde hospitales tras haber detectado una agresión.",
+        "Son correctas las opciones a y b. 65.- Para acceder a la protección de los recursos municipales en materia de violencia de género, será necesario:",
+        "Haber interpuesto denuncia.",
+        "Disponer de medidas judiciales de protección.",
+        "Ambas opciones son falsas. 66.- Dentro de la red municipal de violencia de género, se garantiza una atención específica:",
+        "A mujeres con discapacidad intelectual.",
+        "A mujeres con discapacidad mental.",
+        "A mujeres con discapacidad auditiva. 67.- La puerta de entrada a la red municipal de atención a las víctimas de violencia de género viene constituida por:",
+        "Los Servicios Sociales de Atención Primaria.",
+        "El Servicio de Atención a la Violencia de Género 24 horas.",
+        "Los Puntos Municipales del Observatorio Regional de Violencia de Género. 68.- El SAVG tiene un teléfono de información gratuito, que es:",
+        "El 010.",
+        "El 112.",
+        "El 900222100. -- 11 of 17 -- TS. Ayuntamiento de Madrid. Página - 12 - de 17 69.- Desde la red de alojamiento protegido del SAVG se gestionan:",
+        "Centros de Emergencia.",
+        "Centros de Acogida.",
+        "Pisos Tutelados. 70.- Recientemente se ha anunciado la creación de una unidad móvil del SAVG que atenderá (señala la opción incorrecta):",
+        "A mujeres víctimas de violencia de género sin hogar.",
+        "A mujeres víctimas de violencia de género atendidas por agresiones desde el hospital.",
+        "A mujeres víctimas de violencia de género con movilidad limitada. 71.- El Ayuntamiento de Madrid tiene una red de Centros de Emergencia formada:",
+        "Por cuatro Centros.",
+        "Por seis Centros.",
+        "Por ocho Centros. 72.- A la red de alojamiento protegido pueden acceder:",
+        "Mujeres mayores de edad.",
+        "Mujeres menores de edad emancipadas.",
+        "Ambas opciones son correctas. 73.- A la red de alojamiento protegido pueden acceder las mujeres con:",
+        "Sus descendientes.",
+        "Sus descendientes si son considerados víctimas de violencia de género.",
+        "Sus descendientes menores de edad. 74.- Los Puntos Municipales del Observatorio Regional de Violencia de Género atienden, también:",
+        "Mujeres víctimas de violencia ejercida por familiares varones mayores de edad.",
+        "Mujeres que sufren acoso sexual laboral.",
+        "Ambas opciones son correctas. 75.- El Programa CAPSEM desarrolla servicios (señala la opción incorrecta):",
+        "Atención psiquiátrica.",
+        "Atención social.",
+        "Atención educativa. -- 12 of 17 -- TS. Ayuntamiento de Madrid. Página - 13 - de 17 76.- Desde CAPSEM se van a realizar diversas modalidades de intervención grupal. Señala la opción incorrecta:",
+        "Grupos de relación materno-filial.",
+        "Grupos de apoyo a la inserción socio-laboral.",
+        "Grupos psicoeducativos. 77.- La red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual en el municipio de Madrid recoge como líneas de intervención:",
+        "La calidad, la disponibilidad y la no discriminación.",
+        "La integridad, la transparencia y la eficiencia.",
+        "La desconcentración, la calidad y la participación. 78.- La red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual tiene como objetivos específicos:",
+        "Posibilitar la asistencia integral inmediata a todas las víctimas y supervivientes de violencia sexual en el municipio de Madrid.",
+        "Facilitar el derecho a la reparación integral para todas las víctimas y supervivientes de violencia sexual en el municipio de Madrid.",
+        "Todas las opciones son correctas. 79.- La red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual trabaja desde un enfoque (señala la opción incorrecta):",
+        "De prevención.",
+        "De género.",
+        "Interseccional. 80.- ¿En qué artículo del Convenio de Estambul se define la violencia sexual?:",
+        "En el artículo 2.",
+        "En el artículo 13.",
+        "En el artículo 36. 81.- Son destinatarias de los servicios de la red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual las adolescentes de:",
+        "Entre 12 y 18 años.",
+        "Entre 12 y 16 años.",
+        "Entre 13 y 17 años. -- 13 of 17 -- TS. Ayuntamiento de Madrid. Página - 14 - de 17 82.- En la red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual, será requisito para acceder:",
+        "Que se haya interpuesto denuncia.",
+        "Que la agresión sexual haya sido reciente.",
+        "Ambas opciones son falsas. 83.- El Centro de Crisis de la red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual:",
+        "Ofrece atención las 24 horas.",
+        "Presta atención tanto de manera telefónica como presencial, siempre con cita previa.",
+        "Ambas opciones son correctas. 84.- Son principios rectores del Centro de Crisis de la red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual:",
+        "La accesibilidad universal.",
+        "La interculturalidad y el trabajo en red.",
+        "Ambas opciones son correctas. 85.- Como se denomina el Centro de Atención Integral contra la Violencia Sexual:",
+        "Pilar Estébanez.",
+        "Mariana Pineda.",
+        "Benita Pastrana. 86.- Según los datos recogidos en los recursos que intervienen con mujeres en situación de trata y/o prostitución (señala la opción incorrecta):",
+        "La mayoría de las mujeres no tienen hijos a su cargo.",
+        "En las mujeres procedentes de Rumanía y Nigeria encontramos la mayor parte de mujeres que son víctimas de trata.",
+        "Una parte importante de las mujeres envían remesas económicas a sus familias de origen. 87.- Uno de los siguientes Programas de la Comunidad de Madrid, en el ámbito de la violencia de género, es un recurso sanitario. Señala cuál es:",
+        "El Programa ATIENDE.",
+        "El Programa de acompañamiento psicosocial a víctimas de violencia de género en el ámbito jurídico.",
+        "Los pisos tutelados. -- 14 of 17 -- TS. Ayuntamiento de Madrid. Página - 15 - de 17 88.- El servicio itinerante de atención psicológica a menores víctimas de violencia de género de la Comunidad de Madrid se presta:",
+        "En los CAEF.",
+        "En los PMORVG.",
+        "En los Juzgados. 89.- La Unidad Móvil que interviene en contextos de prostitución interviene:",
+        "En medio abierto.",
+        "En medio cerrado.",
+        "Ambas opciones son correctas. 90.- ¿Cómo se denomina el Centro de Atención Integral que atiende a mujeres víctimas de explotación sexual?:",
+        "Emilia Pardo Bazán.",
+        "Concepción Arenal.",
+        "Josefina Aldecoa. -- 15 of 17 -- TS. Ayuntamiento de Madrid. Página - 16 - de 17 1.- B, Diap. 6.- B, p. 13 11.- B, Diap. 2.- A, Diap. 7.- C, p. 14 12.- C, Diap. 3.- C - 8.- A, p. 15 13.- C, Diap. 4.- A, p, 9 9.- C, p. 17 14.- B, Diap. 5.- C, p. 10 10.- C, p. 21 15.- C, Diap. 16.- C, Diap. 21.- C, T, II, p. 11 26.- C, T. II, p. 23 17.- C, Diap. 22.- C, T II, p. 21 27.- C, T. II, p. 24 18.- C, Diap. 23.- A, T. II, p. 22 28.- B, T. II, p. 24 19.- C, Diap. 24.- C, T. II, p. 22 29.- A - 20.- A, Diap. 25.- C, T. II, p. 23 30.- A, T. II, p. 24 31.- A, T. II, p. 24 36.- C, T. II, p. 20 41.- B, p. 70"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Ley de la Comunidad de Madrid, los Centros de Acogida ofrecerán un tiempo máximo de estancia de:",
+      "options": [
+        "Seis meses.",
+        "Dieciocho meses.",
+        "Doce meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El tiempo máximo de estancia en los Pisos Tutelados es:",
+      "options": [
+        "De 16 meses.",
+        "De 18 meses.",
+        "De 21 meses."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley 5/2.005, integral contra la Violencia de Género de la Comunidad de Madrid incluye conductas como:",
+      "options": [
+        "El acoso sexual en el ámbito laboral.",
+        "Las detenciones ilegales, amenazas y coacciones.",
+        "Ambas opciones son correctas. -- 6 of 17 -- TS. Ayuntamiento de Madrid. Página - 7 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La valoración individualizada que se realiza desde la Red del Servicio de Atención a la Violencia de Género va a incluir:",
+      "options": [
+        "La valoración del testimonio.",
+        "La valoración de la veracidad.",
+        "La valoración del riesgo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La detección de situaciones de riesgo o existencia de violencia contra las mujeres podrá ser detectada a través de:",
+      "options": [
+        "Los servicios sociales.",
+        "Los servicios sanitarios.",
+        "Además de las anteriores, los servicios educativos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Talleres Cauces son de apoyo:",
+      "options": [
+        "A la inserción psicosocial.",
+        "A la inserción socioeducativa.",
+        "A la inserción sociolaboral."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Cuando el personal de los centros y servicios sociales, sanitarios y escolares de la Comunidad de Madrid tengan fundadas sospechas de situaciones de violencia o riesgo para las mujeres, deberá comunicarlo a los Puntos Municipales del Observatorio Regional de Violencia de Género:",
+      "options": [
+        "Siempre con el conocimiento de ésta.",
+        "Siempre con el consentimiento de ésta.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se considera título habilitante para acreditar la violencia de género en la Comunidad de Madrid, en caso de que no se haya presentado denuncia:",
+      "options": [
+        "Sentencia condenatoria por violencia de género, aunque no sea firme.",
+        "Resolución administrativa por acoso sexual o acoso por razón de sexo.",
+        "Orden de protección o medida cautelar vigente."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los PMORVS son servicios de (señala la opción incorrecta):",
+      "options": [
+        "Atención psicológica.",
+        "Atención sanitaria.",
+        "Asesoramiento jurídico especializado."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Servicio “ATENPRO” está relacionado con:",
+      "options": [
+        "La atención de emergencia a las mujeres víctimas de violencia de género.",
+        "El servicio telefónico de atención y protección para víctimas de violencia de género.",
+        "No está relacionado con mujeres víctimas de violencia de género. -- 7 of 17 -- TS. Ayuntamiento de Madrid. Página - 8 - de 17"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Con qué artículo de la Constitución relacionarías la lucha contra la violencia de género?:",
+      "options": [
+        "Con el artículo 15.",
+        "Con el artículo 1.3.",
+        "Con el artículo 22."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Ley Orgánica 1/2.024, los servicios de información y orientación, atención psicosocial inmediata, telefónica y en línea. Asesoramiento jurídico 24 joras, servicios de acogida y asistencia social integral … son considerados:",
+      "options": [
+        "Servicios municipales.",
+        "Servicios municipales y autonómicos.",
+        "Servicios esenciales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Ayuntamiento de Madrid elaboró en el año 2.019 un Diagnóstico de Seguridad de las mujeres y niñas en la ciudad de Madrid, que recoge, entre otras conclusiones, la siguiente afirmación:",
+      "options": [
+        "El aislamiento de las personas mayores se debe a la ruptura de las redes vecinales, a la desaparición del pequeño comercio o a la lejanía de los equipamientos, e influye en su sensación de inseguridad.",
+        "La respuesta inadecuada de las instituciones ante las agresiones y los abusos sexuales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Suelen ser características de las situaciones de violencia de género sufridas por las mujeres mayores en la ciudad de Madrid (señala la opción incorrecta):",
+      "options": [
+        "Una mayor dependencia hacia el agresor a nivel económico.",
+        "Un número reducido de años sufriendo violencia en la pareja.",
+        "Una mayor presión de los imperativos culturales sobre lo que implica el matrimonio."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son factores que suelen contribuir a que las mujeres mayores mantengan relaciones violentas:",
+      "options": [
+        "Las creencias religiosas.",
+        "La mayor presión familiar y social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las formas más habituales de violencia de género que sufren las mujeres mayores son (señala la opción incorrecta):",
+      "options": [
+        "El maltrato psicológico y emocional.",
+        "La violencia económica.",
+        "El maltrato físico. -- 8 of 17 -- TS. Ayuntamiento de Madrid. Página - 9 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podemos considerar como el principal instrumento de carácter internacional en materia de violencia de género:",
+      "options": [
+        "La IV Conferencia Mundial de la Mujer.",
+        "El Convenio de Estambul.",
+        "El Convenio de Palermo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué año se plantea la creación de los Juzgados de Violencia sobre la Mujer?:",
+      "options": [
+        "En el año 1.995.",
+        "En el año 2.005.",
+        "En el año 2.000."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley 1/2.021, de medidas urgentes en materia de protección y asistencia a las víctimas de violencia de género entiende la prestación de los servicios de violencia de género como:",
+      "options": [
+        "Servicios descentralizados.",
+        "Servicios integrales.",
+        "Servicios esenciales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué día se conmemora el Día Internacional de la Eliminación de la Violencia contra las Mujeres?:",
+      "options": [
+        "El 8 de marzo.",
+        "El 25 de noviembre.",
+        "El 14 de febrero."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Actualmente, en el Ayuntamiento de Madrid, la lucha contra la violencia de género es asumida desde:",
+      "options": [
+        "La Dirección General de Igualdad y contra la Violencia de Género.",
+        "La Dirección General de lucha contra la Violencia de Género y Discriminación.",
+        "La Dirección General de Inclusión y de lucha contra la Violencia de Género."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En materia de prevención y atención frente a la violencia de género, el Ayuntamiento de Madrid desarrolla actuaciones de prevención:",
+      "options": [
+        "De la violencia de género contra las mujeres.",
+        "De la violencia contra el colectivo LGTBI.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En noviembre de 2.019 el Pleno del Ayuntamiento de Madrid aprobó un documento con:",
+      "options": [
+        "21 medidas dirigidas a combatir la violencia contra las mujeres.",
+        "31 medidas dirigidas a combatir la violencia contra las mujeres.",
+        "18 medidas dirigidas a combatir la violencia contra las mujeres. -- 9 of 17 -- TS. Ayuntamiento de Madrid. Página - 10 - de 17"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las medidas referidas en la pregunta anterior se agrupan en cuatro bloques. Señala la opción correcta:",
+      "options": [
+        "Sensibilización y prevención / Detección de casos y atención a las víctimas / Medidas para lograr la autonomía socioeconómica de las víctimas / Coordinación de recursos entre las Administraciones.",
+        "Sensibilización y prevención / Educación / Inserción socio-laboral/ Vivienda.",
+        "Detección de casos y atención a las víctimas / Justicia gratuita / Coordinación de recursos entre las Administraciones."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Entre las 21 medidas contempladas se prevé impulsar programas de formación dirigidos a mujeres de otros países y a mujeres de etnia gitana en relación a la detección y abordaje de posibles situaciones de:",
+      "options": [
+        "Mutilación genital femenina.",
+        "Matrimonios forzados.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se promoverá en los Espacios de Igualdad las acciones dirigidas a hombres:",
+      "options": [
+        "Para la prevención de la violencia machista.",
+        "Para la promoción de la igualdad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se consideran grupos de mujeres vulnerables en las medidas adoptadas por el Ayuntamiento de Madrid (señala la opción incorrecta):",
+      "options": [
+        "Mujeres desempleadas.",
+        "Mujeres transexuales.",
+        "Niñas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cada vez que se produzca un asesinato machista en el municipio de Madrid, está previsto que se reúna:",
+      "options": [
+        "El Pleno Municipal.",
+        "La Junta de Gobierno.",
+        "El Comité de Crisis."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El actual Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid asume como ámbito de actuación, la “Ciudad libre de violencias machistas”. Dentro de este ámbito se proponen cuatro líneas de actuación. Señala cuál es incorrecta:",
+      "options": [
+        "Investigación y concienciación.",
+        "Escolarización de los menores y acceso a la vivienda.",
+        "Detección y coordinación. -- 10 of 17 -- TS. Ayuntamiento de Madrid. Página - 11 - de 17"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Pacto de Estado contra la violencia de género se aprueba mediante Real Decreto Ley en el año:",
+      "options": [
+        "2.018.",
+        "2.015.",
+        "2.012."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No son recursos municipales que formen parte de la red de alojamiento protegido para mujeres víctimas de violencia de género:",
+      "options": [
+        "La Zona de Estancia Temporal.",
+        "Los Centros de Emergencia.",
+        "CAPSEM I y II."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Unidad Móvil del Servicio de Atención a la Violencia de Género se crea para facilitar el acceso a la red a mujeres:",
+      "options": [
+        "Que no terminan de reconocer la situación de maltrato y no se ven preparadas para acudir por sí mismas al centro 24 horas.",
+        "Cuando se contacta desde hospitales tras haber detectado una agresión.",
+        "Son correctas las opciones a y b."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para acceder a la protección de los recursos municipales en materia de violencia de género, será necesario:",
+      "options": [
+        "Haber interpuesto denuncia.",
+        "Disponer de medidas judiciales de protección.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro de la red municipal de violencia de género, se garantiza una atención específica:",
+      "options": [
+        "A mujeres con discapacidad intelectual.",
+        "A mujeres con discapacidad mental.",
+        "A mujeres con discapacidad auditiva."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La puerta de entrada a la red municipal de atención a las víctimas de violencia de género viene constituida por:",
+      "options": [
+        "Los Servicios Sociales de Atención Primaria.",
+        "El Servicio de Atención a la Violencia de Género 24 horas.",
+        "Los Puntos Municipales del Observatorio Regional de Violencia de Género."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El SAVG tiene un teléfono de información gratuito, que es:",
+      "options": [
+        "El 010.",
+        "El 112.",
+        "El 900222100. -- 11 of 17 -- TS. Ayuntamiento de Madrid. Página - 12 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Desde la red de alojamiento protegido del SAVG se gestionan:",
+      "options": [
+        "Centros de Emergencia.",
+        "Centros de Acogida.",
+        "Pisos Tutelados."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Recientemente se ha anunciado la creación de una unidad móvil del SAVG que atenderá (señala la opción incorrecta):",
+      "options": [
+        "A mujeres víctimas de violencia de género sin hogar.",
+        "A mujeres víctimas de violencia de género atendidas por agresiones desde el hospital.",
+        "A mujeres víctimas de violencia de género con movilidad limitada."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Ayuntamiento de Madrid tiene una red de Centros de Emergencia formada:",
+      "options": [
+        "Por cuatro Centros.",
+        "Por seis Centros.",
+        "Por ocho Centros."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A la red de alojamiento protegido pueden acceder:",
+      "options": [
+        "Mujeres mayores de edad.",
+        "Mujeres menores de edad emancipadas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A la red de alojamiento protegido pueden acceder las mujeres con:",
+      "options": [
+        "Sus descendientes.",
+        "Sus descendientes si son considerados víctimas de violencia de género.",
+        "Sus descendientes menores de edad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Puntos Municipales del Observatorio Regional de Violencia de Género atienden, también:",
+      "options": [
+        "Mujeres víctimas de violencia ejercida por familiares varones mayores de edad.",
+        "Mujeres que sufren acoso sexual laboral.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Programa CAPSEM desarrolla servicios (señala la opción incorrecta):",
+      "options": [
+        "Atención psiquiátrica.",
+        "Atención social.",
+        "Atención educativa. -- 12 of 17 -- TS. Ayuntamiento de Madrid. Página - 13 - de 17"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Desde CAPSEM se van a realizar diversas modalidades de intervención grupal. Señala la opción incorrecta:",
+      "options": [
+        "Grupos de relación materno-filial.",
+        "Grupos de apoyo a la inserción socio-laboral.",
+        "Grupos psicoeducativos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual en el municipio de Madrid recoge como líneas de intervención:",
+      "options": [
+        "La calidad, la disponibilidad y la no discriminación.",
+        "La integridad, la transparencia y la eficiencia.",
+        "La desconcentración, la calidad y la participación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual tiene como objetivos específicos:",
+      "options": [
+        "Posibilitar la asistencia integral inmediata a todas las víctimas y supervivientes de violencia sexual en el municipio de Madrid.",
+        "Facilitar el derecho a la reparación integral para todas las víctimas y supervivientes de violencia sexual en el municipio de Madrid.",
+        "Todas las opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual trabaja desde un enfoque (señala la opción incorrecta):",
+      "options": [
+        "De prevención.",
+        "De género.",
+        "Interseccional."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En qué artículo del Convenio de Estambul se define la violencia sexual?:",
+      "options": [
+        "En el artículo 2.",
+        "En el artículo 13.",
+        "En el artículo 36."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son destinatarias de los servicios de la red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual las adolescentes de:",
+      "options": [
+        "Entre 12 y 18 años.",
+        "Entre 12 y 16 años.",
+        "Entre 13 y 17 años. -- 13 of 17 -- TS. Ayuntamiento de Madrid. Página - 14 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual, será requisito para acceder:",
+      "options": [
+        "Que se haya interpuesto denuncia.",
+        "Que la agresión sexual haya sido reciente.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Centro de Crisis de la red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual:",
+      "options": [
+        "Ofrece atención las 24 horas.",
+        "Presta atención tanto de manera telefónica como presencial, siempre con cita previa.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son principios rectores del Centro de Crisis de la red de atención integral a mujeres adultas y adolescentes víctimas y supervivientes de violencia sexual:",
+      "options": [
+        "La accesibilidad universal.",
+        "La interculturalidad y el trabajo en red.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Como se denomina el Centro de Atención Integral contra la Violencia Sexual:",
+      "options": [
+        "Pilar Estébanez.",
+        "Mariana Pineda.",
+        "Benita Pastrana."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según los datos recogidos en los recursos que intervienen con mujeres en situación de trata y/o prostitución (señala la opción incorrecta):",
+      "options": [
+        "La mayoría de las mujeres no tienen hijos a su cargo.",
+        "En las mujeres procedentes de Rumanía y Nigeria encontramos la mayor parte de mujeres que son víctimas de trata.",
+        "Una parte importante de las mujeres envían remesas económicas a sus familias de origen."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Uno de los siguientes Programas de la Comunidad de Madrid, en el ámbito de la violencia de género, es un recurso sanitario. Señala cuál es:",
+      "options": [
+        "El Programa ATIENDE.",
+        "El Programa de acompañamiento psicosocial a víctimas de violencia de género en el ámbito jurídico.",
+        "Los pisos tutelados. -- 14 of 17 -- TS. Ayuntamiento de Madrid. Página - 15 - de 17"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El servicio itinerante de atención psicológica a menores víctimas de violencia de género de la Comunidad de Madrid se presta:",
+      "options": [
+        "En los CAEF.",
+        "En los PMORVG.",
+        "En los Juzgados."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Unidad Móvil que interviene en contextos de prostitución interviene:",
+      "options": [
+        "En medio abierto.",
+        "En medio cerrado.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cómo se denomina el Centro de Atención Integral que atiende a mujeres víctimas de explotación sexual?:",
+      "options": [
+        "Emilia Pardo Bazán.",
+        "Concepción Arenal.",
+        "Josefina Aldecoa. -- 15 of 17 -- TS. Ayuntamiento de Madrid. Página - 16 - de 17 1.- B, Diap. 6.- B, p. 13 11.- B, Diap. 2.- A, Diap. 7.- C, p. 14 12.- C, Diap. 3.- C - 8.- A, p. 15 13.- C, Diap. 4.- A, p, 9 9.- C, p. 17 14.- B, Diap. 5.- C, p. 10 10.- C, p. 21 15.- C, Diap. 16.- C, Diap. 21.- C, T, II, p. 11 26.- C, T. II, p. 23 17.- C, Diap. 22.- C, T II, p. 21 27.- C, T. II, p. 24 18.- C, Diap. 23.- A, T. II, p. 22 28.- B, T. II, p. 24 19.- C, Diap. 24.- C, T. II, p. 22 29.- A - 20.- A, Diap. 25.- C, T. II, p. 23 30.- A, T. II, p. 24 31.- A, T. II, p. 24 36.- C, T. II, p. 20 41.- B, p. 70 32.- C, T. II, p. 13 37.- C, p. 52 42.- B, p. 70 33.- C, p. 55 38.- C, T. II, p. 39 43.- A, Diap. 34.- B, p. 55 39.- A, p. 52 44.- C, p. 14 35.- C, p. 50 40.- B, p. 59 45.- C, T. II, p. 5 46.- B, T. II, p. 11 51.- C - 56.- A, T. II, p. 16 47.- C, T. II, p. 11 52.- B, T. II, p. 13 57.- C, T. II, p. 16 48.- C, T. II, p. 11 53.- A, T. II, p. 13 58.- C, T. II, p. 16 49.- B, p. 7 54.- C, T. II, p. 13 59.- A, T. II, p. 17 50.- B, Diap. 55.- A, T. II, p. 15 60.- C, T. II, p. 17 Plantilla de respuestas -- 16 of 17 -- TS. Ayuntamiento de Madrid. Página - 17 - de 17 61.- B, T. II, p. 18 66.- C, T. II, p. 21 71.- A, T. II, p. 22 62.- A, T. II, p. 19 67.- B, T. II, p. 21 72.- C, T. II, p. 22 63.- C, T. II, p. 22 68.- C, T. II, p. 21 73.- C, T. II, p. 22 64.- C, T. II, p. 22 69.- A, T. II, p. 22 74.- C, T. II, p. 23 65.- C, T. II, p. 21 70.- A, T. II, p. 22 75.- A, T. II, p. 24 76.- B, T. II, p. 24 81.- C, T. II, p. 27 86.- A, T. II, p. 35 77.- A, T. II, p. 26 82.- C, T. II, p. 27 87.- A, p. 71 78.- C, T. II, p. 27 83.- A, T. II, p. 29 88.- B, p. 72 79.- A, T. II, p. 27 84.- C, T. II, p. 30 89.- C, T. II, p. 37 80.- C, T. II, p. 27 85.- C, T. II, p. 31 90.- B, T. II, p. 38 -- 17 of 17 --"
+      ],
+      "correct": 1
+    }
+  ]
+}

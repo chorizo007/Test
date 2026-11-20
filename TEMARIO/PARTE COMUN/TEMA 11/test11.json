@@ -1,0 +1,26 @@
+{
+  "title": "Parte Común - Tema XI: Ley de Contratos del Sector Público",
+  "source": "Test elaborado a partir del temario de la Ley 9/2017, de 8 de noviembre.",
+  "questions": [
+    {"q":"¿Qué ley regula actualmente los contratos del sector público en el temario?", "options":["Ley 9/2017, de Contratos del Sector Público","Ley 40/2015, de Régimen Jurídico del Sector Público","Ley 7/1985, de Bases de Régimen Local"], "correct":0},
+    {"q":"¿Cuál es uno de los principios fundamentales de la contratación pública?", "options":["Libertad de acceso a las licitaciones","Adjudicación exclusivamente directa","Libre modificación del objeto"], "correct":0},
+    {"q":"¿Qué principios deben garantizar los procedimientos de contratación?", "options":["Publicidad y transparencia","Secreto y discrecionalidad","Confidencialidad absoluta"], "correct":0},
+    {"q":"¿Qué principio exige igualdad de trato entre licitadores?", "options":["No discriminación","Reciprocidad territorial","Preferencia administrativa"], "correct":0},
+    {"q":"¿Qué finalidad persigue la selección de la oferta más ventajosa?", "options":["La eficiencia en el uso de fondos públicos","El aumento de burocracia","La exclusión de PYMES"], "correct":0},
+    {"q":"¿Qué se exige para asegurar una eficiente relación calidad-precio?", "options":["La definición previa de las necesidades","La adjudicación sin criterios","La ausencia de publicidad"], "correct":0},
+    {"q":"¿Qué criterio debe incorporarse transversalmente en toda contratación pública?", "options":["Criterios sociales y medioambientales","Criterios políticos partidistas","Criterios personales"], "correct":0},
+    {"q":"¿Qué entidades forman parte del sector público a efectos de la Ley?", "options":["Administraciones Públicas y entidades públicas vinculadas","Únicamente empresas privadas","Solo ayuntamientos"], "correct":0},
+    {"q":"¿Qué carácter tienen los contratos sometidos a la Ley cuando existe contraprestación económica?", "options":["Onerosos","Gratuitos","Internos"], "correct":0},
+    {"q":"¿Qué requisitos debe acreditar el licitador?", "options":["Aptitud para contratar","Preferencia por antigüedad política","Residencia exclusivamente local"], "correct":0},
+    {"q":"¿Qué libros se ocupan de los contratos administrativos en la estructura de la Ley?", "options":["El Libro I y el Libro II","Solo el Libro IV","Únicamente el Título Preliminar"], "correct":0},
+    {"q":"¿Cómo se denomina el acuerdo que perfecciona el contrato?", "options":["Adjudicación","Concurso público","Expediente económico"], "correct":0},
+    {"q":"¿Qué debe constar por escrito cuando la ley lo exige?", "options":["La formalización del contrato","La intención informal","Solo el pago"], "correct":0},
+    {"q":"¿Qué clases básicas de contratos contempla el temario?", "options":["Contratos administrativos y privados","Contratos civiles y religiosos","Contratos políticos"], "correct":0},
+    {"q":"¿Qué procedimiento sirve para seleccionar al adjudicatario?", "options":["Procedimiento de adjudicación","Inspección tributaria","Recurso contencioso"], "correct":0},
+    {"q":"¿Qué principio deben aplicar los órganos de contratación respecto a ofertas anormalmente bajas?", "options":["Rechazarlas si incumplen obligaciones laborales, sociales o medioambientales","Aceptarlas automáticamente","Ocultar su contenido"], "correct":0},
+    {"q":"¿Qué objetivo persigue simplificar trámites para licitadores?", "options":["Facilitar el acceso, especialmente a las PYMES","Reducir la competencia","Limitar la publicidad"], "correct":0},
+    {"q":"¿Qué instituciones europeas influyeron en la regulación española de contratación pública?", "options":["Las instituciones y normas de la Unión Europea","Organismos militares","Administraciones particulares"], "correct":0},
+    {"q":"¿Qué relación debe existir entre el objeto del contrato y los criterios sociales?", "options":["Los criterios deben guardar relación con el objeto","No existe ninguna relación necesaria","Solo pueden ser económicos"], "correct":0},
+    {"q":"¿Qué órgano prepara y adjudica los contratos conforme a la Ley?", "options":["El órgano de contratación","La mesa electoral","El órgano judicial"], "correct":0}
+  ]
+}

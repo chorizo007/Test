@@ -1,0 +1,816 @@
+{
+  "title": "Tema 35 - Test del PDF: Servicios Sociales del Ayuntamiento de Madrid",
+  "sourcePdf": "35-Tema 35. Test . Servicios Sociales del Ayuntamiento de Madrid..pdf.txt",
+  "questions": [
+    {
+      "q": "Cual de los siguientes Documentos del Ayuntamiento de Madrid está relacionado con la propuesta de un nuevo sistema público de Servicios Sociales:",
+      "options": [
+        "El Reglamento de Centros Municipales de Servicios Sociales.",
+        "El Plan de Atención Social Primaria.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la legitimación internacional que propone el Plan Estratégico de Servicios Sociales 2.023-2.027 en relación al nuevo sistema público de servicios sociales se hace referencia:",
+      "options": [
+        "Al Pilar Europeo de Derechos Sociales.",
+        "A los Objetivos del Milenio.",
+        "A los Objetivos de Desarrollo Sostenible."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la legitimación consitucional que propone el Plan Estratégico de Servicios Sociales 2.023-2.027 en relación al nuevo sistema público de servicios sociales se hace referencia (señala la opción incorrecta):",
+      "options": [
+        "Al artículo 9.2.",
+        "Al artículo 148.1.20.",
+        "Al artículo 50."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo de la Ley 7/1.985 se legitima la responsabilidad de la administración local en materia de servicios sociales?:",
+      "options": [
+        "En el artículo 25.2.k.",
+        "En el artículo 25.2.e.",
+        "En el artículo 25.2.o."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Ley Reguladora de las Bases de Régimen Local los municipios tienen competencias en relación a (señala la opción incorrecta):",
+      "options": [
+        "La autonomía relacional de las personas.",
+        "La evaluación e información de situaciones de necesidad social.",
+        "La atención inmediata a personas en situación o riesgo de exclusión social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El artículo 25.2.o de la Ley 7/1.985 hace referencia a las competencias municipales en el ámbito de:",
+      "options": [
+        "La promoción de la igualdad en las personas LGTBI.",
+        "La lucha contra la violencia de género.",
+        "Ambas opciones son correctas. -- 2 of 18 -- TS. Ayuntamiento de Madrid. Página - 3 - de 18"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué artículo de la Ley 12/2.022 de Servicios Sociales de la Comunidad de Madrid se enumeran las competencias de las entidades locales?:",
+      "options": [
+        "En el artículo 11.",
+        "En el artículo 21.",
+        "En el artículo 31."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En que año el Ayuntamiento de Madrid realiza unas jornadas donde iniciará la reflexión estratégica sobre los retos de los Servicios Sociales?:",
+      "options": [
+        "En el año 2.010.",
+        "En el año 2.012.",
+        "En el año 2.018."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En las Jornadas de 2.018 se afirma que los Servicios Sociales tienen que prepararse para actuar:",
+      "options": [
+        "En un nuevo contexto sociodemográfico, económico y tecnológico.",
+        "En un nuevo contexto sociodemográfico, económico y político.",
+        "En un nuevo contexto sociodemográfico, ideológico y tecnológico."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según se establece en las reflexiones de las Jornadas del 2.018, la finalidad esencial de los Servicios Sociales es:",
+      "options": [
+        "Acompañar a las personas para que sean autosuficientes.",
+        "Acompañar a las personas para que sean libres.",
+        "Acompañar a las personas para que sean autónomas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La función esencial de los Servicios Sociales, según se plantea en las Jornadas del 2.018, se plantea apoyar a las personas para que sean autónomas:",
+      "options": [
+        "En momentos puntuales de su vida.",
+        "A lo largo de toda la vida.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para que los Servicios Sociales logren cumplir su función esencial, se plantea actuar en tres ámbitos clave. Cual de las siguientes opciones no es correcta:",
+      "options": [
+        "El apoyo a la libertad, dignidad e igualdad de las personas.",
+        "El cuidado, la tutela y la protección de los menores.",
+        "La promoción de la inclusión social. -- 3 of 18 -- TS. Ayuntamiento de Madrid. Página - 4 - de 18"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Una de las “ideas fuerza” planteadas en las Jornadas del 2.018, en relación al Sistema de Servicios Sociales afirma que:",
+      "options": [
+        "Se tienen que plantear los Servicios Sociales desde una perspectiva universal.",
+        "Se tienen que concentrar preferentemente en los ámbitos donde hay mayores necesidades sociales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son afirmaciones que se proponen en las Jornadas del 2.018 (señala la opción incorrecta):",
+      "options": [
+        "Los Servicios Sociales tienen consolidada una definición propia, claramente diferenciada de los otros ámbitos del bienestar social.",
+        "Es necesaria la separación orgánica y funcional de las tareas encomendadas a los servicios sociales.",
+        "Los Servicios Sociales actúan como “coche escoba”, interviniendo de manera subsidiaria al resto de los agentes del bienestar social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Serán elementos esenciales del nuevo sistema de servicios sociales:",
+      "options": [
+        "El enfoque comunitario.",
+        "El enfoque sobre las necesidades.",
+        "El enfoque profesional."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La separación planteada en las jornadas de junio del 2.018 a nivel orgánico y funcional implica:",
+      "options": [
+        "Diferenciar entre las tareas de la atención social primaria y de la atención social especializada.",
+        "Diferenciar entre las tareas de gestión de recursos y las tareas dirigidas al acompañamiento y apoyo de las personas.",
+        "Diferenciar entre las tareas de fomento de la autonomía y las de fomento de la inclusión social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En las jornadas de junio del 2.018 se plantea un primer bloque, “qué hacer”. En este bloque será fundamental dar respuesta a:",
+      "options": [
+        "La delimitación del campo de actividad de los Servicios Sociales.",
+        "El cambio cultural en los equipos.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En las Jornadas de Junio de, 2.018 se plantea “qué hacer” en el ámbito de los Servicios Sociales. Las respuestas son:",
+      "options": [
+        "Delimitar el campo de actividad y focalizarse en la gestión.",
+        "Primar la “asistencia social” sobre el “trabajo social”.",
+        "Ambas opciones son falsas. -- 4 of 18 -- TS. Ayuntamiento de Madrid. Página - 5 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En las Jornadas de Junio del 2.018 se plantea el bloque relacionado con “como organizarnos” tratando de dar respuesta a la organización interna del Área. En este bloque se planteará (señala la opción incorrecta):",
+      "options": [
+        "Repensar la estructura de los servicios municipales y de los servicios de la Comunidad de Madrid.",
+        "Potenciar el cambio cultural de los equipos.",
+        "Gestionar el conocimiento."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Documento Marco para un nuevo modelo del Sistema Municipal de Servicios Sociales es aprobado:",
+      "options": [
+        "En mayo de 2.019.",
+        "En mayo de 2.020.",
+        "En mayo de 2.021."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Servicios Sociales madrileños comparten con los servicios sociales del resto de Europa una serie de tendencias. Señala la opción correcta:",
+      "options": [
+        "La tendencia a la municipalización de los cuidados.",
+        "La decreciente participación del sector privado.",
+        "La tendencia a la desburocratización en la intervención del trabajo social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la realidad el sistema de servicios sociales:",
+      "options": [
+        "Funciona como una última red de protección social.",
+        "Obliga a los servicios sociales a asumir un papel subsidiario en relación a los otros sistemas de protección social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al desarrollo de los Servicios Sociales en España podemos afirmar que:",
+      "options": [
+        "Carecen un reconocimiento jurídico-constitucional claro.",
+        "El período de expansión de los Servicios Sociales ha sido desordenado.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Documento Marco para el nuevo modelo de servicios sociales afirma que en la ciudad de Madrid se vive una fractura social relacionada con:",
+      "options": [
+        "La crisis de los cuidados.",
+        "La diversidad de la inmigración.",
+        "Ambas opciones son correctas. -- 5 of 18 -- TS. Ayuntamiento de Madrid. Página - 6 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La denominada “crisis de los cuidados” se ha producido, entre otras razones:",
+      "options": [
+        "Por la incorporación de la mujer al mercado de trabajo.",
+        "Por los problemas de conciliación que afrontan las familias.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La definición del objeto de los servicios sociales como “la protección y la adecuada cobertura de las necesidades sociales derivadas de la interacción de las personas con su entorno” se debe a:",
+      "options": [
+        "Casado (2.007).",
+        "Fresno (2.018).",
+        "Fantova (2.014)."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La definición del objeto de los servicios sociales como “los apoyos a la recuperación de la situación vital que puede afectar a cualquier persona, cuando esta pierde su autonomía personal o necesita apoyos para integrarse activamente en la sociedad” se debe a:",
+      "options": [
+        "Casado (2.007).",
+        "Fresno (2.018).",
+        "Fantova (2.014)."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La definición del objeto de los servicios sociales como “la interacción, entendida como el desenvolvimiento autónomo de las personas en su vida diaria en el seno de las relaciones familiares y comunitarias” se debe a:",
+      "options": [
+        "Casado (2.007).",
+        "Fresno (2.018).",
+        "Fantova (2.014)."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al objeto de los Servicios Sociales, ¿Qué autor/a hace referencia al deterioro psicosocial que sufren los individuos más vulnerables?:",
+      "options": [
+        "Rejado.",
+        "Robertis.",
+        "Zamanillo y Gaitán."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala la opción correcta:",
+      "options": [
+        "Las demandas propias del ámbito de los Servicios Sociales imponen un alto nivel de trabajo administrativo, que es importante que sea asumido desde los/as profesionales del Trabajo Social por su capacitación.",
+        "Las demandas propias del ámbito de los Servicios Sociales, gracias a las nuevas tecnologías, ya no implican un alto nivel de trabajo administrativo.",
+        "Las demandas propias del ámbito de los Servicios Sociales imponen un alto nivel de trabajo administrativo que aleja a los/as profesionales de las tareas de acompañamiento e intervención. -- 6 of 18 -- TS. Ayuntamiento de Madrid. Página - 7 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los desarrollos legislativos en materia de Servicios Sociales en las diferentes Comunidades Autónomas tienen en común:",
+      "options": [
+        "La referencia genérica a la calidad de vida o el bienestar.",
+        "La referencia a la cobertura de las necesidades básicas.",
+        "Además de las anteriores, la referencia a grupos de población como destinatarios prioritarios de la intervención."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Documento Marco para el nuevo sistema de Servicios Sociales del Ayuntamiento de Madrid propone como objeto de los Servicios Sociales (señala la opción incorrecta):",
+      "options": [
+        "Favorecer la autonomía funcional.",
+        "Favorecer la accesibilidad universal.",
+        "Favorecer la integración relacional."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Documento Marco para el nuevo sistema de Servicios Sociales del Ayuntamiento de Madrid propone cuatro líneas estratégicas. Señala la opción incorrecta:",
+      "options": [
+        "La pre-especialización de la atención social especializada.",
+        "La integración de las partes de los Servicios Sociales municipales en un único sistema.",
+        "La actualización metodológica del sistema."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La actualización metodológica que implica el desarrollo de un nuevo sistema de Servicios Sociales está orientada a reforzar:",
+      "options": [
+        "La dimensión preventiva.",
+        "La dimensión comunitaria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La profesionalización del Sistema de Servicios Sociales, como línea estratégica del Documento Marco, incide en:",
+      "options": [
+        "La racionalización del trabajo administrativo.",
+        "La mayor interdisciplinariedad de los equipos de trabajo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Acuerdos para un nuevo sistema público de Servicios Sociales fueron aprobados:",
+      "options": [
+        "Por el Área de Gobierno con competencias en materia de Servicios Sociales.",
+        "Por la Junta de Gobierno.",
+        "Por el Pleno. -- 7 of 18 -- TS. Ayuntamiento de Madrid. Página - 8 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Acuerdos para un nuevo Sistema Público de Servicios Sociales de la Ciudad de Madrid se concretan en:",
+      "options": [
+        "21 acuerdos y 164 medidas.",
+        "21 acuerdos y 114 medidas.",
+        "23 acuerdos y 114 medidas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Acuerdos para el nuevo sistema público de Servicios Sociales de la ciudad de Madrid son aprobados:",
+      "options": [
+        "El 7 de julio de 2.020.",
+        "El 31 de mayo de 2.022.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El 7 de julio de 2.020 el Pleno del Ayuntamiento aprueba los Acuerdos de la Villa, donde se asume el compromiso de “impulsar un nuevo modelo de los servicios sociales municipales”, incluyendo los siguientes términos (señala la opción incorrecta):",
+      "options": [
+        "Ampliar los canales de acceso de los usuarios a los servicios sociales.",
+        "Aumentar el protagonismo de la Comunidad de Madrid en la gestión de los servicios sociales municipales.",
+        "Disponer de planes de contingencia que permitan afrontar de forma eficaz en el futuro situaciones excepcionales de emergencia social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de los Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid, se plantea:",
+      "options": [
+        "Que la atención social primaria se prestará mediante gestión directa.",
+        "Que la atención social primaria pueda prestarse mediante un sistema de gestión mixta.",
+        "La externalización de la atención social primaria."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el acuerdo 1 “Pre-especializar la atención social primaria”, se plantea reforzar como profesional de referencia:",
+      "options": [
+        "A la figura del/a trabajador/a social.",
+        "A la figura del/a auxiliar administrativo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según se recoge en los Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid, la unidad de planificación de acciones en el entorno será:",
+      "options": [
+        "El distrito.",
+        "La zona.",
+        "El barrio. -- 8 of 18 -- TS. Ayuntamiento de Madrid. Página - 9 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Entre los Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid, se reserva para personal municipal funcionario:",
+      "options": [
+        "Las intervenciones en los servicios especializados.",
+        "La supervisión de las intervenciones en los servicios sociales especializados.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid se plantea en el número 7, “establecer mecanismos de coordinación y seguimiento”. En este acuerdo se hace referencia a crear:",
+      "options": [
+        "Las Comisiones de Apoyo Familiar.",
+        "Los Equipos de Trabajo con Menores y Familias.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid se plantea en el número 7, “establecer mecanismos de coordinación y seguimiento”. En este acuerdo se hace referencia a crear:",
+      "options": [
+        "Equipos de Coordinación de Casos.",
+        "Equipos de Seguimiento Intensivo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del Acuerdo 8, “Desarrollo de Métricas y Diagnósticos Comunes” se plantea unificar como herramientas municipales:",
+      "options": [
+        "El diagnóstico social unificado.",
+        "El Proyecto de Apoyo Familiar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de los Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid se plantea potenciar un cambio en la cultura laboral de los Servicios Sociales, buscando:",
+      "options": [
+        "Dinámicas más colaborativas, proactivas y comunitarias.",
+        "Potenciar los mecanismos formadores y reconocedores del desempeño profesional.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para potenciar la interdisciplinariedad de los equipos de trabajo en los Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid se plantea crear:",
+      "options": [
+        "3 equipos de coordinación de casos.",
+        "4 equipos de coordinación de casos.",
+        "5 equipos de coordinación de casos. -- 9 of 18 -- TS. Ayuntamiento de Madrid. Página - 10 - de 18"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los equipos de coordinación de casos estarán constituidos:",
+      "options": [
+        "Por la figura del profesional de referencia de atención social primaria.",
+        "Por las figuras profesionales de atención social especializada.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Cual de los siguientes equipos de coordinación no se recoge en los Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid:",
+      "options": [
+        "Los equipos de coordinación de mayores vulnerables.",
+        "Los equipos de coordinación de prevención del absentismo.",
+        "Los equipos de coordinación de inclusión social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se garantiza el derecho ciudadano:",
+      "options": [
+        "A la libre elección del profesional de referencia dentro de la Unidad de Trabajo Social.",
+        "A la libre elección del profesional de referencia dentro de la Atención Social Especializada.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de los enfoques previstos en los Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid no se recoge:",
+      "options": [
+        "La dimensión preventiva.",
+        "La dimensión comunitaria.",
+        "La dimensión de descentralización."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del Acuerdo 20 de los Acuerdos por un nuevo Sistema Público de Servicios Sociales de la ciudad de Madrid se propone la creación de:",
+      "options": [
+        "El Comité Científico de los Servicios Sociales Municipales.",
+        "El Comité Ético de los Servicios Sociales Municipales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Será obligatorio realizar evaluaciones de resultados:",
+      "options": [
+        "En los servicios de gestión directa.",
+        "En los servicios desarrollados por las empresas gestoras.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala cual es la periodicidad del Plan Estratégico de Servicios Sociales de la ciudad de Madrid:",
+      "options": [
+        "2.022-2.026.",
+        "2.023-2.027.",
+        "2.024-2.028. -- 10 of 18 -- TS. Ayuntamiento de Madrid. Página - 11 - de 18"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Plan de Mejora de los Centros de Servicios Sociales del Ayuntamiento de Madrid del año 2.017:",
+      "options": [
+        "Afecta únicamente a la Atención Social Primaria.",
+        "Afecta únicamente a la Atención Social Especializada.",
+        "Afecta tanto a la Atención Social Primaria como a la Atención Social Especializada."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El 12 de marzo de 2.020, con ocasión de la pandemia, los Servicios Sociales de la Ciudad de Madrid:",
+      "options": [
+        "Fueron reconocidos de utilidad pública.",
+        "Fueron reconocidos como servicios esenciales.",
+        "Fueron reconocidos como buenas prácticas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 recoge como “misión”:",
+      "options": [
+        "La promoción de la inclusión social.",
+        "El apoyo a la autonomía de las personas.",
+        "Favorecer la autonomía funcional y la integración relacional."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La imagen con la que quieren ser identificados los servicios sociales de la ciudad de Madrid es:",
+      "options": [
+        "Exclusiva.",
+        "Inclusiva.",
+        "Diversificada."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Desde el Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027, el centro de la actividad de los servicios sociales será:",
+      "options": [
+        "Las personas y las familias.",
+        "El enfoque de género.",
+        "El enfoque comunitario."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La visión de los Servicios Sociales madrileños planteados en el Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 propone (señala la opción incorrecta):",
+      "options": [
+        "Unos servicios más accesibles, universales, proactivos y ágiles.",
+        "Centrados en los procesos de gestión de las prestaciones del sistema de servicios sociales.",
+        "Unos servicios que actúen para maximizar el impacto sobre los sectores de posición más vulnerables."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son valores afirmados en el Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023- 2.027:",
+      "options": [
+        "La adecuación de los recursos a los presupuestos económicos.",
+        "La adecuación de los recursos a las necesidades ciudadanas.",
+        "La adecuación de los recursos a las propuestas estratégicas. -- 11 of 18 -- TS. Ayuntamiento de Madrid. Página - 12 - de 18"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de los valores propuestos en el Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027, la seguridad jurídica se garantiza:",
+      "options": [
+        "A la ciudadanía.",
+        "A los profesionales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 sistematiza el valor de la innovación a través de (señala la opción incorrecta):",
+      "options": [
+        "La calidad y la profesionalidad.",
+        "La identificación de buenas prácticas.",
+        "La identificación de proyectos experimentales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Uno de los valores recogidos en el Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 es la calidad y la profesionalidad en los servicios y programas. Este valor se establecerá mediante (señala la opción incorrecta):",
+      "options": [
+        "El principio de igualdad entre mujeres y hombres.",
+        "La intervención basada en la evidencia.",
+        "El establecimiento de estándares de calidad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 está formado por:",
+      "options": [
+        "4 ejes de actuación y 2 ejes transversales.",
+        "3 ejes de actuación y 1 eje transversal.",
+        "2 ejes de actuación y 1 eje transversal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a los ejes del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023- 2.027, señala la opción correcta:",
+      "options": [
+        "El eje 1 se basa en las personas, el eje 2 en la organización interna y el eje transversal en la relación con otros sistemas.",
+        "El eje 1 se basa en la organización interna, el eje 2 en la relación con otros sistemas y el eje transversal en las personas.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de los elementos fundamentales del Eje 1 -Organización interna- que se plantea en el Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027, señala la opción incorrecta:",
+      "options": [
+        "Dimensión preventiva y comunitaria.",
+        "Adaptación de las necesidades de las personas a los recursos.",
+        "Integración del sistema. -- 12 of 18 -- TS. Ayuntamiento de Madrid. Página - 13 - de 18"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Eje 1 del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 defiende unos Servicios Sociales basados en:",
+      "options": [
+        "La calidad, la eficiencia y la planificación del sistema.",
+        "La calidad, la eficacia y la transparencia.",
+        "La proximidad, la caridad y la eficiencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Si nos referimos a la “integración del sistema”, estamos planteando:",
+      "options": [
+        "Anticiparnos a las situaciones de riesgo y fomentar la participación comunitaria y el trabajo en red.",
+        "Garantizar la coordinación y continuidad de la atención en los diferentes servicios del sistema, reforzando la unidad e integralidad de éste.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Eje 2 del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 -la relación con otros sistemas- reconoce la complejidad en este ámbito de los Servicios Sociales debido, entre otras causas a que los Servicios Sociales son:",
+      "options": [
+        "Un sistema joven, en relación al resto de subsistemas del estado de bienestar.",
+        "Un sistema mixto, ya que convive la red pública y la red privada.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El eje transversal del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 se centra:",
+      "options": [
+        "En los/as vecinos/as.",
+        "En los/as ciudadanos/as.",
+        "En las personas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Al situar a las personas como razón del sistema público de servicios sociales, el Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 identifica un concepto que es inherente. Se trata de:",
+      "options": [
+        "La libertad.",
+        "La dignidad.",
+        "La igualdad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El eje transversal del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 reconoce, a su vez, tres líneas transversales:",
+      "options": [
+        "La calidad, la transparencia y la proximidad.",
+        "La persona en el centro, la accesibilidad y la igualdad entre hombres y mujeres.",
+        "La protección a la infancia, el empoderamiento de los colectivos más vulnerables y la no discriminación. -- 13 of 18 -- TS. Ayuntamiento de Madrid. Página - 14 - de 18"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Poner a las personas en el centro implica para la actual organización de los servicios sociales, partir:",
+      "options": [
+        "Del enfoque sistémico.",
+        "Del enfoque integral.",
+        "Del enfoque interseccional."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Favorecer el ejercicio de los derechos y garantías de las personas en el sistema de servicios sociales implica partir de un enfoque basado:",
+      "options": [
+        "En sus necesidades.",
+        "En sus capacidades.",
+        "Además de las anteriores, en sus condicionantes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El modelo de atención centrado en las personas debe asumir:",
+      "options": [
+        "El principio de universalismo proporcional.",
+        "El principio de universalismo doctrinal.",
+        "El principio de universalismo legal."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro del eje transversal del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023- 2.027, la línea de accesibilidad:",
+      "options": [
+        "Se centra en las personas con discapacidad.",
+        "Se centra en las personas mayores, con discapacidad o en situación de dependencia.",
+        "Incorpora el diseño para todas las personas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Facilitar el derecho de accesibilidad universal implica impulsar:",
+      "options": [
+        "La eliminación de barreras físicas, espaciales y culturales.",
+        "La eliminación de la brecha digital.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Línea Estratégica 1 -Dimensión preventiva y comunitaria- del Eje 1 del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027 propone (señala la opción incorrecta):",
+      "options": [
+        "Realización de un mapeo de barrios administrativos de recursos que tengan o puedan tener un enfoque comunitario.",
+        "Elaboración de un Programa de Voluntariado transversal.",
+        "Implantación de un protocolo de atención social que determine el grado de urgencia, tipología y propuesta de actuaciones. -- 14 of 18 -- TS. Ayuntamiento de Madrid. Página - 15 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro de la Línea Estratégica 2 -Integración del Sistema- del Eje 1 del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027, se propone aprobar un nuevo reglamento para (señala la opción incorrecta):",
+      "options": [
+        "Los Centros de Servicios Sociales.",
+        "Los Centros de Mayores.",
+        "Los Centros de Atención a la Infancia."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Línea Estratégica 2 -Integración del Sistema- del Eje 1 del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027, propone implantar en todos los distritos (señala la opción incorrecta):",
+      "options": [
+        "Los Equipos de Trabajo con Menores y Familias.",
+        "Los Equipos de Coordinación de casos de Inclusión Social.",
+        "Los Equipos de Coordinación de Mayores."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Línea Estratégica 2 -Integración del Sistema- del Eje 1 del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027, propone implantar en todos los distritos:",
+      "options": [
+        "Los equipos de coordinación de mayores y los equipos de coordinación de casos ante situaciones de violencia de género.",
+        "Los equipos de coordinación de casos de inclusión social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Unidades de Apoyo en los Centros de Servicios Sociales estarán formadas por profesionales (señala la opción incorrecta):",
+      "options": [
+        "De la educación social.",
+        "Del derecho.",
+        "De la psicología."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de La Línea Estratégica 2 -Integración del Sistema- del Eje 1 del Plan Estratégico de Servicios Sociales de la Ciudad de Madrid 2.023-2.027, se plantea reconocer el derecho ciudadano:",
+      "options": [
+        "A una segunda valoración técnica relativa a su proceso de intervención social.",
+        "Realizada por personal funcionario.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Plan Estratégico de Servicios Sociales de la Ciudad de Madrid desarrollará una herramienta digital que permitirá a la ciudadanía:",
+      "options": [
+        "Consultar el estado de sus tramitaciones y gestionar sus citas.",
+        "Recabar información sobre su historia social y solicitar las acreditaciones que pudieran precisar.",
+        "Ambas opciones son correctas. -- 15 of 18 -- TS. Ayuntamiento de Madrid. Página - 16 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la Línea Estratégica 3 –“Adaptar los recursos a las necesidades de las personas”- del Eje 1 del Plan Estratégico de Servicios Sociales, se plantea la creación de oficinas de gestión centralizadas:",
+      "options": [
+        "Para la tramitación, seguimiento y justificación de las prestaciones.",
+        "Para la unificación de diagnósticos sociales.",
+        "Para el seguimiento de procesos de acompañamiento e intervención social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En los Centros de Servicios Sociales se implementarán Unidades de Información y Acogida. Estas tareas serán asumidas:",
+      "options": [
+        "Por Auxiliares de Servicios Sociales.",
+        "Por Educadores/as Sociales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En los Centros de Servicios Sociales se implantarán:",
+      "options": [
+        "Unidades de Trabajo Social multiprofesionales.",
+        "Unidades de Trabajo Social preespecializadas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Línea Estratégica 4 –“Calidad, eficiencia y planificación del sistema”- del Eje 1 del Plan Estratégico de Servicios Sociales plantea implementar una herramienta estandarizada:",
+      "options": [
+        "De apoyo a la Ficha Social.",
+        "De apoyo al diagnóstico social personal y familiar.",
+        "De apoyo a la elaboración de genogramas. -- 16 of 18 -- TS. Ayuntamiento de Madrid. Página - 17 - de 18 1.- C 6.- B, p. 3 11.- C, p. 4 2.- C, p. 3 7.- A, p. 3 12.- A, p. 4 3.- C, p. 3 8.- C, p. 4 13.- C, p. 4 4.- B, p. 3 9.- A, p. 4 14.- A, p. 5 5.- A, p. 3 10.- C, p. 4 15.- A, p. 5 16.- B, p. 5 21.- A, p. 6 26.- A, p. 7 17.- A, p. 5 22.- C, p. 6 27.- B, p. 7 18.- C, p. 5 23.- C, p. 6 28.- C, p. 7 19.- A, p. 5 24.- C, p. 7 29.- C, p. 7 20.- C, p. 6 25.- C, p. 7 30.- C, p. 8 31.- C, p. 8 36.- C, p. 10 41.- A, p. 10 32.- B, p. 9 37.- B, p. 10 42.- C, p. 11 33.- A, p. 9 38.- B, p. 10 43.- B, p. 12 34.- C, p. 9 39.- B, p. 10 44.- C, p. 13 35.- C, p. 9 40.- A, p. 10 45.- C, p. 13 46.- A, p. 14 51.- A, p. 15 56.- A, p. 20 47.- C, p. 14 52.- C, p. 17 57.- B, p. 21 48.- B, p. 15 53.- B, p. 19 58.- C, p. 22 49.- C, p. 15 54.- C, p. 20 59.- B, p. 22 50.- B, p. 15 55.- B, p. 20 60.- A, p. 22 Plantilla de respuestas -- 17 of 18 -- TS. Ayuntamiento de Madrid. Página - 18 - de 18 61.- B, p. 22 66.- C, p. 23 71.- C, p. 24 62.- B, p. 22 67.- B, p. 23 72.- C, p. 24 63.- C, p. 22 68.- B, p. 23 73.- B, p. 24 64.- A, p. 22 69.- A, p. 23 74.- B, p. 25 65.- A, p. 22 70.- B, p. 23 75.- C, p. 25 76.- C, p. 25 81.- C, p. 27 86.- C, p. 27 77.- A, p. 25 82.- A, p. 27 87.- A, p. 28 78.- C, p. 25 83.- C, p. 27 88.- A, p. 28 79.- C, p. 25 84.- B, p. 27 89.- C, p. 28 80.- C, p. 27 85.- C, p. 27 90.- B, p. 29 -- 18 of 18 --"
+      ],
+      "correct": 1
+    }
+  ]
+}

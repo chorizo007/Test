@@ -1,0 +1,635 @@
+{
+  "title": "Tema 32 - Test del PDF: Salud Pública y Madrid Salud",
+  "sourcePdf": "32-Tema 32. Test . Salud Pública. Madrid Salud..pdf.txt",
+  "questions": [
+    {
+      "q": "Las actividades de salud pública dirigidas al control sanitario del medio ambiente, que incluyen el control de la contaminación del suelo, el agua, el aire … se incluyen en el ámbito:",
+      "options": [
+        "De la protección sanitaria.",
+        "De la promoción sanitaria.",
+        "De la prevención sanitaria."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No entran dentro de los determinantes de la salud:",
+      "options": [
+        "Los estilos de vida.",
+        "El medio ambiente.",
+        "Los Servicios Sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son fundamentos éticos de la Estrategia Salud 21:",
+      "options": [
+        "La salud es un derecho fundamental de todos los seres humanos.",
+        "La participación y responsabilidad de las personas, grupos, instituciones y comunidades en el desarrollo continuo de la salud.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo de la Constitución se reconoce el derecho a la salud?:",
+      "options": [
+        "En el artículo 42.",
+        "En el artículo 43.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Es competencia exclusiva del Estado (señala la opción incorrecta):",
+      "options": [
+        "La sanidad y la higiene.",
+        "La sanidad exterior.",
+        "La legislación farmacéutica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los municipios asumen como competencias propias (señala la opción incorrecta):",
+      "options": [
+        "La sanidad y la higiene.",
+        "La protección de la salubridad pública.",
+        "Los cementerios y las actividades funerarias."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Sistema Nacional de Salud está compuesto:",
+      "options": [
+        "Por el conjunto de servicios sanitarios de la Administración del Estado.",
+        "Por el conjunto de servicios sanitarios de la Administración del Estado, junto a los de las Comunidades Autónomas.",
+        "Por el conjunto de servicios sanitarios de la Administración del Estado, junto a los de las Comunidades Autónomas y los de las Entidades Locales. -- 2 of 14 -- TS. Ayuntamiento de Madrid. Página - 3 - de 14"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué artículo del Estatuto de Autonomía se recoge que la Comunidad de Madrid tiene competencias en materia de sanidad e higiene?:",
+      "options": [
+        "En el artículo 25.4.",
+        "En el artículo 26.4.",
+        "En el artículo 27.4."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Comunidad de Madrid asume como competencias:",
+      "options": [
+        "La sanidad e higiene.",
+        "La coordinación hospitalaria, incluida la de la Seguridad Social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año se traspasan los servicios sanitarios del Estado a la Comunidad de Madrid?:",
+      "options": [
+        "En el año 2.001.",
+        "En el año 2.002.",
+        "En el año 2.003."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Qué significa “LOSCAM”?:",
+      "options": [
+        "Ley de Organización Sanitaria de la Comunidad de Madrid.",
+        "Ley de Ordenación Sanitaria de la Comunidad de Madrid.",
+        "Ley de Orientación Sanitaria de la Comunidad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En la actualidad, “Madrid Salud”:",
+      "options": [
+        "Es un organismo autónomo.",
+        "Es una empresa pública.",
+        "Es una Dirección General, pero mantiene su antiguo nombre."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las competencias que son asumidas desde “Madrid Salud” hacen referencia a:",
+      "options": [
+        "Salud Pública.",
+        "Drogodependencias y otros trastornos adictivos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el actual organigrama municipal “Madrid Salud” está ubicada:",
+      "options": [
+        "En el Área de Gobierno de Políticas Sociales, Familia e Igualdad.",
+        "En el Área de Gobierno de Seguridad y Emergencias.",
+        "En el Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias. -- 3 of 14 -- TS. Ayuntamiento de Madrid. Página - 4 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "“Madrid Salud” ha publicado Cartas de Servicios relacionadas (señala la opción incorrecta):",
+      "options": [
+        "La prevención y el control de plagas.",
+        "Los festejos taurinos.",
+        "Consejo Sanitario en viajes y Vacunación Internacional."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El recurso fundamental de “Madrid Salud”, en materia de Salud Pública, son:",
+      "options": [
+        "Los CMS.",
+        "Los CMSc.",
+        "Los Centros Sanitarios."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los CMSc son:",
+      "options": [
+        "Centros Madrid Salud Comunitaria.",
+        "Centros Municipales Salud Climática.",
+        "Centros Municipales Salud Comunitaria."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el ámbito de la protección de la salubridad púbica, no son competencias las relacionadas con:",
+      "options": [
+        "Salud ambiental y control de vectores y plagas.",
+        "Promoción de la salud y bienestar animal.",
+        "Trastornos adictivos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el ámbito de la “Salud Ambiental” Madrid Salud desarrollar actuaciones destinadas a garantizar:",
+      "options": [
+        "Las condiciones de salubridad de las viviendas.",
+        "La promoción del ejercicio físico.",
+        "La prevención de la soledad no deseada."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Podemos definir los Centros Municipales de Salud Comunitaria (señala la opción incorrecta):",
+      "options": [
+        "Centros municipales especializados en la promoción de la salud.",
+        "Centros municipales especializados en la asistencia sanitaria.",
+        "Centros municipales especializados en la prevención de las enfermedades."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Centros Municipales de Salud Comunitaria actúan:",
+      "options": [
+        "Abordando los factores económicos relacionados con la salud y la enfermedad.",
+        "Abordando los malestares que produce la vida cotidiana.",
+        "Abordando la problemática social relacionada con la enfermedad mental. -- 4 of 14 -- TS. Ayuntamiento de Madrid. Página - 5 - de 14"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de las competencias de Madrid Salud en la promoción de la salud y el bienestar animal, podemos hacer referencia a:",
+      "options": [
+        "La acogida de animales vagabundos y abandonados.",
+        "La esterilización de animales de compañía y el fomento de la adopción.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son competencias del Organismo Autónomo Madrid Salud:",
+      "options": [
+        "La dirección, gestión, supervisión y evaluación de las actividades preventivas, sanitarias y asistenciales de los centros y establecimientos sanitarios de competencia municipal.",
+        "El control de la sanidad mortuoria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro de las competencias en materia de promoción de la salud y el bienestar animal, no es una competencia municipal:",
+      "options": [
+        "La acogida de animales vagabundos y abandonados.",
+        "El control del matadero municipal.",
+        "El Registro Municipal de Animales Potencialmente Peligros."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Organismo Autónomo Madrid Salud se compone de dos Institutos Municipales. Señala cual de las siguientes opciones no es correcta:",
+      "options": [
+        "Instituto de Salud Pública.",
+        "Instituto de Adicciones.",
+        "Instituto de Prevención y Promoción de la Salud."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El eje fundamental de la atención a los problemas y oportunidades de salud se aborda en la actualidad:",
+      "options": [
+        "Desde los Centros Municipales de Salud.",
+        "Desde los Centros Madrid Salud.",
+        "Desde los Centros Municipales de Salud Comunitaria."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Centros Municipales de Salud Comunitaria (señala la opción incorrecta):",
+      "options": [
+        "Son centros municipales especializados en la promoción de la salud y la prevención de la enfermedad.",
+        "Su objetivo es tratar la enfermedad.",
+        "Se centran en ayudar a personas, grupos y comunidades a conseguir estilos y condiciones de vida saludables. -- 5 of 14 -- TS. Ayuntamiento de Madrid. Página - 6 - de 14"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En los CMSc vamos a encontrar plantillas multidisciplinares con profesionales (señala la opción incorrecta):",
+      "options": [
+        "De la educación social.",
+        "De la ginecología y la psiquiatría.",
+        "De la pediatría y la psicología."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Pueden acceder a los CMSc:",
+      "options": [
+        "La ciudadanía.",
+        "Asociaciones y colectivos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es una actuación desarrollada en el ámbito de la prevención de riesgos laborales en el Ayuntamiento de Madrid:",
+      "options": [
+        "La prestación de los primeros auxilios y los planes de emergencia.",
+        "La prevención de la violencia sexual.",
+        "La realización de reconocimientos médicos ginecológicos a la mujer."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para prestar atención a los/as trabajadores/as municipales contamos con:",
+      "options": [
+        "El Instituto Mariana Pineda.",
+        "El Instituto Fabiola de Mora y Aragón.",
+        "El Instituto Óscar Romero."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la periodicidad de la Estrategia de Prevención y Promoción de la Salud, Madrid una ciudad saludable:",
+      "options": [
+        "2.020-2.023.",
+        "2.021-2.024.",
+        "2.022-2.025."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Estrategia Madrid, una ciudad saludable se fundamenta en aumentar la capacidad para incrementar el control sobre los determinantes de la salud:",
+      "options": [
+        "De los órganos municipales.",
+        "De las instituciones.",
+        "De las personas y comunidades."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Estrategia Madrid, una ciudad saludable incorpora como líneas de actuación nuevas, en relación a actuaciones anteriores, relacionadas con:",
+      "options": [
+        "La prevención del suicidio.",
+        "La alimentación sana.",
+        "La prevención de la soledad no deseada. -- 6 of 14 -- TS. Ayuntamiento de Madrid. Página - 7 - de 14"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La visión propuesta en la Estrategia Madrid, una ciudad saludable es:",
+      "options": [
+        "Promover una ciudad en la cual las personas mantengan un alto nivel de salud y bienestar potenciando su participación y corresponsabilidad en la consecución de esta situación.",
+        "Establecer una relación sólida con las redes sociales del distrito para la salud y cohesión de los barrios y ser proactivos para afrontar momentos de crisis sanitarias.",
+        "Ser una red de centros de referencia y liderazgo en la promoción de espacios de encuentro y coordinación intersectorial en salud."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son principios rectores de la Estrategia Madrid, una ciudad saludable:",
+      "options": [
+        "El enfoque de género.",
+        "El enfoque de infancia.",
+        "El enfoque ecológico."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El principio de la Estrategia Madrid, una ciudad saludable por el cual se priorizan las actuaciones en los territorios y colectivos más vulnerables, sin dejar de atender a la población en general, se denomina:",
+      "options": [
+        "Equidad en salud.",
+        "Universalismo proporcional.",
+        "Intersectorialidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son criterios metodológicos recogidos en la Estrategia Madrid, una ciudad saludable (señala la opción incorrecta):",
+      "options": [
+        "Orientación individualizada.",
+        "Atención a los determinantes sociales de la salud.",
+        "Enfoque salutogénico."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El registro que permite marcar los espacios en un entorno que se significan como fuentes de bienestar para la vida cotidiana, se denomina:",
+      "options": [
+        "Registro de activos en salud.",
+        "Mapeo de activos en salud.",
+        "Censo de activos en salud."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son objetivos generales de la Estrategia Madrid, una ciudad saludable:",
+      "options": [
+        "Contribuir a promover la salud de la población madrileña y la prevención de sus principales problemas de salud desde la detección precoz, la intervención individual, grupal y el desarrollo de la salud comunitaria.",
+        "Promover y sensibilizar sobre la presencia de la salud como un factor relevante a tener en cuenta en las políticas municipales y aportar su perspectiva en aquellos foros, comisiones o grupos de trabajo en dónde esté integrada.",
+        "Ambas opciones son correctas. -- 7 of 14 -- TS. Ayuntamiento de Madrid. Página - 8 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son objetivos operativos de la Estrategia Madrid, una ciudad saludable (señala la opción incorrecta):",
+      "options": [
+        "Promocionar la salud mental y el bienestar emocional en la ciudad de Madrid.",
+        "Disminuir la prevalencia y fomentar el abandono de sustancias tóxicas.",
+        "Apoyar a la comunidad escolar educativa en las actuaciones de prevención y promoción y de la salud desde un enfoque integral y positivo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No es un programa transversal dentro de la Estrategia Madrid, una ciudad saludable:",
+      "options": [
+        "El programa de alimentación y actividad física.",
+        "El programa de desigualdades sociales en salud.",
+        "El programa de promoción de la salud mental."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son programas de la Estrategia Madrid, una ciudad saludable orientados a áreas concretas de salud:",
+      "options": [
+        "El programa de prevención del tabaquismo.",
+        "El programa de salud sexual y reproductiva.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Si hablamos del programa “ALAS”, nos estamos refiriendo a actuaciones relacionadas con:",
+      "options": [
+        "Alimentación, actividad física y salud.",
+        "Salud sexual y reproductiva.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El principal problema al que trata de hacer frente el Programa Marco de Promoción de la salud en el ámbito educativo es:",
+      "options": [
+        "Las autolesiones.",
+        "El sobrepeso.",
+        "El absentismo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son objetivos específicos de la orientación en salud pública establecida en la Estrategia Madrid, una ciudad saludable:",
+      "options": [
+        "Prevenir y romper la cadena de contagio en crisis epidemiológicas.",
+        "Atender las necesidades de salud provocadas directa e indirectamente por crisis sanitarias.",
+        "Además de las anteriores, mantener la atención a las necesidades existentes en salud habituales en la población. -- 8 of 14 -- TS. Ayuntamiento de Madrid. Página - 9 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La ausencia de vínculos personales incrementa los riesgos para:",
+      "options": [
+        "La salud física de las personas.",
+        "La salud psíquica de las personas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué porcentaje de personas manifiestan sentirse solas siempre, casi siempre o bastantes veces?:",
+      "options": [
+        "El 10,2%.",
+        "El 16,2%.",
+        "El 22,2%."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son objetivos específicos del Proyecto estratégico para la prevención de la soledad no deseada:",
+      "options": [
+        "Fomentar la capacidad de los Centros de Atención Social Primaria para identificar, impulsar y crear actividades que fomenten el encuentro interpersonal.",
+        "Sensibilizar a la ciudadanía en materia de soledad no deseada para promover actitudes empáticas y de corresponsabilidad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para fortalecer la capacidad de las personas de afrontar las situaciones de duelo y crear una red de solidaridad y apoyo hacia las personas que se encuentran en situación de final de vida o han sufrido la pérdida de un ser querido, se ha creado el proyecto de:",
+      "options": [
+        "Comunidades de duelo.",
+        "Comunidades de esperanza.",
+        "Comunidades compasivas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las condiciones en que las personas nacen, crecen, viven, trabajan, envejecen o se relacionan, constituyen:",
+      "options": [
+        "Los determinantes en salud.",
+        "Los determinantes sanitarios en salud.",
+        "Los determinantes sociales en salud."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las desigualdades sociales en salud son:",
+      "options": [
+        "Injustas e inevitables.",
+        "Justas y evitables.",
+        "Injustas y evitables. -- 9 of 14 -- TS. Ayuntamiento de Madrid. Página - 10 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son objetivos específicos propuestos en el Programa Marco de prevención de las desigualdades sociales en salud (señala la opción incorrecta):",
+      "options": [
+        "Promover la activación de grupos y colectivos que faciliten la conexión entre personas y la creación de vínculos interpersonales. b.-Fomentar la participación comunitaria promoviendo el empoderamiento de la ciudadanía.",
+        "Fomentar la aplicación de la perspectiva de género en todas las actuaciones."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a los hábitos de vida de la ciudadanía madrileña, son correctos:",
+      "options": [
+        "La alimentación inadecuada.",
+        "La escasa realización de actividad física.",
+        "Además de las anteriores, el sedentarismo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Programa marco de alimentación, actividad física y salud trata de reducir la prevalencia de:",
+      "options": [
+        "Enfermedades transmisibles relacionadas con los estilos de vida.",
+        "Enfermedades no transmisibles relacionadas con los estilos de vida.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Programa marco de alimentación, actividad física y salud, dentro de sus objetivos específ icos, trata de reducir la prevalencia de:",
+      "options": [
+        "Diabetes tipo 2.",
+        "Cáncer.",
+        "Hipotensión."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El objetivo general del Programa Marco de Salud Sexual y Reproductiva es:",
+      "options": [
+        "Contribuir a la disminución del retraso del diagnóstico en VIH e ITS.",
+        "Informar y facilitar sobre el acceso a los métodos anticonceptivos más adecuados a las necesidades de cada persona.",
+        "Contribuir a la vivencia sana y placentera de las diversas sexualidades de las personas en la ciudad de Madrid."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son objetivos específicos del Programa Marco de Salud Sexual y Reproductiva:",
+      "options": [
+        "Identificar estrategias de afrontamiento sobre la soledad no deseada en aquellas personas que en su día a día sufren malestares producidos por una mala vivencia relacionadas con la salud sexual y reproductiva.",
+        "Sensibilizar sobre la salud sexual y reproductiva con perspectiva de género.",
+        "Ambas opciones son correctas. -- 10 of 14 -- TS. Ayuntamiento de Madrid. Página - 11 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La población diana del Programa Marco de Salud Sexual y Reproductiva es la población en general, con especial atención:",
+      "options": [
+        "A la población menor de 25 años.",
+        "A la población menor de 30 años.",
+        "A la población menor de 35 años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de las actuaciones de Madrid Salud se va a desarrollar:",
+      "options": [
+        "Un programa de prevención y control del consumo de alcohol.",
+        "Un programa de prevención y control del consumo de tabaco.",
+        "Un programa de prevención y control del consumo de medicamentos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se considera población diana del Programa de prevención y control del consumo de tabaco:",
+      "options": [
+        "A adolescentes en el grupo de edad de inicio en el consumo de tabaco.",
+        "A adultos con enfermedades crónicas relacionadas con el consumo de tabaco.",
+        "A funcionarios/a del Ayuntamiento de Madrid."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Programa Marco de Promoción de la Salud Mental tiene entre sus objetivos específicos:",
+      "options": [
+        "Prevenir la soledad no deseada en todas las edades y fomentar las relaciones basadas en el buen trato, el respeto mutuo, la autonomía y la cooperación.",
+        "Ofrecer apoyo y atención psiquiátrica en situaciones de crisis o para personas alejadas de la red de salud mental.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La población diana del Programa Marco de Promoción de la Salud Mental se considera:",
+      "options": [
+        "Al conjunto de la población.",
+        "A la población que no es atendida en la red de salud mental.",
+        "A la población que ha abandonado previamente procesos de atención psiquiátrica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro del Programa Marco de Salud Materno Infantil se propondrá como objetivo general:",
+      "options": [
+        "Favorecer el buen trato y la paternidad responsable.",
+        "Favorecer maternidades y paternidades positivas que posibiliten el desarrollo adecuado del menor.",
+        "Favorecer maternidades y paternidades positivas que eviten el maltrato y el riesgo en niños, niñas y adolescentes."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son actuaciones desarrolladas dentro del Programa Marco de Promoción de la Salud en el ámbito educativo:",
+      "options": [
+        "Los desayunos saludables y la prevención del consumo de tabaco.",
+        "La salud bucodental y la educación para la afectividad y sexualidades saludables.",
+        "Todas las opciones anteriores son correctas. -- 11 of 14 -- TS. Ayuntamiento de Madrid. Página - 12 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según los datos de la Estrategia Madrid Ciudad Saludable, cuantos Centros Municipales de Salud Comunitaria hay en el municipio de Madrid:",
+      "options": [
+        "21, uno por distrito.",
+        "16.",
+        "12."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de Madrid Salud vamos a encontrar 5 centros específicos que actúan en todo el municipio. Señala cuál de las siguientes opciones no corresponde a un centro específico:",
+      "options": [
+        "Centro de Prevención del Deterioro Cognitivo.",
+        "Centro de Salud Sexual y Reproductiva.",
+        "Centro Joven."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Entre los Centros de Apoyo con los que cuenta Madrid Salud podemos señalar (señala la opción incorrecta):",
+      "options": [
+        "Centro de Salud Internacional.",
+        "Centro de Diagnóstico por Imagen.",
+        "Laboratorio de Análisis Clínicos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los denominados “Proyectos de Centro” en Madrid Salud se elaboran teniendo en cuenta:",
+      "options": [
+        "Las necesidades de la población.",
+        "Los recursos sociales, sanitarios y educativos del área de influencia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los inicios del trabajo social en el ámbito sanitario podemos situarlos:",
+      "options": [
+        "En el año 1.902 en Londres.",
+        "En el año 1.905 en Estados Unidos.",
+        "En el año 1.914 en Barcelona. -- 12 of 14 -- TS. Ayuntamiento de Madrid. Página - 13 - de 14 1.- A, p. 3 6.- A, p. 5 11.- B, p. 6 2.- C, p. 4 7.- B, p. 5 12.- A, p. 8 3.- C, p. 4 8.- C, p. 6 13.- C, p. 8 4.- B, p. 5 9.- C, p. 6 14.- C, p. 8 5.- A, p. 5 10.- A, p. 6 15.- B, p. 11-12 16.- B, p. 14 21.- B, p. 14 26.- C, p. 14 17.- C, p. 14 22.- C, p. 13 27.- B, p. 14 18.- C, p. 12-13 23.- C, p. 9-11 28.- A, p. 14 19.- A, p. 13 24.- B, p. 13 29.- C, p. 14 20.- B, p. 14 25.- C, p. 13 30.- B, p. 15 31.- B, p. 15 36.- C, p. 18 41.- B, p. 20 32.- B, p. 16 37.- B, p. 17 42.- A, p. 21 33.- C, p. 16 38.- A, p. 19 43.- C, p. 21 34.- A, p. 16 39.- B, p. 19 44.- A, p. 22 35.- A, p. 17 40.- C, p. 19 45.- B, p. 22 46.- C, p. 23 51.- C, p. 25 56.- A, p. 27 47.- C, p. 24 52.- C, p. 26 57.- C, p. 28 48.- A, p. 24 53.- A, p. 25 58.- C, p. 29 49.- B, p. 24 54.- C, p. 27 59.- A, p. 29 50.- C, p. 25 55.- B, p. 27 60.- B, p. 29 Plantilla de respuestas -- 13 of 14 -- TS. Ayuntamiento de Madrid. Página - 14 - de 14 61.- A, p. 30 66.- B, p. 36 62.- A, p. 31 67.- B, p. 36 63.- A, p. 31 68.- A, p. 36 64.- B, p. 32 69.- C, p. 37 65.- C, p. 34 70.- B, p. 38 -- 14 of 14 --"
+      ],
+      "correct": 1
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "title": "Tema 42 - Test del PDF: Políticas públicas para la igualdad",
+  "sourcePdf": "42-Tema 42. Test . Políticas públicas para la igualdad..pdf.txt",
+  "questions": [
+    {
+      "q": "¿En qué año se adhirió el Ayuntamiento de Madrid a la Carta Europea para la Igualdad de Mujeres y Hombres en la Vida Local?:",
+      "options": [
+        "En el año 2.000.",
+        "En el año 2.008.",
+        "No existe la Carta Europea para la Igualdad de Mujeres y Hombres en la Vida Local."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El enfoque integrado de género en las políticas municipales, también es conocido como:",
+      "options": [
+        "Calidad.",
+        "Feminismo integral.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuándo se utilizar por primera vez el concepto de “mainstreaming”?:",
+      "options": [
+        "En la primera Conferencia Mundial sobre la Mujer (México, 1.975).",
+        "En la segunda Conferencia Mundial sobre la Mujer (Copenague, 1.980).",
+        "En la tercera Conferencia Mundial sobre la Mujer (Nairobi, 1.985)."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuándo se convierte en estrategia el concepto de “mainstreaming”?:",
+      "options": [
+        "En la segunda Conferencia Mundial sobre la Mujer (Copenague, 1.980).",
+        "En la tercera Conferencia Mundial sobre la Mujer (Nairobi, 1.985).",
+        "En la cuarta Conferencia Mundial sobre la Mujer (Beijing, 1.995)."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año aprueba el Ayuntamiento de Madrid el Acuerdo sobre directrices para la aplicación de la transversalidad de género en el Ayuntamiento de Madrid?:",
+      "options": [
+        "En el año 2.016.",
+        "En el año 2.018.",
+        "En el año 2.020."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En la actualidad las políticas inclusivas de igualdad se enmarcan en torno a tres dimensiones de la justicia, que son:",
+      "options": [
+        "Redistribución, reconocimiento y reparación.",
+        "Respeto, reparación y reconocimiento.",
+        "Redistribución, reconocimiento y representación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cual de las siguientes autoras va a hacer referencia a los principios de redistribución, reconocimiento y reparación:",
+      "options": [
+        "Leonore Walker.",
+        "Nancy Fraser.",
+        "Simone de Behavour. -- 2 of 10 -- TS. Ayuntamiento de Madrid. Página - 3 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las políticas públicas de igualdad se aplican mediante un enfoque dual a través de la aplicación simultánea y complementaria de:",
+      "options": [
+        "Políticas específicas, para atender las necesidades de las mujeres y mejorar su situación social.",
+        "Políticas transversales, incluyendo horizontalmente el principio de igualdad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Ayuntamiento de Madrid aprueba el I Plan de Igualdad de Oportunidades entre Mujeres y Hombres:",
+      "options": [
+        "En el año 1.990.",
+        "En el año 1.994.",
+        "En el año 2.000."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En que año se aprobó el Programa Municipal de Violencia contra las Mujeres en el ámbito doméstico:",
+      "options": [
+        "En el año 1.998.",
+        "En el año 2.002.",
+        "En el año 2.014."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No son principios del Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid, 2.018- 2.020:",
+      "options": [
+        "El enfoque de derechos humanos.",
+        "El enfoque de calidad.",
+        "El enfoque de interseccionalidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "A la desigualdad estructural asociada a la condición de mujer, se unen otras discriminaciones que sufren las mujeres por otros motivos. Este enfoque se denomina:",
+      "options": [
+        "Individualización.",
+        "Interseccionalidad.",
+        "Discriminación positiva."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son principios del Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid, 2.018- 2.020:",
+      "options": [
+        "La participación social y política.",
+        "La transversalidad de género.",
+        "Ambas opciones son correctas. -- 3 of 10 -- TS. Ayuntamiento de Madrid. Página - 4 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid, 2.018-2.020 recoge cuatro ámbitos estratégicos. Señala la opción incorrecta:",
+      "options": [
+        "Acción pública con enfoque integrada de género.",
+        "Ciudad libre de violencias machistas.",
+        "Conciliación de la vida familiar, personal y social."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del ámbito 1 del Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid, 2.018-2.020, “acción pública de enfoque integrado” no es una línea de acción:",
+      "options": [
+        "El modelo integral de aplicación de la transversalidad de género.",
+        "La implantación institucional.",
+        "La respuesta integral y el acompañamiento."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del ámbito 2 del Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid, 2.018-2.020, “ciudad libre de violencias machistas”, es una línea de acción:",
+      "options": [
+        "La detección y coordinación.",
+        "La respuesta integral y el acompañamiento.",
+        "Además de las anteriores, la reparación y la respuesta frente a feminicidios."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del ámbito 3 del Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid, 2.018-2.020, “sostenibilidad de la vida”, se hace referencia:",
+      "options": [
+        "Al empleo y la corresponsabilidad.",
+        "A la salud y la vivienda.",
+        "A la vivienda y la conciliación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro del ámbito 4 del Plan Estratégico para la Igualdad de Género de la Ciudad de Madrid, 2.018-2.020, “participación de las mujeres y nuevas formas de liderazgo”, son líneas de acción:",
+      "options": [
+        "La corresponsabilidad.",
+        "La dignificación del sector de los cuidados.",
+        "El empoderamiento individual y colectivo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las estructuras de coordinación puestas en marcha entre áreas, distritos, organismos autónomos y empresas municipales para garantizar la igualdad de género en todos los ámbitos de la acción municipal son:",
+      "options": [
+        "Las Unidades de Igualdad.",
+        "Los Espacios de Igualdad.",
+        "Ambas opciones son correctas. -- 4 of 10 -- TS. Ayuntamiento de Madrid. Página - 5 - de 10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de las propuestas del Plan Estratégico de Igualdad se propone la creación de un Plenario que estará compuesto (señala la opción incorrecta):",
+      "options": [
+        "Por el personal directivo de las áreas de gobierno y de los distritos.",
+        "Por las entidades y asociaciones del movimiento feminista.",
+        "Por las representantes ciudadanas en las Mesas de Igualdad de los Foros Locales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro del Ayuntamiento de Madrid se elaborarán los llamados “indicadores de género”. Estos indicadores tomarán como referencia:",
+      "options": [
+        "Los datos relacionados con las brechas de género.",
+        "Los datos relacionados con las situaciones de violencia contra las mujeres.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las directrices para la aplicación de la transversalidad de género en el Ayuntamiento de Madrid se aplicará también:",
+      "options": [
+        "A los Organismos Autónomos del Ayuntamiento de Madrid.",
+        "A las Empresas Públicas Dependientes del Ayuntamiento de Madrid.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las directrices de aplicación de la transversalidad de género del Ayuntamiento de Madrid se aplicarán:",
+      "options": [
+        "Solo a los expedientes o documentos municipales que tengan carácter normativo.",
+        "Solo a las comunicaciones municipales dirigidas a la ciudadanía.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Ayuntamiento de Madrid tendrá especialmente en cuenta la evaluación relativa al impacto de género en (señala la opción incorrecta):",
+      "options": [
+        "Los proyectos de ley elaborados por el municipio de Madrid.",
+        "Los planes y programas.",
+        "Las cartas de servicios."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se debe integrar el enfoque de género:",
+      "options": [
+        "En la elaboración de los presupuestos municipales.",
+        "En la elaboración y ejecución de los presupuestos municipales.",
+        "En la elaboración, ejecución y evaluación de los presupuestos municipales. -- 5 of 10 -- TS. Ayuntamiento de Madrid. Página - 6 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la contratación pública municipal se incorporarán criterios específicos de igualdad siguiendo las previsiones establecidas:",
+      "options": [
+        "En la Ley del Procedimiento Administrativo Común.",
+        "En la Ley del Régimen Jurídico del Sector Público.",
+        "En la Ley de Contratos del Sector Público."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se deberá mantener una representación equilibrada de hombres y mujeres en todos los actos y actuaciones institucionales del Ayuntamiento de Madrid, de forma que las personas de cada sexo:",
+      "options": [
+        "No superen el 65% ni sean menos del 35%.",
+        "No superen el 60% ni sean menos del 40%.",
+        "No superen el 55% ni sean menos del 45%."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En los órganos, jurados o tribunales de concursos y concesión de premios y reconocimientos ningún sexo debe estar representado:",
+      "options": [
+        "En menos del 55%.",
+        "En menos del 45%.",
+        "En menos del 40%."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Unidades de Igualdad de Género se constituyen como:",
+      "options": [
+        "Grupos de trabajo de carácter puntual.",
+        "Se crearán en cada Área de Gobierno, Distrito, Organismo Autónomo y Empresa Pública del Ayuntamiento de Madrid.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son funciones de las Unidades de Igualdad de Género:",
+      "options": [
+        "Impulsar la formación y sensibilización del personal.",
+        "Asesorar a mesas u órganos de coordinación y de participación ciudadana.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Que autora será la primera que utilice el concepto de género:",
+      "options": [
+        "Virginia Woolf.",
+        "Simone de Beauvoir.",
+        "Sylvia Plath."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La perspectiva de género incorporada a la intervención social constituye:",
+      "options": [
+        "Una herramienta de diagnóstico.",
+        "Una herramienta de intervención estratégica.",
+        "Ambas opciones son correctas. -- 6 of 10 -- TS. Ayuntamiento de Madrid. Página - 7 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la actualidad las competencias en materia de igualdad son impulsadas en el Ayuntamiento de Madrid desde:",
+      "options": [
+        "La Dirección General de Igualdad.",
+        "La Dirección General contra la Violencia de Género.",
+        "La Dirección General de Igualdad y contra la Violencia de Género."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Plan de Gobierno del Ayuntamiento de Madrid 2.019-2.023 asumió como objetivo estratégico garantizar:",
+      "options": [
+        "La igualdad de oportunidades entre mujeres y hombres y erradicar las violencias machistas.",
+        "Defender los derechos de las personas LGTBI.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las políticas de igualdad municipales se alinean con los ODS (señala la opción incorrecta):",
+      "options": [
+        "1, 4 y 5.",
+        "8 y 11.",
+        "16, 17 y 18."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Memoria del año 2.022 la Red de Espacios de Igualdad está formada:",
+      "options": [
+        "Por 20 Espacios de Igualdad.",
+        "Por 19 Espacios de Igualdad.",
+        "Por 18 Espacios e Igualdad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son objetivos específicos de la red de Espacios de Igualdad (señala la opción incorrecta):",
+      "options": [
+        "Fomentar la autonomía económica de las mujeres facilitando procesos de formación y desarrollo de habilidades que permitan su integración en el mercado laboral.",
+        "Contribuir a la prevención, detección y atención integral de la violencia de género.",
+        "Favorecer la corresponsabilidad y el reconocimiento social de los cuidados como condición indispensable para la sostenibilidad de la vida."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En materia de violencia de género, los Espacios de Igualdad asumen actuaciones relacionadas con:",
+      "options": [
+        "La detección precoz.",
+        "La reparación.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Espacios de Igualdad desarrollan tres grandes líneas de actuación. \tSeñala la opción incorrecta:",
+      "options": [
+        "El empoderamiento individual y colectivo de las mujeres.",
+        "La prevención, detección y reparación frente a la violencia machista.",
+        "El fomento y la formación en nuevas masculinidades. -- 7 of 10 -- TS. Ayuntamiento de Madrid. Página - 8 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Espacios de Igualdad desarrollan actuaciones de apoyo individualizado en tres áreas, que son:",
+      "options": [
+        "Psicológica, afectivo-sexual y laboral.",
+        "Psicológica, jurídica y de desarrollo personal.",
+        "Psicológica, jurídica y de desarrollo profesional."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Además de las actuaciones de apoyo individualizado, desde los Espacios de Igualdad se desarrollan:",
+      "options": [
+        "Actividades de carácter grupal.",
+        "Reservas de aulas para promover la participación de entidades asociativas, vecinales, etc.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Espacios de Igualdad son:",
+      "options": [
+        "Recursos de proximidad.",
+        "Recursos territorializados.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El acceso al Espacio de Igualdad:",
+      "options": [
+        "Puede ser directo, no requiere derivación previa de otros recursos.",
+        "Requiere petición de cita previa que puede realizarse por vía presencial, telefónica o a través de correo electrónico.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En los Espacios de Igualdad se llevan a cabo las actuaciones denominadas:",
+      "options": [
+        "Nuevas masculinidades.",
+        "Hombres por la igualdad.",
+        "Hombres contra la Discriminación."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Durante el año 2.022 la red de Espacios de Igualad ha participado en (señala opción incorrecta):",
+      "options": [
+        "La red de Comunidades Compasivas.",
+        "Madrid, Violencia Cero.",
+        "Madrid, Ciudad Segura para Mujeres y Niñas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El espacio de participación de las asociaciones de mujeres en el municipio de Madrid se denomina:",
+      "options": [
+        "Observatorio Municipal por la Igualdad.",
+        "Consejo de las Mujeres del Municipio de Madrid.",
+        "Consejo de Igualdad del Municipio de Madrid. -- 8 of 10 -- TS. Ayuntamiento de Madrid. Página - 9 - de 10"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Consejo de las Mujeres se constituye como:",
+      "options": [
+        "Organismo Autónomo.",
+        "Consejo Sectorial de carácter decisorio.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Carta Europea para la Igualdad de Mujeres y Hombres en la Vida Local afirma que:",
+      "options": [
+        "La consideración de género debe tomarse en consideración en la elaboración y análisis de los presupuestos.",
+        "Deben analizarse las condiciones de vida y trabajo de las mujeres, sus experiencias en la vida local.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podemos afirmar que en la mayoría de las sociedades occidentales:",
+      "options": [
+        "Han desaparecido las leyes discriminatorias y coercitivas contra las mujeres.",
+        "Ha desaparecido el sistema de violencia simbólica hacia las mujeres.",
+        "Son correctas las opciones a y b."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Podemos afirmar que ha conferido legitimidad y poder a las Administraciones Locales para impulsar políticas de igualdad entre mujeres y hombres:",
+      "options": [
+        "El principio de cooperación.",
+        "El principio de mainstreaming.",
+        "El principio de subsidiariedad. -- 9 of 10 -- TS. Ayuntamiento de Madrid. Página - 10 - de 10 1.- B, p. 3 6.- A, p. 4 11.- B, p. 12 2.- C, p. 3 7.- B, p. 4 12.- B, p. 12 3.- C, p. 3 8.- C, p. 5 13.- C, p. 12-13 4.- C, p. 3 9.- C, p. 7 14.- C, p. 13 ss 5.- B, p. 19 10.- B, p. 7 15.- C, p. 14 16.- C, p. 15 21.- C, p. 19 26.- C, p. 23 17.- A, p. 15 22.- C, p. 19 27.- B, p. 23 18.- C, p. 17 23.- C, p. 20 28.- C, p. 23 19.- A, p. 18 24.- A, p. 21-22 29.- B, p. 24 20.- A, p. 18 25.- C, p. 22 30.- C, p. 25 31.- B, p. 26 36.- C, p. 32 41.- C, p. 33 32.- C, p. 28 37.- B, p. 31-33 42.- A, p. 33 33.- C, p. 30 38.- C, p. 33 43.- C, p. 33 34.- C, p. 31 39.- C, p. 33 44.- B, p. 34 35.- C, p. 31 40.- C, p. 33 45.- A, p. 35 46.- B, p. 38 47.- C, p. 38 48.- C, p. 3 49.- A, p. 4 50.- C, p. 6 Plantilla de respuestas -- 10 of 10 --"
+      ],
+      "correct": 2
+    }
+  ]
+}

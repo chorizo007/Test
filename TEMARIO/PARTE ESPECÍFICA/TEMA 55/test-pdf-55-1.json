@@ -1,0 +1,491 @@
+{
+  "title": "Tema 55 - Test del PDF: Movimientos migratorios",
+  "sourcePdf": "55-Tema 55. Test . Movimientos migratorios..pdf.txt",
+  "questions": [
+    {
+      "q": "Tras la crisis económica, ¿en que año vuelve a aumentar la llegada de inmigrantes a España?:",
+      "options": [
+        "En el año 2.008.",
+        "En el año 2.014.",
+        "En el año 2.021."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En los últimos años, en relación a los perfiles migratorios, nos encontramos que:",
+      "options": [
+        "Ha aumentado el nivel de cualificación de las personas extranjeras migrantes.",
+        "Las personas migrantes se están incorporando a todos los sectores económicos, no solo a sectores cíclicos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El fenómeno de la migración se ha convertido en algo permanente. Algunos de los aspectos que han contribuido a que ya no sea una realidad coyuntural son (señala la opción incorrecta):",
+      "options": [
+        "La pérdida de identidad cultural de las personas migrantes.",
+        "El proceso de reagrupamiento familiar.",
+        "La escolarización de los hijos en el país de inmigración."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los modelos actuales explicativos de las migraciones inciden en:",
+      "options": [
+        "Los factores socioculturales.",
+        "Los factores económicos.",
+        "Los factores estructurales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son modelos explicativos clásicos del fenómeno de las migraciones:",
+      "options": [
+        "El modelo de la modernización.",
+        "El modelo de la dependencia.",
+        "Además de los anteriores, el modelo de la expulsión-atracción."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuál fue el modelo explicativo de las migraciones en los años 60?:",
+      "options": [
+        "El modelo de la dependencia.",
+        "El modelo de la modernización.",
+        "El modelo de la expulsión-atracción."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Desde la perspectiva marxista, cual de los siguientes modelos analiza los procesos migratorios tomando en cuenta las relaciones económicas estructurales:",
+      "options": [
+        "El modelo de la modernización.",
+        "El modelo de la dependencia.",
+        "El modelo revolucionario. -- 2 of 11 -- TS. Ayuntamiento de Madrid. Página - 3 - de 11"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál de los siguientes modelos teóricos incide en que las migraciones internacionales son el resultado de la pobreza y del atraso de las áreas emisoras?:",
+      "options": [
+        "El modelo push and pull.",
+        "El modelo in-out.",
+        "El modelo outsider."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los modelos clásicos explicativos de las migraciones han quedado superados. Es necesario buscar nuevos factores explicativos, en los que, a nivel metodológico se ha apostado:",
+      "options": [
+        "Por las técnicas cualitativas de investigación.",
+        "Por las técnicas cuantitativas de investigación.",
+        "Por las técnicas mixtas de investigación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el ámbito de las migraciones, los nuevos enfoques explicativos prestan atención a:",
+      "options": [
+        "Los contextos estructurales.",
+        "El comportamiento individual y la organización familiar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Aparecen como nuevos factores explicativos de los procesos migratorios (señala la opción incorrecta):",
+      "options": [
+        "Los problemas ecológicos.",
+        "La influencia de los medios de comunicación.",
+        "La pérdida de influencia de los valores religiosos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En general, podemos afirmar que:",
+      "options": [
+        "La población que habitualmente emigra es la que se encuentra en peores condiciones de vida en sus sociedades.",
+        "El carácter no democrático de los regímenes políticos se convierte en un factor potenciador de la emigración.",
+        "Ambas opciones son correctas. -- 3 of 11 -- TS. Ayuntamiento de Madrid. Página - 4 - de 11"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El paradigma que en la actualidad se utiliza para explicar la complejidad de las realidades migratorias es:",
+      "options": [
+        "El paradigma biopsicosocial.",
+        "El paradigma institucional.",
+        "El paradigma de las redes migratorias."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del paradigma de las redes, se afirma que cuanto mayor es la densidad de amigos y parientes en la sociedad de origen, menor es la probabilidad de migración. Esta afirmación se basa en:",
+      "options": [
+        "La hipótesis de la afinidad.",
+        "La hipótesis de la información.",
+        "La hipótesis de la facilidad y ayuda."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuando se inicia el proceso, en el país de origen, para gestar el proceso migratorio, es frecuente encontrarnos con algunos factores, como son:",
+      "options": [
+        "Sentimiento de insatisfacción o precariedad (objetiva o no).",
+        "Antecedentes migratorios cercanos (familia, vecindario).",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Han contribuido de manera decisiva a entender las nuevas migraciones, desde la perspectiva de la globalización:",
+      "options": [
+        "La democratización de los medios de transporte y de las comunicaciones.",
+        "La creciente homogeneización cultural y de los estilos de vida.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "España pasa de ser un país de emigración a tener un saldo positivo en el flujo migratorio:",
+      "options": [
+        "A mediados de la década de los 60.",
+        "A mediados de la década de los 70.",
+        "A mediados de la década de los 80."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En España, entre 1.986 y 1.999 aparece una nueva inmigración, caracterizada por:",
+      "options": [
+        "Nuevas culturas y religiones.",
+        "Nuevos rasgos fenotípicos, que los hacen fácilmente identificables entre la población.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "España entra en una nueva fase migratoria en la que empiezan a aparecer problemas de inclusión y desafíos relacionados con la multiculturalidad. Podemos situar el inicio de esta fase:",
+      "options": [
+        "A partir del año 1.990.",
+        "A partir del año 2.000.",
+        "A partir del año 2.010. -- 4 of 11 -- TS. Ayuntamiento de Madrid. Página - 5 - de 11"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se ha generado un proceso de “visibilidad social” de la población inmigrante relacionada con la aparición de enclaves étnicos:",
+      "options": [
+        "En el ámbito rural.",
+        "En los centros deteriorados de las ciudades.",
+        "En el extrarradio de las grandes ciudades."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En los últimos años se ha producido una disminución “aparente” de los ciudadanos de origen extracomunitario en España. Esta aparente disminución se debe a:",
+      "options": [
+        "El número de nacionalizaciones realizadas.",
+        "El incremento de las nacionalizaciones en origen acorde con la ley de memoria histórica.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala la afirmación correcta:",
+      "options": [
+        "Toda persona inmigrante es extranjera.",
+        "Toda persona extranjera es inmigrante.",
+        "Los conceptos “inmigrante” y “extranjero” son sinónimos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A 1 de enero de 2.018, el porcentaje de población extranjera en la Comunidad de Madrid representaba:",
+      "options": [
+        "El 9,41% de la población total.",
+        "El 13,41% de la población total.",
+        "El 17,41% de la población total."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "A principios del siglo XXI las políticas de inmigración planteadas desde la Unión Europea iban a incidir:",
+      "options": [
+        "En las políticas de control.",
+        "En las políticas de retorno voluntario.",
+        "En las políticas de integración."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A partir del año 2.000 el Consejo de la Unión Europea establecerá una serie de Directivas relacionadas con:",
+      "options": [
+        "El principio de igualdad de trato de las personas independientemente de su origen racial o étnico.",
+        "El derecho a la reagrupación familiar.",
+        "Ambas opciones son correctas. -- 5 of 11 -- TS. Ayuntamiento de Madrid. Página - 6 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Unión Europea propone realizar políticas de migración transversales, en las que se tengan en cuenta tanto los aspectos económicos como los aspectos sociales. \tEsta nueva visión basada en la solidaridad se propondrá:",
+      "options": [
+        "En el Tratado de Roma.",
+        "En el Tratado de París.",
+        "En el Tratado de Lisboa."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En que artículo de la Constitución se señalan las competencias en materia de inmigración:",
+      "options": [
+        "En el artículo 148.1.2.",
+        "En el artículo 149.1.2.",
+        "En el artículo 13."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación a las competencias en materia de inmigración, señala la opción correcta:",
+      "options": [
+        "La competencia general en asuntos de extranjería corresponde al Estado.",
+        "Las políticas de integración son desarrolladas por las Comunidades Autónomas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la actualidad, en la Comunidad de Madrid, podemos afirmar que:",
+      "options": [
+        "La inmigración en Madrid presenta un perfil dinámico, con tasas de actividad y empleo crecientes.",
+        "Las ocupaciones que más han crecido entre la población extranjera han sido las relacionadas con el sector primario.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la Comunidad de Madrid ha sido significativo el aumento de la capacidad de emprendimiento:",
+      "options": [
+        "De la población de nacionalidad rumana.",
+        "De la población de nacionalidad china.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a las mujeres inmigrantes, en la Comunidad de Madrid:",
+      "options": [
+        "Madrid es la comunidad autónoma con mayor número de mujeres extranjeras trabajadoras y con cifras de desempleo inferiores a los hombres, entre las mujeres extranjeras.",
+        "Las cifras de fecundidad de las mujeres extranjeras superan a las del conjunto de la población.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la educación de las segundas generaciones, en la Comunidad de Madrid podemos afirmar que (señala la opción incorrecta):",
+      "options": [
+        "Aumenta la integración escolar en los diferentes ámbitos y niveles.",
+        "Mejoran los indicadores relativos al abandono escolar temprano y al fracaso escolar.",
+        "El volumen de estudiantes extranjeros matriculados en estudios universitarios continúa aumentando. -- 6 of 11 -- TS. Ayuntamiento de Madrid. Página - 7 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al acceso a los servicios sanitarios, los datos relacionados con la población inmigrante señalan que:",
+      "options": [
+        "El acceso a los servicios de salud se ha universalizado.",
+        "La utilización de los servicios de salud por las personas inmigrantes se encuentra por encima de la media del conjunto de la población.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En su relación con el sistema de los Servicios Sociales, representan una ayuda fundamental para muchos hogares de personas inmigrantes:",
+      "options": [
+        "Las prestaciones técnicas.",
+        "Las prestaciones económicas.",
+        "Las prestaciones materiales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En la Comunidad de Madrid el sentimiento xenófobo está fundamentalmente relacionado con:",
+      "options": [
+        "Razones de tipo económico.",
+        "Razones de tipo racial.",
+        "Razones de tipo cultural."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El actual Plan de Inmigración de la Comunidad de Madrid se desarrollará durante el período:",
+      "options": [
+        "2.018-2.020.",
+        "2.019-2.021.",
+        "2.020-2.022."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Plan de Inmigración de la Comunidad de Madrid forma parte de:",
+      "options": [
+        "El Plan de Derechos Humanos del Ayuntamiento de Madrid.",
+        "La Carta de los Derechos Sociales de la Comunidad de Madrid.",
+        "La Estrategia de Inclusión Social de la Comunidad de Madrid, 2.016-2.021."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es un principio rector del Plan de Inmigración de la Comunidad de Madrid:",
+      "options": [
+        "El trabajo para la divergencia.",
+        "La flexibilidad y capacidad de adaptación.",
+        "La integración cívica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El principio de integración cívica trata de incidir en la idea de:",
+      "options": [
+        "La flexibilidad y capacidad de adaptación de las políticas actuales.",
+        "El reconocimiento de los cambios producidos en las sociedades de acogida gracias a la llegada de la población inmigrante.",
+        "La promoción de la formación para el empleo o la homologación de las capacidades profesionales. -- 7 of 11 -- TS. Ayuntamiento de Madrid. Página - 8 - de 11"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Es importante reconocer los efectos generados por los procesos migratorios en relación a:",
+      "options": [
+        "Los efectos económicos y demográficos.",
+        "El proceso de desarrollo de la ciudadanía.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Plan de Inmigración de la Comunidad de Madrid reconoce como objetivo general:",
+      "options": [
+        "Afianzar la integración social de los inmigrantes que residen en Madrid, cuya base es el fomento de la legalidad que conlleva su inserción socio-laboral, el acceso normalizado a los derechos laborales, al sistema de protección social y a los servicios públicos. b- Afianzar la integración legal de los inmigrantes que residen en Madrid, cuya base es el fomento de la inserción socio-laboral, el acceso normalizado a los derechos laborales, al sistema de protección social y a los servicios públicos.",
+        "Afianzar los procesos de nacionalización de los inmigrantes que residen en Madrid, cuya base es el fomento de la legalidad que conlleva su inserción socio-laboral, el acceso normalizado a los derechos laborales, al sistema de protección social y a los servicios públicos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Plan de Inmigración de la Comunidad de Madrid se desarrolla en torno a:",
+      "options": [
+        "Cuatro ejes.",
+        "Cinco ejes.",
+        "Seis ejes."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Ejes 1 del Plan de Inmigración de la Comunidad de Madrid se centra en las “Políticas de Inclusión Social”. En este Eje se propondrán medidas relacionadas (señala la opción incorrecta):",
+      "options": [
+        "Medidas de acogida de la población inmigrante.",
+        "Medidas para mejorar el acceso al mercado laboral.",
+        "Medidas para el mejor conocimiento del idioma y la sociedad española."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El principal recurso relacionado con la población inmigrante en la Comunidad de Madrid son los “CEPI”, es decir:",
+      "options": [
+        "Centros de Participación e Inserción de Inmigrantes.",
+        "Centros de Participación e Integración de Inmigrantes.",
+        "Centros de Participación e Inclusión de Inmigrantes."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro del Eje 1 se contemplan medidas para el mejor conocimiento y acceso a los servicios públicos. En este apartado no vamos a encontrar actuaciones relacionadas con:",
+      "options": [
+        "El refuerzo de programas de formación para superar la prueba de conocimientos constitucionales y socioculturales de España.",
+        "El desarrollo de un modelo sanitario que garantice el acceso a una sanidad pública de calidad.",
+        "Apoyo al acceso a la vivienda en régimen de alquiler. -- 8 of 11 -- TS. Ayuntamiento de Madrid. Página - 9 - de 11"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las Políticas de Inclusión Laboral:",
+      "options": [
+        "Se encuadran en el Eje 2 del Plan de Inmigración de la Comunidad de Madrid.",
+        "Se encuadran en el Eje 3 del Plan de Inmigración de la Comunidad de Madrid.",
+        "Se encuadran en el Eje 4 del Plan de Inmigración de la Comunidad de Madrid."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son medidas contempladas en el Plan de Inmigración de la Comunidad de Madrid orientadas a mejorar el acceso al mercado laboral:",
+      "options": [
+        "Impulsar cursos de formación laboral que faciliten la recolocación laboral.",
+        "Impulsar el acceso a programas de formación continua para mejorar la situación laboral.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Eje 2 de Políticas de Inclusión Laboral incorpora medidas relacionadas con (señala la opción incorrecta):",
+      "options": [
+        "La mejora del acceso al mercado laboral.",
+        "Generalizar el acceso a estudios universitarios.",
+        "Mejorar la trayectoria educativa."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En el Eje de políticas de fomento de la convergencia se desarrollarán medidas con:",
+      "options": [
+        "Jóvenes de origen inmigrante.",
+        "Menores extranjeros no acompañados.",
+        "Además de las anteriores, con mujeres inmigrantes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Plan de Inmigración de la Comunidad de Madrid, en relación con los jóvenes inmigrantes se plantea:",
+      "options": [
+        "Fomentar programas de acompañamiento para jóvenes inmigrantes, explorando formatos personalizados, como los de hermano mayor, con voluntarios inmigrantes y españoles.",
+        "Promover actuaciones tendentes a prevenir y em su caso erradicar la radicalización religiosa de los jóvenes inmigrantes.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las \tmedidas \tdirigidas \ta \tlos \tmenores \textranjeros \tno \tacompañados \tse \tvan \ta \tcentrar fundamentalmente:",
+      "options": [
+        "En el ámbito educativo.",
+        "En el ámbito sanitario.",
+        "En el ámbito de protección de menores. -- 9 of 11 -- TS. Ayuntamiento de Madrid. Página - 10 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se potenciarán los programas dirigidos a mujeres inmigrantes, especialmente los que se refieren a:",
+      "options": [
+        "Víctimas de violencia de género y víctimas de trata de personas.",
+        "Mujeres con hijos a cargo en situación de vulnerabilidad social.",
+        "Niñas y adolescentes en situación de riesgo y conflicto."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En los procesos migratorios podemos señalar una serie de etapas. Señala el orden correcto:",
+      "options": [
+        "Fase de acompañamiento, fase de acogida y fase autónoma.",
+        "Fase de acogida, fase de acompañamiento y fase autónoma.",
+        "Fase autónoma, fase de acogida y fase de acompañamiento."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son principios básicos de la intervención social con población inmigrante (señala la opción incorrecta):",
+      "options": [
+        "Tener una actitud abierta, condicionada por la situación legal de la persona en el país de acogida.",
+        "Respetar la diversidad cultural.",
+        "Tener buena información sobre las leyes que regulan la estancia y residencia de la población inmigrante. -- 10 of 11 -- TS. Ayuntamiento de Madrid. Página - 11 - de 11 1.- B, p. 3 6.- B, p. 4 11.- C, p. 5 2.- C, p. 3 7.- B, p. 4 12.- C, p. 5 3.- A, p. 4 8.- A, p. 4 13.- B, p. 6 4.- A, p. 4 9.- A, p. 5 14.- C, p. 6 5.- C, p. 4 10.- C, p. 5 15.- A, p. 7 16.- C, p. 7 21.- B, p. 9 26.- C, p. 13 17.- C, p. 8 22.- C, p. 10 27.- C, p. 13 18.- C, p. 8 23.- A, p. 11 28.- B, p. 13 19.- C, p. 8 24.- B, p. 12 29.- C, p. 13 20.- B, p. 9 25.- C, p. 12 30.- A, p. 14 31.- C, p. 15 36.- A, p. 16 41.- C, p. 17 32.- C, p. 15 37.- B, p. 16 42.- A, p. 17 33.- C, p. 15 38.- C, p. 16 43.- B, p. 18 ss 34.- A, p. 15 39.- A, p. 17 44.- B, p. 18 ss 35.- B, p. 15 40.- B, p. 17 45.- B, p. 18 46.- A, p. 19 51.- C, p. 21-22 47.- A, p. 20 1 52.- C, p. 22 48.- C, p. 20-21 53.- A, p. 22-23 49.- B, p. 21-22 54.- B, p. 25 50.- C, p. 21-22 55.- A, p. 25 1 Hay una errata en el tema. En la página 20, el eje 2 es “Políticas de Inclusión Laboral”. Plantilla de respuestas -- 11 of 11 --"
+      ],
+      "correct": 0
+    }
+  ]
+}

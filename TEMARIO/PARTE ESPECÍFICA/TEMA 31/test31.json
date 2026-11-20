@@ -1,0 +1,276 @@
+{
+  "title": "Parte Específica - Tema 31: El sistema educativo",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "El concepto de “exclusión educativa”, implica carencias y situación de desventaja en el terreno de educación que puede ubicar a las personas:",
+      "options": [
+        "En situaciones crónicas de desempleo.",
+        "En carencia en materia de habilidades sociales.",
+        "Además de las anteriores, en situaciones de indefensión en la vida cotidiana."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podemos considerar como indicador de riesgo en relación al rendimiento escolar de los estudiantes madrileños:",
+      "options": [
+        "El fracaso escolar.",
+        "El absentismo escolar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo de la Constitución se hace referencia al derecho a la educación?:",
+      "options": [
+        "En el artículo 27.",
+        "En el artículo 37.",
+        "En el artículo 47."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El derecho a la educación se regulará:",
+      "options": [
+        "Mediante Leyes Orgánicas.",
+        "Mediante Leyes Ordinarias.",
+        "Mediante Leyes Autonómicas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La última Ley que ha regulado en nuestro país el derecho a la educación ha sido:",
+      "options": [
+        "La LOE.",
+        "La LOMCE.",
+        "La LOMLOE"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la educación infantil, podemos señalar que:",
+      "options": [
+        "Atiende a los niños desde el nacimiento hasta los seis años.",
+        "Es obligatoria en su segunda etapa.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala cuál de las siguientes etapas educativas no es obligatoria:",
+      "options": [
+        "La Educación Primaria.",
+        "La Educación Secundaria Obligatoria.",
+        "El Bachillerato. -- 2 of 10 -- TS. Ayuntamiento de Madrid. Página - 3 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El derecho a la educación es:",
+      "options": [
+        "Un derecho fundamental.",
+        "Un derecho.",
+        "Un principio rector de la política social y económica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿De que Administración es competencia garantizar la homogeneidad y la unidad del sistema educativo?:",
+      "options": [
+        "De la Administración Estatal.",
+        "De la Administración Autonómica.",
+        "De la Administración Local."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿De qué Administración es competencia desarrollar la regulación de los diferentes aspectos del sistema educativo?:",
+      "options": [
+        "De la Administración Estatal.",
+        "De la Administración Autonómica.",
+        "De la Administración Local."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Centros Abiertos Especiales funcionan con alumnos con discapacidades y sus familias:",
+      "options": [
+        "De entre 3 y 21 años de edad.",
+        "De entre 6 y 21 años de edad.",
+        "De entre 3 y 18 años de edad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Escuela Municipal de arte dramático atiende a menores:",
+      "options": [
+        "Desde los 6 años.",
+        "Desde los 12 años.",
+        "Desde los 16 años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Centros Abiertos en Inglés atienden a menores:",
+      "options": [
+        "De entre 6 y 16 años.",
+        "De entre 3 y 16 años.",
+        "De entre 3 y 12 años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se ha elaborado Carta de Servicios de:",
+      "options": [
+        "Las Escuelas Municipales de Música y Danza.",
+        "La Escuela Municipal de Arte Dramático.",
+        "La Escuela de Cerámica de Moncloa."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las Escuelas Municipales de Música y Danza atienden a menores:",
+      "options": [
+        "Desde los cuatro años.",
+        "Desde los seis años.",
+        "Desde los doce años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Programa “Madrid, un libro abierto” se dirige a:",
+      "options": [
+        "Centros de Educación Primaria, Educación Secundaria Obligatoria y Bachillerato.",
+        "Centros de Educación Especial, Centros Ocupacionales y Centros de Día para personas adultas con discapacidad.",
+        "Ambas opciones son correctas. -- 4 of 10 -- TS. Ayuntamiento de Madrid. Página - 5 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Escuelas Infantiles de titularidad municipal van dirigidas a:",
+      "options": [
+        "Menores de 0 a 3 años.",
+        "Menores de 3 a 6 años.",
+        "Menores de 0 a 6 años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Programa de prevención y control del absentismo escolar se desarrolla a través de:",
+      "options": [
+        "Educadores de absentismo del Ayuntamiento de Madrid.",
+        "Mediadores interculturales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Colaboran en el programa de prevención y control del absentismo escolar:",
+      "options": [
+        "Las Fuerzas y Cuerpos de Seguridad del Estado.",
+        "El Cuerpo de Policía Municipal.",
+        "Los Agentes Tutores de la Policía Municipal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Residencia Internado San Ildefonso:",
+      "options": [
+        "Es un recurso de protección.",
+        "Es un recurso de reforma.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año se aprueba la Carta de Servicios de la Residencia Internado de San Ildefonso?:",
+      "options": [
+        "En el año 2.019.",
+        "En el año 2.020.",
+        "En el año 2.021."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es un ámbito de intervención específico de la Residencia Internado de San Ildefonso?:",
+      "options": [
+        "El ámbito educativo.",
+        "El ámbito de promoción de la salud.",
+        "El ámbito psicosocial."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Residencia Internado de San Ildefonso es:",
+      "options": [
+        "Una institución de apoyo.",
+        "Una institución de sustitución.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No se considera administración educativa:",
+      "options": [
+        "La administración estatal.",
+        "La administración autonómica.",
+        "La administración municipal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Residencia Internado San Ildefonso se alinea con los Objetivos de Desarrollo Sostenible:",
+      "options": [
+        "ODS 3 y 4.",
+        "ODS 5 y 10.",
+        "Ambas opciones son correctas. -- 6 of 10 -- TS. Ayuntamiento de Madrid. Página - 7 - de 10"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del “servicio de atención socioeducativa integral” de la Residencia Internado de San Ildefonso, no encontraremos actuaciones relacionadas con:",
+      "options": [
+        "Orientar y asesorar a las familias por parte del equipo educativo en aspectos necesarios para mejorar la convivencia con ellos.",
+        "Participar en los Sorteos, ordinarios y extraordinarios, de la Lotería Nacional.",
+        "Promover la participación como objetivo educativo mediante el desarrollo de actividades: asambleas de convivencia, nombramiento de delegados de paz, realización de tareas cotidianas ..."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro del “servicio de atención a la familia” de la Residencia Internado de San Ildefonso, no encontraremos actuaciones relacionadas con:",
+      "options": [
+        "Mantener una comunicación abierta con la familia sobre el estado y evolución de sus hijos.",
+        "Participar en eventos y celebraciones significativas de la Residencia Internado de San Ildefonso.",
+        "Detectar problemas de salud físicos o psíquicos y derivar para su tratamiento."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son actuaciones planteadas en la Residencia Internado de San Ildefonso en el ámbito del “cuidado y promoción de la salud y el bienestar”:",
+      "options": [
+        "Proporcionar unas condiciones saludables para el desarrollo de los residentes: alimentación, higiene, horarios y ritmos de vida.",
+        "Implicar a las familias en la prevención y promoción de la salud.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Residencia Internado de San Ildefonso permanece abierta:",
+      "options": [
+        "Todos los días de la semana.",
+        "Todas las semanas de lunes a viernes.",
+        "Los días lectivos de lunes a viernes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Carta de Servicios de la Residencia Internado de San Ildefonso, se realizará una primera evaluación de las necesidades de todos los niños, niñas y adolescentes, de nuevo ingreso:",
+      "options": [
+        "En el plazo máximo de 20 días naturales desde su incorporación a la Residencia.",
+        "En el plazo máximo de 30 días naturales desde su incorporación a la Residencia.",
+        "En el plazo máximo de 60 días naturales desde su incorporación a la Residencia."
+      ],
+      "correct": 2
+    }
+  ]
+}

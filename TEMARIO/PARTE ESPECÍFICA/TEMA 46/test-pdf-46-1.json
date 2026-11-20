@@ -1,0 +1,806 @@
+{
+  "title": "Tema 46 - Test del PDF: Atención social a las personas mayores",
+  "sourcePdf": "46-Tema 46. Test . Atención social a las personas mayores..pdf.txt",
+  "questions": [
+    {
+      "q": "En la actualidad, las competencias municipales de atención social a las personas mayores son asumidas desde:",
+      "options": [
+        "La Dirección General de Mayores y Prevención de la Soledad no Deseada.",
+        "La Dirección General de Envejecimiento Activo.",
+        "La Dirección General de Mayores y Dependencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el ámbito de la atención social a las personas mayores, serán objetivos (señala la opción incorrecta):",
+      "options": [
+        "Impulsar políticas que favorezcan la amigabilidad de la ciudad con las personas mayores.",
+        "Diseñar programas y servicios para las personas mayores, en especial aquellos que permitan la institucionalización de personas mayores en situación de dependencia.",
+        "Promocionar la autonomía personal y la atención a las personas en situación de dependencia sobre una adecuada coordinación con la Comunidad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cómo se denomina la discriminación y estereotipificación de personas o colectivos por motivo de edad?:",
+      "options": [
+        "Edadismo.",
+        "Geriatrismo.",
+        "Mayorismo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El maltrato a las personas mayores se va a producir:",
+      "options": [
+        "En el propio entorno.",
+        "En las instituciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según se recoge en la Declaración de Almería (1.995) se considera maltrato a las personas mayores:",
+      "options": [
+        "Cualquier acto u omisión que produzca daño, intencionado, que ocurra en el medio familiar.",
+        "Cualquier acto u omisión que produzca daño, intencionado o no, que ocurra en el medio familiar, comunitario o institucional.",
+        "Cualquier acto u omisión que produzca daño, que ocurra en el medio familiar, comunitario o institucional."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Guía Municipal contra el maltrato a las personas mayores tendrá como objetivos específicos (señala la opción incorrecta):",
+      "options": [
+        "Formar a los profesionales.",
+        "Garantizar la tutela a las personas mayores víctimas de maltrato.",
+        "Detectar, valorar y atender los casos de personas mayores maltratadas. -- 2 of 16 -- TS. Ayuntamiento de Madrid. Página - 3 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La actitud edadista por parte de los cuidadores será considerada:",
+      "options": [
+        "Maltrato físico.",
+        "Maltrato psicológico.",
+        "Negligencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El maltrato sexual a las personas mayores es considerado, según la Guía municipal:",
+      "options": [
+        "Un maltrato menos grave.",
+        "Un maltrato grave.",
+        "Un maltrato muy grave."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El uso inapropiado de los recursos de la persona mayor, privarle de su patrimonio o negarle dinero en metálico para sus gastos personales, es considerado:",
+      "options": [
+        "Negligencia.",
+        "Maltrato psicológico.",
+        "Maltrato financiero."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para valorar una situación de maltrato a las personas mayores, se realizarán observaciones:",
+      "options": [
+        "a las posibles víctimas.",
+        "A los posibles responsables de los malos tratos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las técnicas empleadas para valorar situaciones de maltrato serán fundamentalmente (señala la opción incorrecta):",
+      "options": [
+        "Test psicotécnicos.",
+        "Técnicas observacionales.",
+        "Entrevistas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para valorar la gravedad de las situaciones de maltrato atendidas en la ciudad de Madrid se ha creado:",
+      "options": [
+        "La Mesa de Maltrato.",
+        "La Mesa de Vulnerabilidad.",
+        "La Mesa de Desprotección. -- 3 of 16 -- TS. Ayuntamiento de Madrid. Página - 4 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Ayuntamiento de Madrid, en el fomento del envejecimiento activo, asume como compromisos (señala la opción incorrecta):",
+      "options": [
+        "Contribuir al bienestar de las personas mayores.",
+        "Contribuir a la integración social de las personas mayores.",
+        "Contribuir a la mejora de la capacidad económica de las personas mayores."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El actual Plan Madrid, Ciudad Amigable con las personas mayores estará en vigor para el período:",
+      "options": [
+        "2.021-2.023.",
+        "2.021-2.024.",
+        "2.021-2.025."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Una ciudad es amigable con las personas mayores, si:",
+      "options": [
+        "Facilita que la ciudadanía envejezca de forma activa.",
+        "Proyecta que la ciudadanía disfrute de buena salud y viva con seguridad participando activamente en todos los ámbitos de la vida social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Plan de Acción, ciudad amigable con las personas mayores, es asumido:",
+      "options": [
+        "Desde todas las áreas municipales.",
+        "Desde el área municipal con competencias en servicios sociales.",
+        "Desde el área municipal con competencias en atención a la dependencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El actual Plan Madrid Ciudad Amigable con las personas mayores no contempla entre sus ámbitos estratégicos:",
+      "options": [
+        "Entorno cívico y social: una ciudad para todas las generaciones.",
+        "Entorno de cuidados: una ciudad que previene y atiende a los mayores en situación de dependencia.",
+        "Entorno urbano amigable: una ciudad que se adapta a todas las personas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuántas Cartas de Servicios están relacionadas con las personas mayores?:",
+      "options": [
+        "Dos Cartas de Servicios.",
+        "Tres Cartas de Servicios.",
+        "Cuatro Cartas de Servicios."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuál de los siguientes equipamientos de personas mayores está relacionado con el fomento del envejecimiento activo?:",
+      "options": [
+        "Los centros municipales de mayores.",
+        "Los centros de día de personas mayores.",
+        "Ambas opciones son correctas. -- 4 of 16 -- TS. Ayuntamiento de Madrid. Página - 5 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Centros Municipales de Mayores dependen de:",
+      "options": [
+        "La Dirección General con competencias en personas mayores.",
+        "El Organismo Autónomo “Centros de Mayores”.",
+        "Las Juntas Municipales de Distrito."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según los últimos datos de su Carta de Servicios, el Ayuntamiento de Madrid cuenta con:",
+      "options": [
+        "72 Centros Municipales de Mayores.",
+        "91 Centros Municipales de Mayores.",
+        "112 Centros Municipales de Mayores."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Centros Municipales de Mayores no prestan servicios:",
+      "options": [
+        "Socio-sanitarios.",
+        "Socioculturales.",
+        "Ocupacionales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para favorecer el envejecimiento activo y el bienestar, los Centros Municipales de Mayores prestan servicios de:",
+      "options": [
+        "Podología.",
+        "Peluquería.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podrán ser socias de los Centros Municipales de Mayores:",
+      "options": [
+        "Todas las personas que tengan 60 años cumplidos.",
+        "Todas las personas que tengan 60 años cumplidos y reconocimiento de situación de dependencia.",
+        "Todas las personas que tengan 60 años cumplidos y la condición de pensionista."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es requisito para ser socio de los Centros Municipales de Mayores:",
+      "options": [
+        "Estar empadronado en el municipio de Madrid.",
+        "Estar empadronado en el municipio de Madrid con una antigüedad de tres meses.",
+        "Estar empadronados en el municipio de Madrid con una antigüedad de doce meses."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación al servicio de comedor de los Centros Municipales de Mayores se considera que es un servicio orientado a:",
+      "options": [
+        "Favorecer una alimentación equilibrada.",
+        "Favorecer las relaciones personales.",
+        "Ambas opciones son correctas. -- 5 of 16 -- TS. Ayuntamiento de Madrid. Página - 6 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El objetivo de los servicios de podología y peluquería de los Centros Municipales de Mayores es (señala la opción incorrecta):",
+      "options": [
+        "Favorecer el envejecimiento activo.",
+        "Favorecer el bienestar de las personas mayores.",
+        "Prevenir situaciones de dependencia."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se puede acceder a los Centros Municipales de Mayores:",
+      "options": [
+        "Con 65 años cumplidos.",
+        "Con 60 años cumplidos.",
+        "Con 55 años cumplidos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para acceder a los Centros Municipales de Mayores es necesario:",
+      "options": [
+        "Estar empadronado en el municipio de Madrid.",
+        "Acreditar al menos un año de empadronamiento en el municipio de Madrid.",
+        "No es necesario estar empadronado en el municipio de Madrid."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Carta de Servicios, los Centros Municipales de Mayores se comprometen a realizar actividades manuales, culturales, artísticas y de mantenimiento físico:",
+      "options": [
+        "En el 100% de los Centros.",
+        "En el 95% de los Centros.",
+        "En el 90% de los Centros."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Centros Municipales de Mayores se comprometen a prestar una atención de forma:",
+      "options": [
+        "Adecuada, amable y respetuosa.",
+        "Veraz, amigable y cercana.",
+        "Transparente y rigurosa."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Uno de los pilares básicos del envejecimiento activo y saludable es:",
+      "options": [
+        "El ejercicio físico.",
+        "La actividad laboral.",
+        "La realización de tareas de voluntariado."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El programa de ejercicio físico al aire libre “Moverse es cuidarse” va dirigido:",
+      "options": [
+        "A la población mayor de 55 años.",
+        "A la población mayor de 60 años.",
+        "A la población mayor de 65 años. -- 6 of 16 -- TS. Ayuntamiento de Madrid. Página - 7 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Programa “Moverse es cuidarse” tiene como objetivo final, además de hacer ejercicio:",
+      "options": [
+        "Promover la socialización.",
+        "Favorecer el fomento de las relaciones personales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Servicio de Fisioterapia Preventiva se realiza:",
+      "options": [
+        "En los Centros Municipales de Mayores.",
+        "Mediante sesiones individuales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Con cuántas plazas cuentan los Apartamentos para Mayores de la ciudad de Madrid?:",
+      "options": [
+        "Con 100 plazas.",
+        "Con 90 plazas.",
+        "Con 80 plazas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los apartamentos para mayores son:",
+      "options": [
+        "Equipamientos de servicios sociales de carácter residencial.",
+        "Equipamientos de servicios sociales de carácter sociosanitario.",
+        "Equipamientos de servicios sociales de carácter psicosocial."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los apartamentos municipales de mayores son (señala la opción incorrecta):",
+      "options": [
+        "Los de San Isidro.",
+        "Los de San Francisco.",
+        "Los de Retiro."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son requisitos para acceder a los apartamentos municipales para mayores:",
+      "options": [
+        "Estar en buen estado físico o psíquico.",
+        "Estar dispuesta a ingresar en una residencia, si fuera necesario.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las personas usuarias de los Apartamentos Municipales para Mayores deben respetar:",
+      "options": [
+        "La Carta de Servicios de los Apartamentos Municipales para Mayores.",
+        "El Reglamento de Organización y funcionamiento de los Apartamentos Municipales para Mayores.",
+        "Ambas opciones son correctas. -- 7 of 16 -- TS. Ayuntamiento de Madrid. Página - 8 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Programa “CONVIVE” fomenta:",
+      "options": [
+        "Las buenas relaciones entre los usuarios de los Centros Municipales de Mayores.",
+        "Las buenas relaciones entre los usuarios de los recursos residenciales de personas mayores.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El principal objetivo de los programas, servicios y recursos dirigidos a las personas mayores que necesitan cuidados, es:",
+      "options": [
+        "Mantener y ampliar la red de servicios de apoyo prestados en el hogar.",
+        "Establecer una red de protección para personas mayores vulnerables.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las principales causas de vulnerabilidad de las personas mayores son (señala la opción incorrecta):",
+      "options": [
+        "La soledad y el aislamiento social.",
+        "El maltrato.",
+        "La dependencia."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Ayuntamiento de Madrid ha desarrollado diversos grupos de mejora con profesionales de diferentes Direcciones Generales, en los que se ha señalado la necesidad de trabajar transversalmente:",
+      "options": [
+        "La realidad de las personas mayores LGTBI.",
+        "La violencia de género que sufren las personas mayores.",
+        "Además de las anteriores, la brecha digital."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Departamento de Servicios de Ayuda a Domicilio asume la gestión, control y seguimiento de (señala la opción incorrecta):",
+      "options": [
+        "La Ayuda a Domicilio y la Teleasistencia Domiciliaria.",
+        "La prevención de la dependencia.",
+        "Los productos de apoyo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La intervención profesional prestada desde el Servicio de Ayuda a Domicilio es:",
+      "options": [
+        "Familiar y grupal.",
+        "Preventiva, asistencial y rehabilitadora.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La figura profesional fundamental en el Servicio de Ayuda a Domicilio es el personal auxiliar domiciliario, pero junto a éstos pueden ofrecer prestaciones complementarias otros profesionales, como son (señala la opción incorrecta):",
+      "options": [
+        "Trabajadores/as sociales.",
+        "Psicólogos/as.",
+        "Podólogos/as. -- 8 of 16 -- TS. Ayuntamiento de Madrid. Página - 9 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son colectivos a los que se dirige el Servicio de Ayuda a Domicilio:",
+      "options": [
+        "Personas mayores de 65 años con dificultades en su autonomía y con necesidad de apoyo.",
+        "Personas menores de 65 años con discapacidad reconocida.",
+        "Además de las anteriores, personas declaradas dependientes por la Comunidad de Madrid."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Servicio de Ayuda a Domicilio para personas mayores tiene dos vertientes:",
+      "options": [
+        "El SAD de Atención Social Primaria.",
+        "El SAD para personas que tienen reconocida la situación de dependencia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El acceso al Servicio de Ayuda a Domicilio se realiza mediante gestión:",
+      "options": [
+        "En los centros sanitarios.",
+        "En los centros de atención a personas mayores y/o personas con discapacidad.",
+        "En los Centros de Servicios Sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año se aprobó la Carta de Servicios del Servicio de Ayuda a Domicilio?:",
+      "options": [
+        "En el año 2.006.",
+        "En el año 2.011.",
+        "En el año 2.020."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No es un servicio recogido en la Carta de Servicios del Servicio de Ayuda a Domicilio:",
+      "options": [
+        "La atención familiar.",
+        "La atención personal.",
+        "La atención doméstica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es una actuación contemplada dentro de la “atención doméstica” del Servicio de Ayuda a Domicilio:",
+      "options": [
+        "Preparar comidas en el hogar.",
+        "Limpiar o ayudar a la limpieza cotidiana de la vivienda.",
+        "Apoyar en el aseo personal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es una actuación contemplada dentro de la “atención personal” del Servicio de Ayuda a Domicilio:",
+      "options": [
+        "Ayudar en la toma de medicamentos prescritos.",
+        "Realizar pequeñas tareas de mantenimiento de utensilios domésticos y de uso personal.",
+        "Acompañar ocasionalmente fuera del hogar para la realización de diversas gestiones. -- 9 of 16 -- TS. Ayuntamiento de Madrid. Página - 10 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para acceder al Servicio de Ayuda a Domicilio uno de los requisitos es estar empadronados en el municipio de Madrid, con la excepción de:",
+      "options": [
+        "Personas mayores que residan temporadas que no excedan de 3 meses con los hijos.",
+        "Personas mayores que residan temporadas que no excedan de 5 meses con los hijos.",
+        "Personas mayores que residan temporadas que no excedan de 6 meses con los hijos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En las personas usuarias del SAD consideradas con alto riesgo social, la Carta de Servicios recoge que se realizarán visitas sin que en ningún caso:",
+      "options": [
+        "Transcurran más de 12 meses entre las visitas.",
+        "Transcurran más de 9 meses entre las visitas.",
+        "Transcurran más de 6 meses entre las visitas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se priorizará el Servicio de Teleasistencia Domiciliaria con personas mayores de 80 años:",
+      "options": [
+        "Que viven solos.",
+        "Que tienen declarada la situación de dependencia.",
+        "Que están en situación de vulnerabilidad económica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Servicio de Teleasistencia ha desarrollado un programa de “telemonitorización”, que permite el seguimiento de:",
+      "options": [
+        "Las constantes biomédicas y el control de las enfermedades crónicas.",
+        "El patrón de vida.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las actuaciones específicas en riesgo social desde el Servicio de Teleasistencia está integrado por un equipo interdisciplinar formado por profesionales:",
+      "options": [
+        "De la psicología.",
+        "De la enfermería.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año se aprobó la Carta de Servicios de la Teleasistencia Domiciliaria?:",
+      "options": [
+        "En el 2.008.",
+        "En el 2.009.",
+        "En el 2.010."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Carta de Servicios son objetivos de la Teleasistencia Domiciliaria (señala la opción incorrecta):",
+      "options": [
+        "Proporcionar estabilidad económica a la persona usuaria y a sus familiares.",
+        "Favorecer la permanencia en el entorno familiar y social habitual.",
+        "Incrementar la autonomía y calidad de vida de las personas a las que se dirige. -- 10 of 16 -- TS. Ayuntamiento de Madrid. Página - 11 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se consideran como soportes técnicos a los dispositivos dentro de la Teleasistencia Domiciliaria:",
+      "options": [
+        "El dispositivo de Teleasistencia y la unidad de control remoto (colgante o pulsera).",
+        "Dispositivos de detección de situaciones de riesgo: detector de gas, de humos, de caídas …",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro de la Teleasistencia Domiciliaria se garantiza la atención presencial en el domicilio:",
+      "options": [
+        "En situaciones de emergencias domésticas, psicosociales, sanitarias …",
+        "En situaciones de crisis se prestan también atenciones de carácter sanitario.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Desde el Servicio de Teleasistencia se presta información y asesoramiento técnico en materia:",
+      "options": [
+        "Económica.",
+        "Jurídica.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Pueden acceder al Servicio de Teleasistencia:",
+      "options": [
+        "Personas de entre 18 y 64 en situación de dependencia reconocida.",
+        "Personas de entre 18 y 64 años en situación de riesgo de aislamiento severo o con enfermedad grave e incapacitante.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es compromiso de calidad del Servicio de Teleasistencia Domiciliaria atender:",
+      "options": [
+        "En menos de 2 minutos el 100% de las llamadas.",
+        "En menos de 1 minuto el 100% de las llamadas.",
+        "En menos de 1 minuto el 96% de las llamadas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El tiempo máximo de valoración de la situación de sobrecarga de los familiares por cuidado de las personas mayores será de:",
+      "options": [
+        "Un mes.",
+        "Tres meses.",
+        "Seis meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Pueden ser beneficiarias del servicio de comida a domicilio personas menores de 65 años, por situación especial debido a:",
+      "options": [
+        "Exclusión social.",
+        "Dependencia.",
+        "Ambas opciones son correctas. -- 11 of 16 -- TS. Ayuntamiento de Madrid. Página - 12 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para ser beneficiario del servicio de comida a domicilio personas menores de 65 años será necesario acreditar la situación especial mediante:",
+      "options": [
+        "Informe social.",
+        "Informe sanitario.",
+        "Reconocimiento de discapacidad o de dependencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Servicio de comida a domicilio previene situaciones de malnutrición:",
+      "options": [
+        "En personas mayores.",
+        "En personas con discapacidad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro de las prestaciones contempladas en el servicio de comida a domicilio también se ofrece:",
+      "options": [
+        "La cesión de microondas y frigoríficos.",
+        "La elaboración de menús especiales en fiestas señaladas y cumpleaños.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se consideran “productos de apoyo”:",
+      "options": [
+        "Las grúas geriátricas. b.-Microondas y frigoríficos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En cuál de los siguientes Servicios de Ayuda a Domicilio la mayoría de los usuarios son hombres:",
+      "options": [
+        "En la lavandería domiciliaria.",
+        "En la comida a domicilio.",
+        "En los productos de apoyo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es una característica de los Centros de Día Municipales de Mayores:",
+      "options": [
+        "Que prestan atención social.",
+        "Que prestan atención preventiva.",
+        "Que prestan atención rehabilitadora."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Centros de Día Municipales de Mayores prestan su atención:",
+      "options": [
+        "En régimen diurno.",
+        "En régimen nocturno.",
+        "Ambas opciones son correctas. -- 12 of 16 -- TS. Ayuntamiento de Madrid. Página - 13 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Centros de Día Municipales para mayores son servicios sociales municipales:",
+      "options": [
+        "De carácter social especializado.",
+        "De carácter psicosocial.",
+        "De carácter socio-sanitario."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La mayoría de las plazas de los Centros de Días Municipales pertenecen a:",
+      "options": [
+        "Plazas para “físicos”.",
+        "Plazas para “alzheimer”.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La mayoría de las plazas de los Centros de Días Privados con plazas financiadas corresponden a:",
+      "options": [
+        "Plazas para “físicos”.",
+        "Plazas para “alzheimer”.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué fecha se aprobó la Carta de Servicios de los Centros de Día de Mayores?:",
+      "options": [
+        "En el año 2.008.",
+        "En el año 2.010.",
+        "En el año 2.012."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El objetivo de los Centros de Día de Mayores es:",
+      "options": [
+        "Prevenir y/o compensar la pérdida de autonomía.",
+        "Facilitar el apoyo a los familiares o personas cuidadoras.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La atención que se presta en los Centros de Día de Mayores está basada en el modelo de:",
+      "options": [
+        "Atención centrada en la persona.",
+        "Igualdad entre mujeres y hombres.",
+        "Prevención de la dependencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El acceso a los Centros de Día de Mayores del Ayuntamiento de Madrid se realiza a través:",
+      "options": [
+        "De los Centros de Servicios Sociales.",
+        "De los Centros Municipales de Salud.",
+        "De los Centros Municipales de Mayores. -- 13 of 16 -- TS. Ayuntamiento de Madrid. Página - 14 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Pueden acceder a los Centros de Día de Mayores (señala la opción incorrecta):",
+      "options": [
+        "Personas con nacionalidad española.",
+        "Personas residentes comunitarias.",
+        "Personas extranjeras en cualquier situación."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son requisitos para acceder a los Centros de Día de Mayores:",
+      "options": [
+        "Presentar algún tipo de deterioro físico o relacional.",
+        "Presentar algún tipo grave de trastorno mental o de conducta.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El 100% de las personas usuarias de los Centros de Día de Mayores tendrán elaborado un Plan de Atención Personalizado:",
+      "options": [
+        "En los 15 días siguientes a su incorporación al recurso.",
+        "En los 30 días siguientes a su incorporación al recurso.",
+        "En los 45 días siguientes a su incorporación al recurso."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al trato inadecuado de las personas dependientes, el Programa “Cuidar a quienes cuidan” tiene una perspectiva:",
+      "options": [
+        "Preventiva.",
+        "Asistencial.",
+        "Reparadora."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Programa de Respiro Familiar se desarrolla (señala la opción incorrecta):",
+      "options": [
+        "En Centros de Día.",
+        "En Residencias de titularidad municipal.",
+        "En Centros Municipales de Mayores."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala cuál de las siguientes residencias municipales atiende a personas con deterioro perfil físico:",
+      "options": [
+        "El Centro Integrado Jazmín.",
+        "El Centro Integrado Margarita Retuerto.",
+        "La Residencia Santa Engracia."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se puede acceder a la Mesa de Vulnerabilidad a través de:",
+      "options": [
+        "Los Servicios Sociales de los distritos, el Departamento de Servicios de Ayuda a Domicilio y el Departamento de Centros de Día y Residenciales.",
+        "Los Servicios de emergencias: Samur Protección Civil, Samur Social, Policía …",
+        "Ambas opciones son correctas. -- 14 of 16 -- TS. Ayuntamiento de Madrid. Página - 15 - de 16 1.- A, p. 3 6.- B 11.- A, p. 8 2.- B, p. 4 7.- B, p. 11 12.- A 3.- A 8.- C, p. 13 13.- B, p. 19 4.- C, p. 5 9.- C, p. 13 14.- C, p, 19 5.- B, p. 5 10.- C, p. 17 15.- A, p. 20 16.- C, p. 20 21.- C, p. 21 26.- A, p. 22 17.- A, p. 20 22.- B, p. 21 27.- C, p. 22 18.- B, p. 20 23.- A, p. 22 28.- C, p. 22 19.- C, p. 20 24.- C, p. 22 29.- A, p. 22 20.- A, p. 21 25.- C, p. 22 30.- A, p. 22 31.- B, p. 23 36.- A, p. 26 41.- B, p. 26 32.- A, p. 24 37.- A, p. 26 42.- C, p. 27 33.- A, p. 26 38.- A, p. 26 43.- C, p. 29-30 34.- B, p. 26 39.- A, p. 27 44.- C, p. 29 35.- C, p. 26 40.- C, p. 27 45.- C, p. 30 46.- B, p. 30 51.- C, p. 33 56.- C, p. 34 47.- B, p. 31 52.- B, p. 32 57.- A, p. 34 48.- A, p. 31 53.- A, p. 32 58.- A, p. 35 49.- C, p. 31 54.- C, p. 32 59.- C, p. 37 50.- C, p. 31 55.- B, p. 33 60.- C, p. 37 Plantilla de respuestas -- 15 of 16 -- TS. Ayuntamiento de Madrid. Página - 16 - de 16 61.- A, p. 38 66.- C, p. 40 71.- C, p. 42 62.- A, p. 38 67.- C, p. 41 72.- C, p. 42-43 63.- C, p. 39 68.- C, p. 41 73.- A, p. 44 64.- A, p. 39 69.- C, p. 42 74.- A, p. 44 65.- C, p. 39 70.- A, p. 42 75.- A, p. 45 76.- A, p. 45 81.- C, p. 46 86.- C, p. 49 77.- C, p. 45 82.- A, p. 46 87.- A, p. 51 78.- A, p. 46 83.- A, p. 48 88.- C, p. 52 79.- B, p. 46 84.- C, p. 48 89.- C, p. 52 80.- B, p. 46 85.- A, p. 48 90.- C, p. 54 -- 16 of 16 --"
+      ],
+      "correct": 2
+    }
+  ]
+}

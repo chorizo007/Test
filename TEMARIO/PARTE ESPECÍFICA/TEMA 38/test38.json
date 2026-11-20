@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 38: Atención social a la infancia",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "En el actual organigrama del Área de Gobierno de Políticas Sociales, Familia e Igualdad las competencias relacionadas con la atención social a la infancia, adolescencia y familias, es asumida desde:",
+      "options": [
+        "La Dirección General de Familia e Infancia.",
+        "La Dirección General de Educación y Juventud.",
+        "La Dirección General de Familias, Infancia, Educación y Juventud."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es una competencia del Ayuntamiento de Madrid en materia de familias e infancia:",
+      "options": [
+        "Las medidas de protección de menores.",
+        "La prevención, detección precoz y atención a las situaciones de desprotección.",
+        "La promoción de políticas sectoriales de apoyo a las familias."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Ayuntamiento de Madrid asume como competencias:",
+      "options": [
+        "La conciliación de la vida familiar y laboral.",
+        "El fomento del ejercicio positivo de las responsabilidades parentales.",
+        "Además de las anteriores, la prevención y tratamiento de las situaciones de crisis familiares."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es competencia de la Dirección General de Familia e Infancia:",
+      "options": [
+        "La declaración de la situación de desamparo.",
+        "La declaración de la situación de riesgo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la periodicidad del IV Plan Local de Infancia y Adolescencia de la Ciudad de Madrid:",
+      "options": [
+        "2.020-2.023.",
+        "2.019-2.023.",
+        "2.021-2.024."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según recoge el IV PLIAM:",
+      "options": [
+        "1 de cada 15 niñas y niños sufre algún tipo de abuso sexual antes de cumplir los 18 años.",
+        "1 de cada 10 niñas y niños sufre algún tipo de abuso sexual antes de cumplir los 18 años.",
+        "1 de cada 5 niñas y niños sufre algún tipo de abuso sexual antes de cumplir los 18 años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿De cuántos Centros de Atención a la Infancia dispone en la actualidad el Ayuntamiento de Madrid?:",
+      "options": [
+        "De 12 Centros.",
+        "De 11 Centros.",
+        "De 10 Centros. -- 2 of 17 -- TS. Ayuntamiento de Madrid. Página - 3 - de 17"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuántos Centros de Atención a la Infancia son de gestión pública?:",
+      "options": [
+        "3.",
+        "4.",
+        "6."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de los CAIs 1, 2 y 3 se desarrolla:",
+      "options": [
+        "El Programa de Implicación Familiar.",
+        "El Programa de Apoyo al Seguimiento de los Acogimientos Familiares.",
+        "El Programa de Atención a la Infancia en el Entorno Familiar."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Programa de Atención a la Infancia en el entorno familiar proporciona atención especializada a menores en situación de desprotección social y a sus familias:",
+      "options": [
+        "Cuando las familias presentan resistencia a la intervención u otras dificultades.",
+        "Cuando se requiere el seguimiento de acogimientos familiares de menores en familia extensa.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se puede plantear el acceso directo a los Centros de Atención a la Infancia:",
+      "options": [
+        "A través de la Comisión de Protección a la Infancia y la Adolescencia.",
+        "A través de la Comisión de Protección a la Infancia y la Adolescencia, los Juzgados y Fiscalías de Menores.",
+        "No se puede promover el acceso directo a los Centros de Atención a la Infancia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál de los siguientes servicios no se presta desde los CAI?:",
+      "options": [
+        "La valoración inicial de situaciones de desamparo en menores.",
+        "El tratamiento familiar especializado.",
+        "La prevención del maltrato infantil."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Servicio de acompañamiento y supervisión a las familias, desde el CAI, se presta:",
+      "options": [
+        "A familias que no acuden al tratamiento.",
+        "Sus objetivos son evitar la separación del menor y su familia, conseguir su retorno en el plazo más breve posible si está separado o apoyarle en el proceso de emancipación.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El soporte técnico es un servicio de asesoramiento a profesionales y recursos que se presta desde el CAI y que se realiza:",
+      "options": [
+        "A través de los Equipos de Trabajo con Menores y Familias.",
+        "A través de las Comisiones de Apoyo Familiar.",
+        "Además de las anteriores, también se asesora directamente a los profesionales. -- 3 of 17 -- TS. Ayuntamiento de Madrid. Página - 4 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Servicio de Seguimiento Familiar en los CAI se presta (señala la opción incorrecta):",
+      "options": [
+        "A los 3 meses, una vez finalizada la atención.",
+        "A los 6 meses, una vez finalizada la atención.",
+        "A los 12 meses, una vez finalizada la atención."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La prevención del maltrato infantil en los Centros de Atención a la Infancia se desarrolla mediante:",
+      "options": [
+        "Intervenciones individuales y familiares.",
+        "Intervenciones grupales.",
+        "Intervenciones comunitarias."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Programa de Atención a la Infancia en el Entorno Familiar, presta una atención:",
+      "options": [
+        "Terapéutica.",
+        "Interdisciplinar.",
+        "Social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Forman parte del Servicio de Atención a Familias en recursos residenciales:",
+      "options": [
+        "El Centro Residencial Santa María del Parral.",
+        "Las Viviendas de Integración Social.",
+        "Los Centros de Primera Acogida."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Servicio de Atención a familias en recursos residenciales se presta mediante Convenio:",
+      "options": [
+        "Con Cruz Roja.",
+        "Con Grupo 5.",
+        "Con Caritas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Espacio de Alojamiento EMMA ofrece acogida a mujeres con hijos e hijas que se encuentran en situación de vulnerabilidad:",
+      "options": [
+        "Menores de cuatro años.",
+        "Menores de cinco años.",
+        "Menores de seis años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se puede acceder a los Servicios de Atención a Familias en Recursos Residenciales:",
+      "options": [
+        "A través de los Servicios Sociales de Atención Social Primaria.",
+        "A través de los Centros de Atención a la Infancia.",
+        "Ambas opciones son correctas. -- 4 of 17 -- TS. Ayuntamiento de Madrid. Página - 5 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El tiempo máximo de estancia en las Viviendas de Integración Social en su modalidad de alojamiento para familias en emergencia habitacional con acompañamiento social a determinar intensidad tras el diagnóstico es de:",
+      "options": [
+        "Un año.",
+        "Dos años.",
+        "No tiene un período limitado de estancia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de las Viviendas de Integración Social encontramos:",
+      "options": [
+        "El Centro Residencial Jubileo 2.000.",
+        "El Centro Residencial Sínodo 2.005.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a las VIS, señala la opción incorrecta:",
+      "options": [
+        "Es necesaria la implicación de los Servicios Sociales Públicos en la fase de salida o alta para la búsqueda de alternativa de vivienda.",
+        "Debe mantener el seguimiento el Centro de Servicios Sociales que correspondiera a la familia mientras su estancia dura en el recurso.",
+        "No es necesario que las familias aporten ningún ingreso mínimo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El sistema de notificación que gestiona el Samur-Protección Civil con la Dirección General de Familia e Infancia, trata de asegurar la valoración y atención por parte de los servicios municipales de:",
+      "options": [
+        "Situaciones de sospecha de maltrato infantil.",
+        "Situaciones de sospecha de situaciones de pobreza familiar extrema.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las \tnotificaciones \tdel \tSamur-Protección \tCivil \tde \tlos \tcasos \tde \tsospecha \tde \tmaltrato \ty desprotección se realizan en primera instancia:",
+      "options": [
+        "Al Área de Gobierno.",
+        "Al Centro de Servicios Sociales correspondiente.",
+        "Al Centro de Atención a la Infancia correspondiente."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La experiencia de los Centros de Ocio para Adolescentes se desarrolla mediante una perspectiva:",
+      "options": [
+        "Multidisciplinar.",
+        "Autogestionada.",
+        "Terapéutica. -- 5 of 17 -- TS. Ayuntamiento de Madrid. Página - 6 - de 17"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál es el perfil de edad de los Centros de Ocio para Adolescentes?:",
+      "options": [
+        "Adolescentes de 12 a 18 años.",
+        "Adolescentes de 13 a 17 años.",
+        "Adolescentes de 12 a 17 años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son objetivos de los Centros de Ocio para Adolescentes:",
+      "options": [
+        "Promover un espacio seguro que permita el desarrollo de actividades de ocio saludable.",
+        "Favorecer la participación de los adolescentes en la vida social y en la toma de decisiones que les afectan.",
+        "Son correctas las opciones a y b."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Centros de Ocio para Adolescentes:",
+      "options": [
+        "Cuentan con la presencia de una/un trabajador/a social que organiza las actividades que se van a desarrollar.",
+        "Posibilitan un espacio de comunicación donde priman los hábitos saludables y el desarrollo de una personalidad participativa, colaboradora y creativa.",
+        "Son correctas las opciones a y b."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Servicio de Educación Social es un recurso que complementa las actuaciones llevadas a cabo:",
+      "options": [
+        "Desde los Centros Municipales de Servicios Sociales.",
+        "Desde los Centros de Atención a la Infancia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son competencias del Servicio de Educación Social:",
+      "options": [
+        "Asesorar sobre la crianza y educación de los hijos/as.",
+        "Mejorar la convivencia familiar y disminuir las dificultades y problemas relacionales, de integración o de aislamiento social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del Servicio de Educación Social se elabora un Proyecto Socioeducativo Familiar:",
+      "options": [
+        "Al inicio de la intervención.",
+        "Al mes de iniciar la intervención.",
+        "A los cuatro meses de iniciar la intervención."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Desde el Servicio de Educación Social no se presta:",
+      "options": [
+        "El servicio de atención a las familias en su domicilio.",
+        "El servicio de acompañamiento a las familias.",
+        "El servicio de atención en grupos socioterapéuticos. -- 6 of 17 -- TS. Ayuntamiento de Madrid. Página - 7 - de 17"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los profesionales del Servicio de Educación Social se coordinan:",
+      "options": [
+        "Directamente con los profesionales de los Centros de Servicios Sociales.",
+        "Mediante su asistencia, cuando es necesario, a los ETMFs y a las CAFs.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Programa ASPA está orientado a compensar:",
+      "options": [
+        "Déficits personales, familiares y sociales.",
+        "Déficits personales, psicológicos y sociales.",
+        "Déficits personales, psicológicos y económicos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "ASPA desarrolla actuaciones:",
+      "options": [
+        "De carácter socioeducativo y de acompañamiento prelaboral.",
+        "De apoyo para favorecer la autonomía personal y el tránsito a la vida adulta.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Programa ASPA se desarrolla a través:",
+      "options": [
+        "De seis sedes.",
+        "De siete sedes.",
+        "De ocho sedes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Proyecto de apoyo socioeducativo de ASPA se dirige a:",
+      "options": [
+        "Adolescentes entre 12 y 18 años.",
+        "Adolescentes entre 14 y 18 años.",
+        "Adolescentes y jóvenes de entre 16 y 21 años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Programa Quédat.com:",
+      "options": [
+        "Se realiza a través de actividades de educación de calle y dinamización de espacios.",
+        "Va dirigido a jóvenes de 14 a 20 años.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    }
+  ]
+}

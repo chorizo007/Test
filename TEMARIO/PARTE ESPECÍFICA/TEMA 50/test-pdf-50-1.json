@@ -1,0 +1,546 @@
+{
+  "title": "Tema 50 - Test del PDF: Atención social a las adicciones",
+  "sourcePdf": "50-Tema 50. Test . Atención social a las adicciones..pdf.txt",
+  "questions": [
+    {
+      "q": "¿En qué año abre el Ayuntamiento de Madrid el primer dispositivo de atención a las drogodependencias?:",
+      "options": [
+        "En 1.977.",
+        "En 1.982.",
+        "En 1.987."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Ayuntamiento de Madrid aprueba el primer Plan Municipal contra las Drogas:",
+      "options": [
+        "En 1.980.",
+        "En 1.983.",
+        "En 1.988."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El quinquenio 1.996-2.000 se va a caracterizar:",
+      "options": [
+        "Porque se ponen en marcha los programas de prevención.",
+        "Porque se ponen en marcha los programas de sustitutivos de opiáceos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Madrid Salud no tiene como finalidad la gestión de las políticas municipales en materia de:",
+      "options": [
+        "Salud Pública.",
+        "Drogodependencias y otros trastornos adictivos.",
+        "Prevención de las discapacidades."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El primer nivel de atención en materia de drogodependencias se caracteriza por:",
+      "options": [
+        "La atención ambulatoria.",
+        "La atención en proximidad.",
+        "La atención comunitaria."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El primer nivel de atención en materia de drogodependencias:",
+      "options": [
+        "Tiene como objetivo principal la detección y captación de personas con adicciones.",
+        "Interviene con personas que no acceden a los centros de tratamiento ambulatorio.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el primer nivel las intervenciones se van a centrar:",
+      "options": [
+        "En los procesos de deshabituación.",
+        "En los procesos de inserción socio laboral.",
+        "En la reducción de daños. -- 2 of 11 -- TS. Ayuntamiento de Madrid. Página - 3 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del primer nivel de atención vamos a encontrar:",
+      "options": [
+        "Unidad Móvil de Reducción del Daño Madroño.",
+        "Programa de Mediación Comunitaria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se consideran Centros Ambulatorios de segundo nivel:",
+      "options": [
+        "Centros de Atención a las Adicciones.",
+        "Centros Concertados de Atención a las Adicciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los CAD y los CCAD son centros:",
+      "options": [
+        "De carácter biopsicosocial.",
+        "De carácter psicosocial.",
+        "De carácter sociosanitario."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a los recursos en drogodependencias de segundo nivel podemos señalar que (indica la opción incorrecta):",
+      "options": [
+        "Actúan como el eje de intervención integral de las personas en tratamiento.",
+        "Se diseña y coordina el plan de intervención individualizada con cada paciente.",
+        "Se interviene desde la perspectiva de reducción de riesgos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A los recursos de tercer nivel se accede por derivación (señala la opción incorrecta):",
+      "options": [
+        "De los CAIDs.",
+        "De los CADs.",
+        "De los CCADs."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala la opción incorrecta en relación a los recursos de tercer nivel:",
+      "options": [
+        "Prestan una atención en áreas específicas, durante un tiempo ilimitado, que no puede ser ofertada desde los recursos de segundo nivel.",
+        "Mantienen una coordinación permanente con los Centros de Atención a las Adicciones para facilitar la consecución de objetivos terapéuticos.",
+        "Derivan de nuevo a los pacientes a los centros de referencia una vez finalizada su intervención."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a los Centros de Atención a las Adicciones:",
+      "options": [
+        "Hay 7 CADs y 3 CCADs.",
+        "Hay 6 CADs y 4 CCADs.",
+        "Hay 3 CADs y 7 CCADs. -- 3 of 11 -- TS. Ayuntamiento de Madrid. Página - 4 - de 11"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Centro de Atención Básica Sociosanitaria:",
+      "options": [
+        "Es un recurso residencial.",
+        "Ofrece alimentación básica, reducción de daños y riesgos, intervenciones sanitarias básicas, acompañamientos …",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuántos Centros Concertados de Atención a las Adicciones hay?:",
+      "options": [
+        "1 CCAD.",
+        "2 CCAD.",
+        "3 CCAD."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es un recurso de apoyo al tratamiento y a la reinserción:",
+      "options": [
+        "El Centro de Patología Dual.",
+        "La Unidad Móvil “Madroño”.",
+        "El Servicio de Asesoramiento a Jueces e Información al detenido drogodependiente."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Programa Istmo está especializado:",
+      "options": [
+        "En la atención a población drogodependiente muy cronificada.",
+        "En la atención a mujeres con problemas de drogodependencias.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Unidad Móvil “Madroño”:",
+      "options": [
+        "Previene el desarrollo de enfermedades asociadas a la drogodependencia.",
+        "Facilita la captación y derivación a otros recursos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Desde la Unidad Móvil “Madroño” se prestan servicios básicos:",
+      "options": [
+        "De atención sanitaria.",
+        "De alimentación y ropa.",
+        "Además de las opciones anteriores, de higiene."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son servicios prestados desde la Unidad Móvil “Madroño”:",
+      "options": [
+        "Orientación formativo-laboral.",
+        "Atención psiquiátrica de bajo umbral.",
+        "Ambas opciones son falsas. -- 4 of 11 -- TS. Ayuntamiento de Madrid. Página - 5 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Desde el Programa Itsmo se ofrece:",
+      "options": [
+        "Atención a la población inmigrante con adicciones.",
+        "Atención a la población sin hogar con adicciones.",
+        "Atención a la población femenina con adicciones."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Programa de Mediación Comunitaria pretende:",
+      "options": [
+        "Disminuir la conflictividad relacionada con la apertura de centros dirigidos a población drogodependiente.",
+        "Disminuir la conflictividad relacionada con la presencia de drogodependientes reunidos en determinadas zonas de la ciudad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Unidad Hospitalaria de desintoxicación en alcohol:",
+      "options": [
+        "Es un dispositivo de primer nivel.",
+        "Uno de sus objetivos es favorecer la motivación para la continuidad del tratamiento de modo ambulatorio.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El tiempo de estancia aproximado en la Unidad Hospitalaria de desintoxicación en alcohol es:",
+      "options": [
+        "7 días.",
+        "14 días.",
+        "21 días."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Centros de Día intervienen con:",
+      "options": [
+        "Población adicta sin alternativas de ocio y tiempo libre.",
+        "Población adicta con problemas de aislamiento social y falta de apoyo familiar o red social.",
+        "Población adicta con importante deterioro socio-sanitario."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Centros de Día ofertan servicios:",
+      "options": [
+        "Socio-sanitarios.",
+        "Formativos, educativos y de ocio.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El recurso convivencial terapéutico para jóvenes y adolescentes está orientado:",
+      "options": [
+        "A menores de 25 años.",
+        "A menores de 23 años.",
+        "A menores de 21 años. -- 5 of 11 -- TS. Ayuntamiento de Madrid. Página - 6 - de 11"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Desde el recurso convivencial para jóvenes y adolescentes:",
+      "options": [
+        "Se lleva a cabo la desintoxicación de aquellas personas que lo precisen en colaboración con los CAD y los CCAD.",
+        "Se realiza un programa personalizado de deshabituación con cada paciente.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Entre la oferta de Comunidades Terapéuticas vamos a encontrar:",
+      "options": [
+        "Comunidades Terapéuticas para pacientes con Patología Dual.",
+        "Comunidades Terapéuticas para pacientes crónicos y/o con deterioro cognitivo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Comunidades Terapéuticas ofrecen, entre sus servicios:",
+      "options": [
+        "Desintoxicación.",
+        "Dispensación de metadona y otros fármacos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El tiempo de estancia en la Unidad Hospitalaria de Patología Dual:",
+      "options": [
+        "Es un tiempo mínimo de estancia de 3 semanas y máximo de 3 meses.",
+        "Es un tiempo mínimo de estancia de 4 semanas y máximo de 4 meses.",
+        "Es un tiempo mínimo de estancia de 6 semanas y máximo de 6 meses."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la Unidad Hospitalaria de Patología Dual:",
+      "options": [
+        "Se ofrece un abordaje terapéutico de la adicción, pero no de la psicopatología concomitante.",
+        "Se ofrece un abordaje terapéutico de la psicopatología concomitante, pero no de la adicción.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Servicio de Orientación Laboral diseña itinerarios orientados hacia:",
+      "options": [
+        "El autoempleo.",
+        "El empleo protegido.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El SAJIAD es un servicio de atención:",
+      "options": [
+        "A drogodependientes detenidos.",
+        "A drogodependientes presos.",
+        "A drogodependientes con enfermedades terminales. -- 6 of 11 -- TS. Ayuntamiento de Madrid. Página - 7 - de 11"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La atención a la demanda inicial en los CADs se realiza mediante (señala la opción incorrecta):",
+      "options": [
+        "La recepción.",
+        "La acogida.",
+        "El asesoramiento."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es una herramienta de gran utilidad en las primeras fases de la intervención:",
+      "options": [
+        "La inclusión en las entrevistas de la familia del paciente.",
+        "La entrevista motivacional breve.",
+        "Mantener en las entrevistas una carga emocional alta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El trabajador social colaborará:",
+      "options": [
+        "En la evaluación multidimensional.",
+        "En el diseño del Plan Personalizado de Intervención (PPI).",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuántos ejes se van a trabajar en el PPI?:",
+      "options": [
+        "5 ejes.",
+        "6 ejes.",
+        "7 ejes."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el ámbito comunitario las trabajadoras sociales de los CAD:",
+      "options": [
+        "Podrán participar en los ETMFs y en las CAFs.",
+        "Podrán trabajar en red con el tejido asociativo de los distritos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el grupo de acogida para pacientes y familiares de los CAD se plantean como objetivos (señala la opción incorrecta):",
+      "options": [
+        "Reconvertir las demandas no ajustadas a la realidad.",
+        "Facilitar la adherencia al tratamiento y minimizar los abandonos.",
+        "Potenciar el acceso a recursos residenciales de tratamiento."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son perfiles de los participantes de los grupos terapéuticos con problemas de alcohol:",
+      "options": [
+        "Pacientes con abuso o dependencia del alcohol, aunque no se encuentren en situación de abstinencia.",
+        "No padecer patología psiquiátrica que interfiera en el funcionamiento del grupo.",
+        "Ambas opciones son correctas. -- 7 of 11 -- TS. Ayuntamiento de Madrid. Página - 8 - de 11"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de los CAD se van a desarrollar grupos específicos para pacientes con problemas de consumo de (señala la opción incorrecta):",
+      "options": [
+        "MDMA.",
+        "THC.",
+        "Cocaína."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El grupo terapéutico para pacientes sin hogar se plantea:",
+      "options": [
+        "Lograr que los pacientes adquieran conocimientos básicos de educación para la salud.",
+        "Lograr que los pacientes inicien procesos de mejora de su empleabilidad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El grupo terapéutico de familiares de adolescentes y jóvenes interviene con familiares de pacientes en tratamiento en el CAD:",
+      "options": [
+        "Menores de 30 años.",
+        "Menores de 25 años.",
+        "Menores de 20 años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son objetivos del Protocolo de intervención desde el Trabajo Social en los CAD publicado en el año 2.012:",
+      "options": [
+        "Homogeneizar y ajustar las aportaciones que se realizan desde el área social al proceso de atención integral a las drogodependencias.",
+        "Facilitar la tarea de las trabajadoras sociales, aportando diferentes metodologías y estrategias y recopilando experiencias de buenas prácticas en la intervención social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el ámbito de las adicciones las siglas “PPI” hacen referencia a:",
+      "options": [
+        "Plan personalizado de intervención.",
+        "Programa personalizado de intervención.",
+        "Proyecto personalizado de intervención."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El PPI debe ser consensuado:",
+      "options": [
+        "Siempre con el paciente.",
+        "Siempre con la familia.",
+        "Con el paciente y, a veces, con la familia. -- 8 of 11 -- TS. Ayuntamiento de Madrid. Página - 9 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del eje 2 “Psicopatología” dentro del PPI no vamos a encontrar como objetivo específico:",
+      "options": [
+        "Prevenir y controlar las patologías asociadas e/o inducidas por el consumo de drogas para mejorar la calidad de vida.",
+        "Reducir el nivel de ansiedad patológico.",
+        "Minimizar el riesgo de suicidio."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son instrumentos de apoyo utilizados en el PPI dentro del eje familiar:",
+      "options": [
+        "El genograma.",
+        "La visita a domicilio.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala cual de las siguientes opciones corresponde a la Ley sobre Drogodependencias y otros Trastornos Adictivos de la Comunidad de Madrid:",
+      "options": [
+        "La Ley 5/2.000, de 27 de junio.",
+        "La Ley 5/2.002, de 27 de junio.",
+        "La Ley 5/2.005, de 27 de junio."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Si hablamos del Centro “El Madroño” nos estamos refiriendo:",
+      "options": [
+        "Al Centro de Atención Básica Sociosanitaria.",
+        "A la Unidad Móvil de Reducción del Daño.",
+        "Al Programa de Mediación Comunitaria."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se realizan servicios de intercambio de jeringuillas, distribución de preservativos, papel de aluminio …:",
+      "options": [
+        "Desde la Unidad Móvil de Reducción del Daño.",
+        "Desde el Centro de Atención Básica Sociosanitaria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A la Unidad Hospitalaria de desintoxicación de alcohol se accede:",
+      "options": [
+        "Desde los centros de primer y segundo nivel de la red.",
+        "Exclusivamente desde los centros de segundo nivel de la red.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El tiempo de estancia en las Comunidades Terapéuticas es:",
+      "options": [
+        "De 3 meses.",
+        "De 6 meses.",
+        "De 12 meses. -- 9 of 11 -- TS. Ayuntamiento de Madrid. Página - 10 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son recursos convivenciales de apoyo al tratamiento y a la reinserción (señala la opción incorrecta):",
+      "options": [
+        "Las comunidades terapéuticas.",
+        "Los recursos de auto gestión.",
+        "Los recursos de apoyo al tratamiento para personas sin hogar."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de la tipología de Pisos de Apoyo a la Reinserción podemos señalar:",
+      "options": [
+        "Los Pisos de apoyo a la desintoxicación.",
+        "Los Pisos de patología dual.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El tiempo de estancia de los pisos de reinserción de nivel básico es:",
+      "options": [
+        "De 12 meses.",
+        "De 9 meses.",
+        "De 6 meses."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El tiempo de estancia de los pisos de reinserción de autogestión es:",
+      "options": [
+        "De 12 meses.",
+        "De 9 meses.",
+        "De 6 meses."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Unidades de Farmacia ofrecerán la dispensación de:",
+      "options": [
+        "Sustitutivos de opiáceos.",
+        "Sustitutivos del alcohol.",
+        "Sustitutivos del cannabis. -- 10 of 11 -- TS. Ayuntamiento de Madrid. Página - 11 - de 11 1.- C, p. 3 6.- C, p. 6 11.- C, p. 7 2.- C, p. 3 7.- C, p. 6 12.- A, p. 7 3.- B, p. 4 8.- C, p. 7 13.- A, p. 8 4.- C, p. 4 9.- C, p. 7 14.- A, p. 8 5.- B, p. 6 10.- C, p. 7 15.- B, p. 8 16.- C, p. 8 21.- C, p. 10 26.- C, p. 14 17.- B, p. 9 22.- A, p. 9 27.- C, p. 14 18.- C, p. 9 23.- C, p. 12 28.- A, p. 14 19.- C, p. 10 24.- B, p. 13 29.- C, p. 14 20.- C, p. 10 25.- B, p. 13 30.- C, p. 15 31.- C, p. 15 36.- C, p. 24 41.- C, p. 32 32.- A, p. 16 37.- B, p. 24 42.- B, p. 32 33.- C, p. 16 38.- C, p. 25 43.- A, p. 33 34.- C, p. 21 39.- C, p. 26 44.- A, p. 33 35.- A, p. 22 40.- C, p. 25 45.- B, p. 35 46.- C, p. 24 51.- B, p. 6 56.- A, p. 18 47.- B, p. 25 52.- B, p. 7 57.- B, p. 19 48.- C, p. 25 53.- C, p. 10 58.- B, p. 19 49.- A, p. 26 54.- B, p. 13 59.- C, p. 19 50.- C, p. 27 55.- C, p. 16 60.- A, p. 19 Plantilla de respuestas -- 11 of 11 --"
+      ],
+      "correct": 0
+    }
+  ]
+}

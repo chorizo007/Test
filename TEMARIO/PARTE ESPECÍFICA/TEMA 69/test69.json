@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 69: Calidad y cartas de servicios",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "El concepto de calidad aparece a principios del siglo XX:",
+      "options": [
+        "En el ámbito de las ONGs.",
+        "En el ámbito de la empresa privada.",
+        "En el ámbito de las administraciones."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podemos considerar como un antecedente legislativo en el desarrollo de la calidad en nuestro país:",
+      "options": [
+        "A la Constitución.",
+        "A la Ley 30/1.992.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Podemos considerar como avances de la LRAJ-PAC:",
+      "options": [
+        "El reconocimiento de la Administración como entidad prestadora de servicios.",
+        "La simplificación de los procedimientos administrativos y la instauración del uso de las tecnologías de la información.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Ayuntamiento de Madrid inició un proceso de modernización de la organización municipal que tenía como fin último:",
+      "options": [
+        "Acercarse a la ciudadanía.",
+        "Mejorar la eficiencia de los servicios privados.",
+        "Confluir con los parámetros de calidad de otras capitales europeas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuál \tde \tlos \tsiguientes \tmodelos \tde \tcalidad \tse \tbasa \tcomo \tconcepto \tfundamental \ten \tla autoevaluación:",
+      "options": [
+        "Normas ISO.",
+        "Modelo CAF.",
+        "Modelo EFQM."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son principios básicos del modelo de calidad implantado por el Ayuntamiento de Madrid (señala la opción incorrecta):",
+      "options": [
+        "La orientación al gobierno municipal.",
+        "El compromiso de la dirección.",
+        "La implicación y participación activa del personal. -- 2 of 14 -- TS. Ayuntamiento de Madrid. Página - 3 - de 14"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuál de los siguientes conceptos haría referencia al significado actual de la “calidad”:",
+      "options": [
+        "Calidad sostenible.",
+        "Calidad transparente.",
+        "Calidad total."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son proyectos que permiten medir y evaluar la percepción ciudadana y el nivel de calidad de los servicios prestados, dentro de los instrumentos previstos en el Observatorio de la Ciudad:",
+      "options": [
+        "El Sistema de Evaluación de la Percepción Ciudadana.",
+        "El Sistema de Sugerencias y Reclamaciones.",
+        "Además de las opciones anteriores, el Sistema de Indicadores Clave y de Indicadores de Gestión."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es un instrumento para facilitar el acceso a los servicios prestados y establecer y comunicar estándares y compromisos de calidad:",
+      "options": [
+        "El Modelo EFQM.",
+        "El Sistema de Sugerencias y Reclamaciones.",
+        "Las Cartas de Servicios."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Normas ISO 9.000:",
+      "options": [
+        "Son un modelo basado en los resultados.",
+        "Incorporan la medición de la satisfacción de los clientes como referencia para la mejora.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la afirmación correcta en relación al modelo EFQM:",
+      "options": [
+        "Es un modelo norteamericano que, posteriormente es aplicado en Europa.",
+        "Se trata de un modelo normativo.",
+        "Este modelo consta de dos partes: un conjunto de reglas y un conjunto de criterios."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La denominada “lógica REDER” está relacionada:",
+      "options": [
+        "Con el benchmarcking.",
+        "Con las normas ISO.",
+        "Con el Modelo EFQM."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Cartas de Servicios son (señala la opción incorrecta):",
+      "options": [
+        "Documentos a través de los cuáles los funcionarios y empleados públicos (…)",
+        "(…) manifiestan qué servicios presta la organización y con qué niveles de calidad (…)",
+        "(…) convirtiéndose así en compromisos frente a los destinatarios de sus servicios. -- 3 of 14 -- TS. Ayuntamiento de Madrid. Página - 4 - de 14"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se consideran destinatarios de las Cartas de Servicios del Ayuntamiento de Madrid:",
+      "options": [
+        "La ciudadanía.",
+        "Las unidades administrativas de la organización municipal.",
+        "Además de las opciones anteriores, los empleados públicos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son objetivos de las Cartas de Servicios (señala la opción incorrecta):",
+      "options": [
+        "Reducir los gastos innecesarios en la gestión de los servicios públicos.",
+        "Mejorar la calidad de los servicios prestados por el Ayuntamiento de Madrid.",
+        "Fomentar el compromiso de los empleados municipales con la calidad de los servicios y con la mejora continua de la misma."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Sistema de Cartas de Servicios del Ayuntamiento de Madrid fue aprobado mediante:",
+      "options": [
+        "Un plan específico.",
+        "Un acuerdo de la Junta de Gobierno.",
+        "Se regula mediante legislación de la Comunidad Autónoma de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En que año aprueba el Ayuntamiento de Madrid el Sistema de Cartas de Servicios?:",
+      "options": [
+        "En el año 2.009.",
+        "En el año 2.012.",
+        "En el año 2.019."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Sistema de Cartas de Servicios del Ayuntamiento de Madrid tiene como objeto:",
+      "options": [
+        "Difundir los compromisos de calidad referidos a los servicios que presta.",
+        "Establecer el marco de evaluación y mejora de los servicios municipales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La mejora de las Cartas de Servicios será acorde con el principio de:",
+      "options": [
+        "Servicio a la ciudadanía.",
+        "Eficiencia del gasto público.",
+        "Desarrollo sostenible."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las Cartas de Servicios podrán recoger, en su ámbito de aplicación:",
+      "options": [
+        "Los derechos de la ciudadanía en general.",
+        "Los derechos de los usuarios de los servicios.",
+        "Ambas opciones son correctas. -- 4 of 14 -- TS. Ayuntamiento de Madrid. Página - 5 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El ámbito de aplicación de las Cartas de Servicios serán:",
+      "options": [
+        "Todos los órganos y unidades de las Áreas de Gobierno y Distritos del Ayuntamiento de Madrid.",
+        "Todos los organismos públicos del Ayuntamiento de Madrid.",
+        "Además de las respuestas anteriores, las empresas municipales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La diferenciación entre Criterios sobre los Agentes y Criterios sobre los Resultados, la encontramos en:",
+      "options": [
+        "Las Normas ISO.",
+        "El Modelo EFQM.",
+        "Las Cartas de Servicios."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No consideramos como un objetivo de las Cartas de Servicios:",
+      "options": [
+        "Informar a la ciudadanía sobre los niveles de calidad con los que el Ayuntamiento se compromete en la prestación de servicios.",
+        "Aumentar el grado de satisfacción de la ciudadanía con los servicios prestados.",
+        "Crear un espacio de entendimiento y colaboración entre los diferentes grupos políticos representados en el municipio."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podemos considerar las Cartas de Servicios como:",
+      "options": [
+        "Una oportunidad para reflexionar, tomar decisiones e introducir cambios.",
+        "Una oportunidad para detectar las responsabilidades personales en el incumplimiento de los servicios municipales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Decimos que las Cartas de Servicios tienen una “vertiente pedagógica”, ya que:",
+      "options": [
+        "Informan y ayudan a la ciudadanía a comprender mejor el sentido y valor de los servicios que se reciben.",
+        "Permite que esos servicios sean apreciados y estimados por la ciudadanía.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La decisión de elaborar una Carta de Servicios podrá venir planteada:",
+      "options": [
+        "Por el titular del órgano directivo competente.",
+        "Por el Concejal del Área de Gobierno de Hacienda y Administración Pública.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Grupo de Redacción y Gestión de la Carta de Servicios estará formado por un máximo de:",
+      "options": [
+        "8 personas.",
+        "10 personas.",
+        "12 personas. -- 5 of 14 -- TS. Ayuntamiento de Madrid. Página - 6 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Entre los “datos de carácter general” de las Cartas de Servicios no se incluyen:",
+      "options": [
+        "Los datos identificativos de la unidad prestadora del servicio.",
+        "La descripción general de las competencias del órgano y de la unidad.",
+        "La referencia a la normativa reguladora relevante de las prestaciones y servicios incluidos en la Carta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Entre los “compromisos de calidad” que recogen las Cartas de Servicios, podemos señalar:",
+      "options": [
+        "Los plazos previstos.",
+        "Los sistemas de comunicación e información.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No es un dato complementario en las Cartas de Servicios:",
+      "options": [
+        "El personal que presta los servicios.",
+        "Los medios de transporte.",
+        "La información de los costes del servicio."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Quién impulsa el Sistema de Cartas de Servicios colaborando en su elaboración, implantación, seguimiento y evaluación?:",
+      "options": [
+        "El Alcalde.",
+        "La Junta de Gobierno.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El informe que elabora la Dirección General de Calidad y Atención al Ciudadano, al finalizar la elaboración de una Carta de Servicios, es:",
+      "options": [
+        "Facultativo y vinculante.",
+        "Vinculante.",
+        "Preceptivo y no vinculante."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los ciudadanos pueden participar en la elaboración de las Cartas de Servicios:",
+      "options": [
+        "A través de las sugerencias y reclamaciones presentadas.",
+        "A través de estudios de opinión.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las Cartas de Servicios son aprobadas:",
+      "options": [
+        "Mediante Acuerdo del Alcalde.",
+        "Mediante Acuerdo de la Junta de Gobierno.",
+        "Mediante Acuerdo del Pleno. -- 6 of 14 -- TS. Ayuntamiento de Madrid. Página - 7 - de 14"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se deben elaborar informes de evaluación de las Cartas de Servicios:",
+      "options": [
+        "Con una periodicidad anual.",
+        "Con una periodicidad trianual.",
+        "No se señala una periodicidad concreta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cada cuántos años se debe recoger en el informe de evaluación de las Cartas de Servicios la opinión y grado de satisfacción de los usuarios?:",
+      "options": [
+        "Cada año.",
+        "Cada tres años.",
+        "Cada cinco años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La revocación de una Carta de Servicios se podrá producir:",
+      "options": [
+        "Si no proceden medidas correctoras.",
+        "Si las medidas correctoras no permiten resolver la situación planteada.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cómo se denomina el Documento que va a preparar el texto de la Carta de Servicios?:",
+      "options": [
+        "Documento Matriz.",
+        "Documento Fuente.",
+        "Documento de Trabajo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las Cartas de Servicios tienen:",
+      "options": [
+        "Una vertiente interna y una vertiente externa.",
+        "Una vertiente teórica y una vertiente práctica.",
+        "Una vertiente política y una vertiente técnica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Acuerdo de la Junta de Gobierno por el que se aprueban las Cartas de Servicios:",
+      "options": [
+        "Será siempre publicado en el Boletín del Ayuntamiento de Madrid.",
+        "Únicamente se publican en el BOAM las Cartas de Servicios de las Áreas de Gobierno.",
+        "No es necesaria su publicación en el BOAM."
+      ],
+      "correct": 0
+    }
+  ]
+}

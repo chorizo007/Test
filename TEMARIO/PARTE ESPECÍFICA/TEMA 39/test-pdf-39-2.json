@@ -1,0 +1,906 @@
+{
+  "title": "Tema 39 - Test del PDF: Legislación sobre infancia",
+  "sourcePdf": "39-Tema 39. Test . Ley Protección Menor..pdf.txt",
+  "questions": [
+    {
+      "q": "¿Cuál de las siguientes Leyes de modificación del sistema de protección a la infancia y a la adolescencia es una Ley Orgánica?:",
+      "options": [
+        "La Ley 10/2.015.",
+        "La Ley 26/2.015.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las modificaciones realizadas sobre la L.O. 1/1.996 se centran en (señala la opción incorrecta):",
+      "options": [
+        "La adaptación de los principios de la actuación administrativa a la situación de crisis económica que ha afectado especialmente a las familias más vulnerables.",
+        "La necesidad de dar respuesta a las nuevas necesidades que presenta la infancia y la adolescencia en España.",
+        "La necesidad de revisar las instituciones del sistema de protección de la infancia y la adolescencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los menores tienen derecho a buscar, recibir y utilizar la información adecuada a su desarrollo. Para ello se prestará especial atención:",
+      "options": [
+        "A la calidad de la enseñanza básica obligatoria.",
+        "A la alfabetización digital y mediática.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los menores tienen derecho a participar plenamente:",
+      "options": [
+        "En la vida social, laboral, cultural, artística y recreativa de su entorno.",
+        "En la vida social, cultural, artística y recreativa de su entorno.",
+        "En la vida política, social, económica y cultural de su entorno."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley contempla deberes de los menores (señala la opción incorrecta):",
+      "options": [
+        "En el ámbito escolar.",
+        "En el ámbito social.",
+        "En el ámbito sanitario."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los menores deberán asumir y cumplir los deberes, obligaciones y responsabilidades de acuerdo:",
+      "options": [
+        "A su edad.",
+        "A su madurez.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los menores deben participar y corresponsabilizarse en el cuidado del hogar y en la realización de las tareas domésticas de acuerdo:",
+      "options": [
+        "Con su edad y con su nivel de autonomía personal y capacidad.",
+        "Teniendo en cuenta las características propias de cada sexo.",
+        "Ambas opciones son correctas. -- 2 of 18 -- TS. Ayuntamiento de Madrid. Página - 3 - de 18"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el ámbito escolar, los menores deben (una no es correcta):",
+      "options": [
+        "Respetar las normas de convivencia de los centros educativos.",
+        "Estudiar durante las etapas de enseñanza obligatoria.",
+        "Obtener unas buenas calificaciones académicas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Entre las diferentes formas de acoso escolar, la Ley hace referencia específica:",
+      "options": [
+        "Al acoso sexual.",
+        "Al ciberacoso.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En el ámbito social los menores deben:",
+      "options": [
+        "Respetar y conocer el medio ambiente y los animales, y colaborar en su conservación dentro de un desarrollo sostenible.",
+        "Participar en la vida familiar respetando a sus progenitores y hermanos, así como a otros familiares.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley considera como menores necesitados de especial protección a (señala la opción incorrecta):",
+      "options": [
+        "Los menores necesitados de protección internacional y los menores con discapacidad.",
+        "Los menores pertenecientes a minorías étnicas.",
+        "Los menores víctimas de abusos sexuales, explotación sexual o pornografía infantil."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para la defensa y garantía de sus derechos el menor puede:",
+      "options": [
+        "Solicitar la protección y tutela de la entidad pública.",
+        "Solicitar los recursos sociales disponibles de las Administraciones públicas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las medidas que se adopten en relación a los menores deben garantizarse con carácter colegiado e interdisciplinar y deben ser asumidas:",
+      "options": [
+        "Con carácter objetivo, parcial y garantizando la seguridad jurídica en la acción protectora.",
+        "Con carácter subjetivo, imparcial y garantizando la seguridad jurídica en la acción protectora.",
+        "Con carácter objetivo, imparcial y garantizando la seguridad jurídica en la acción protectora."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son principios rectores de la actuación de los poderes públicos en relación con los menores (señala la opción incorrecta):",
+      "options": [
+        "La supremacía del interés de la familia.",
+        "El carácter educativo de todas las medidas que se adopten.",
+        "La promoción de la participación, voluntariado y solidaridad social. -- 3 of 18 -- TS. Ayuntamiento de Madrid. Página - 4 - de 18"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ley, entre los principios rectores de la actuación de los poderes públicos, propone la accesibilidad universal:",
+      "options": [
+        "De los menores con necesidades educativas especiales.",
+        "De los menores con discapacidad.",
+        "De los menores en situación de dependencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La protección de los menores por los poderes públicos se realizará mediante:",
+      "options": [
+        "La prevención y la detección de las situaciones de riesgo.",
+        "La reparación de las situaciones de conflicto con la Ley.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En las actuaciones de protección deben primar, en todo caso (señala la opción incorrecta):",
+      "options": [
+        "Las medidas familiares frente a las residenciales.",
+        "Las medidas temporales frente a las estables.",
+        "Las medidas consensuadas frente a las impuestas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Cuando los menores se encuentren bajo la patria potestad, tutela, guarda o acogimiento de una víctima de violencia de género o doméstica, las actuaciones de los poderes públicos estarán encaminadas a garantizar el apoyo necesario para procurar la permanencia de los menores:",
+      "options": [
+        "Hasta que éstos cumplan seis años.",
+        "Hasta que éstos cumplan doce años.",
+        "Con independencia de su edad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La realización de pruebas médicas para determinar la mayoría de edad de una persona se realizarán:",
+      "options": [
+        "Teniendo en cuenta el principio de celeridad.",
+        "Teniendo en cuenta el principio de proporcionalidad.",
+        "Teniendo en cuenta el principio de solidaridad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las medidas de protección no permanentes que se adopten respecto de menores de tres años, se revisarán:",
+      "options": [
+        "Cada mes.",
+        "Cada tres meses.",
+        "Cada seis meses. -- 4 of 18 -- TS. Ayuntamiento de Madrid. Página - 5 - de 18"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Deben comunicar y prestar auxilio inmediato a los menores cuando se detecte una posible situación de maltrato, riesgo o desamparo:",
+      "options": [
+        "Toda persona.",
+        "Toda autoridad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la Ley Orgánica 1/1.996 se plantea el auxilio inmediato:",
+      "options": [
+        "De los menores en los que se detecte una situación de maltrato.",
+        "De los menores en los que se detecte una situación de riesgo.",
+        "Además de las opciones anteriores, de los menores que se encuentren en una posible situación de desamparo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En los acogimientos permanentes la revisión tendrá lugar en el primer año:",
+      "options": [
+        "Cada tres meses.",
+        "Cada seis meses.",
+        "Cada doce meses."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La actuación de los Servicios Sociales en los casos de urgencia:",
+      "options": [
+        "No estará sujeta a requisitos procedimentales.",
+        "No estará sujeta a requisitos de forma.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Entidad Pública, en cumplimiento de la obligación de prestar la atención inmediata de un menor, podrá asumir:",
+      "options": [
+        "La guarda provisional de un menor.",
+        "La guarda voluntaria de un menor.",
+        "La tutela de un menor."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuando asuma la guarda provisional del menor, se deberá comunicar:",
+      "options": [
+        "A la Entidad Pública.",
+        "Al Ministerio Fiscal.",
+        "Al Juzgado."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las medidas no permanentes adoptadas respecto de los menores mayores de 6 años serán revisadas:",
+      "options": [
+        "Cada mes.",
+        "Cada tres meses.",
+        "Cada seis meses. -- 5 of 18 -- TS. Ayuntamiento de Madrid. Página - 6 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los acogimientos permanentes deben ser revisados, a partir del segundo año:",
+      "options": [
+        "Cada 6 meses.",
+        "Cada 12 meses.",
+        "La Ley no establece ninguna periodicidad al respecto."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se considera situación de riesgo aquella en la que, a causa de circunstancias, carencias o conflictos … (señala la opción incorrecta):",
+      "options": [
+        "Familiares.",
+        "Económicos.",
+        "Educativos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En las actuaciones en situación de riesgo la intervención de la administración pública competente se dirigirá:",
+      "options": [
+        "A eliminar, reducir o compensar las dificultades que le afectan.",
+        "A valorar la necesidad de ser separado de su entorno familiar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se considera situación de riesgo la práctica discriminatoria, por parte de los responsables parentales:",
+      "options": [
+        "Por razón de género, edad o discapacidad.",
+        "Por no aceptación de orientación sexual, identidad de género o características sexuales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Será considerada situación de riesgo:",
+      "options": [
+        "El consumo habitual de drogas tóxicas o bebidas alcohólicas por las personas menores de edad.",
+        "El consumo habitual de drogas tóxicas o bebidas alcohólicas por los padres, tutores o guardadores.",
+        "El consumo habitual de drogas tóxicas o bebidas alcohólicas por las personas del entorno."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La existencia de un hermano o hermana declarado en situación de riesgo o desamparo se considera:",
+      "options": [
+        "Situación de riesgo.",
+        "Situación de desamparo.",
+        "Situación de conflicto."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La intervención en situaciones de riesgo comprende la coordinación (señala la opción incorrecta):",
+      "options": [
+        "Con los centros escolares.",
+        "Con los recursos de salud mental.",
+        "Con los servicios sociales. -- 6 of 18 -- TS. Ayuntamiento de Madrid. Página - 7 - de 18"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La valoración de la situación de riesgo conlleva la elaboración y puesta en marcha:",
+      "options": [
+        "De un proyecto de intervención social y educativo personal.",
+        "De un proyecto de intervención social y educativo del menor.",
+        "De un proyecto de intervención social y educativo familiar."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La omisión por parte de los progenitores, tutores, guardadores o acogedores, de la colaboración prevista, dará lugar:",
+      "options": [
+        "A la declaración de la situación de marginación del menor.",
+        "A la declaración de la situación de riesgo del menor.",
+        "A la declaración de la situación de desamparo del menor."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La situación de riesgo será declarada:",
+      "options": [
+        "Por los servicios sociales de atención primaria.",
+        "Por los servicios sociales de atención especializada.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La declaración de la situación de riesgo del menor implica:",
+      "options": [
+        "La previa audiencia a los progenitores, tutores, guardadores o acogedores.",
+        "La previa audiencia del menor en todo caso, sin tener en cuenta más consideraciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La declaración de riesgo tiene el carácter de:",
+      "options": [
+        "Resolución administrativa.",
+        "Dictamen profesional.",
+        "Valoración interdisciplinar."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Ante la declaración de riesgo cabe:",
+      "options": [
+        "Recurso conforme a la Ley de Enjuiciamiento Civil.",
+        "Recurso conforme a la Ley de Enjuiciamiento Penal.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se considera situación de riesgo prenatal:",
+      "options": [
+        "La falta de cuidado físico de la mujer gestante.",
+        "El consumo abusivo de sustancias con potencial adictivo.",
+        "Ambas opciones son correctas. -- 7 of 18 -- TS. Ayuntamiento de Madrid. Página - 8 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La negativa de los progenitores, tutores, guardadores o acogedores a prestar el consentimiento respecto de los tratamientos médicos necesarios para salvaguardar la vida o integridad física o psíquica de un menor constituye:",
+      "options": [
+        "Una situación de riesgo.",
+        "Una situación de desamparo.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la situación planteada en la pregunta anterior, las autoridades sanitarias deben ponerla inmediatamente en conocimiento de:",
+      "options": [
+        "La autoridad judicial.",
+        "Los Servicios Sociales.",
+        "La Entidad Pública."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Quién asume la tutela de los menores en situación de desamparo?:",
+      "options": [
+        "La Entidad Pública.",
+        "El Juez.",
+        "El Ministerio Fiscal."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cuando la Entidad Pública constate que el menor se encuentra en situación de desamparo debe asumir su tutela por ministerio de ley:",
+      "options": [
+        "Adoptando las oportunas medidas de protección.",
+        "Poniéndolo siempre en conocimiento del Juez.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se considera situación de desamparo la que se produce de hecho a causa (una no es correcta):",
+      "options": [
+        "Del incumplimiento de los deberes de protección.",
+        "Del imposible ejercicio de los deberes de protección.",
+        "Del incompleto ejercicio de los deberes de protección."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la situación de desamparo los menores quedan privados de la necesaria asistencia:",
+      "options": [
+        "Personal.",
+        "Moral.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La situación de pobreza de los progenitores, tutores o guardadores:",
+      "options": [
+        "Deberá ser tenida en cuenta para la valoración de la situación de desamparo.",
+        "Podrá ser tenida en cuenta para la valoración de la situación de desamparo.",
+        "No podrá ser tenida en cuenta para la valoración de la situación de desamparo. -- 8 of 18 -- TS. Ayuntamiento de Madrid. Página - 9 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En ningún caso se separará a un menor de sus progenitores en razón:",
+      "options": [
+        "De una discapacidad del menor.",
+        "De una discapacidad de ambos o de alguno de los progenitores.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se considera situación de desamparo:",
+      "options": [
+        "El transcurso del plazo de guarda voluntaria.",
+        "La ausencia de escolarización.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se entiende que hay una situación de desamparo cuando se producen circunstancias graves que han sido valoradas y ponderadas conforme a los principios de:",
+      "options": [
+        "Necesidad.",
+        "Proporcionalidad.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La situación de desamparo por riesgo para la salud mental del menor, su integridad moral y el desarrollo de su personalidad puede deberse:",
+      "options": [
+        "Al maltrato psicológico continuado.",
+        "A la falta de atención grave y crónica de sus necesidades afectivas por parte de progenitores, tutores o guardadores.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En caso de traslado permanente de residencia de un menor sujeto a una medida de protección desde la Comunidad Autónoma que la adoptó a otra distinta, corresponde a ésta asumir aquella medida o adoptar la que proceda en un plazo máximo:",
+      "options": [
+        "De dos meses desde que esta última sea informada por la primera de dicho traslado.",
+        "De tres meses desde que esta última sea informada por la primera de dicho traslado.",
+        "De seis meses desde que esta última sea informada por la primera de dicho traslado."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En los supuestos en los que se detecte una situación de posible desprotección de un menor de nacionalidad española que se encuentre fuera del territorio nacional, para su protección en España será competente:",
+      "options": [
+        "La Entidad Pública correspondiente a la Comunidad Autónoma en la que residan los progenitores o tutores del menor.",
+        "La Entidad Pública correspondiente a la Comunidad Autónoma con la cual el menor o sus familiares tuvieren mayores vínculos.",
+        "La Entidad Pública de la Comunidad Autónoma en la que el menor o sus familiares hubieran tenido su última residencia habitual. -- 9 of 18 -- TS. Ayuntamiento de Madrid. Página - 10 - de 18"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En los supuestos en los que se detecte una situación de posible desprotección de un menor de nacionalidad española que se encuentre fuera del territorio nacional, el traslado del menor a España debe ser asumido:",
+      "options": [
+        "Por la administración estatal.",
+        "Por la administración autonómica.",
+        "Por la administración municipal."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Entidad Pública debe asumir la guarda de los menores:",
+      "options": [
+        "De los menores tutelados por encontrarse en situación de desamparo.",
+        "Cuando los progenitores o tutores no puedan cuidar de un menor por circunstancias graves y transitorias.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Puede un Juez acordar la guarda de un menor?:",
+      "options": [
+        "No, en ningún caso ya que la protección de los menores quedo desjudicializada con la Ley 21/1.987.",
+        "Sí, pero solo en casos excepcionalmente graves.",
+        "Sí, en los casos en que legalmente proceda."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La guarda voluntaria tendrá una duración máxima:",
+      "options": [
+        "De dos años.",
+        "De tres años.",
+        "La duración de la guarda voluntaria vendrá determinada por el cese de las circunstancias que la motivaron, no está sujeta a un criterio temporal cerrado."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En los supuestos de guarda voluntaria es necesario el compromiso de la familia de someterse, en su caso:",
+      "options": [
+        "A la valoración profesional.",
+        "A la intervención profesional.",
+        "A la intervención sanitaria."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Cuando la Entidad Pública asuma la tutela o guarda del menor elaborará:",
+      "options": [
+        "Un plan individualizado de protección.",
+        "Un proyecto de intervención social y educativo familiar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el caso de menores tutelados o guardados, cuando del pronóstico se derive la posibilidad de retorno a la familia de origen, se aplicará:",
+      "options": [
+        "El programa de capacitación familiar.",
+        "El programa de reinserción familiar.",
+        "El programa de reintegración familiar. -- 10 of 18 -- TS. Ayuntamiento de Madrid. Página - 11 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La competencia para aplicar el programa al que se hace referencia en la pregunta anterior, va a recaer en:",
+      "options": [
+        "Los servicios sociales generales.",
+        "Los servicios sociales especializados.",
+        "La Entidad Pública."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Cuando se proceda a la reunificación familiar, la Entidad Pública realizará:",
+      "options": [
+        "Un seguimiento posterior de apoyo a la familia del menor.",
+        "Un seguimiento posterior de control de la familia del menor.",
+        "Un seguimiento posterior de capacitación de la familia del menor."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el caso de los menores extranjeros no acompañados se procurará:",
+      "options": [
+        "La búsqueda de su familia y el restablecimiento de la convivencia familiar.",
+        "La adopción por parte de familias españolas.",
+        "Medidas de protección residenciales en las que pueda convivir con otros menores en su misma condición."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El acogimiento familiar, en razón de la vinculación del menor con la familia acogedora, podrá ser:",
+      "options": [
+        "Simple, permanente o preadoptivo.",
+        "Especializado o profesionalizado.",
+        "En familia extensa o en familia ajena."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al acogimiento familiar especializado, señala la opción incorrecta:",
+      "options": [
+        "Se desarrolla en una familia en la que alguno de sus miembros dispone de cualificación, experiencia y formación específicas.",
+        "La familia acogedora podrá percibir una compensación económica.",
+        "Se establece con la familia acogedora una relación laboral."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los acogedores familiares tienen derecho a recibir preparación, seguimiento y apoyo técnico especializado:",
+      "options": [
+        "Antes del inicio del acogimiento.",
+        "Previamente y durante el acogimiento.",
+        "Previamente, durante y al término del acogimiento."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los acogedores familiares tienen derecho a:",
+      "options": [
+        "Ser respetados por el menor acogido.",
+        "Percibir una compensación económica.",
+        "Ambas opciones son correctas. -- 11 of 18 -- TS. Ayuntamiento de Madrid. Página - 12 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Tienen derecho los acogedores familiares a relacionarse con el menor al cesar el acogimiento?:",
+      "options": [
+        "No, en ningún caso.",
+        "Sí.",
+        "Sí, pero solo si se cumplen algunos requisitos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es un deber de los acogedores familiares (señala la opción incorrecta):",
+      "options": [
+        "Asegurar la plena participación del menor en la vida familiar.",
+        "Participar en las acciones formativas que se propongan.",
+        "Facilitar al menor acogido las mismas condiciones que a los hijos biológicos o adoptados, a fin de hacer uso de derechos u obligaciones familiares durante el tiempo que el menor conviva con ellos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el acogimiento residencial se asegura la cobertura de las necesidades de la vida cotidiana de los menores adaptando el proyecto general de la residencia a las características personales de cada menor, mediante:",
+      "options": [
+        "El proyecto socio-educativo individual.",
+        "El proyecto integral individual.",
+        "El proyecto personalizado."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Todos los centros de acogimiento residencial que presten servicios dirigidos a menores en el ámbito de la protección deberán estar siempre habilitados:",
+      "options": [
+        "Funcionalmente por la administración competente.",
+        "Administrativamente por la administración local.",
+        "Administrativamente por la Entidad Pública."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Como criterio general, no se acordará el acogimiento residencial:",
+      "options": [
+        "Para menores de un año.",
+        "Para menores de dos años.",
+        "Para menores de tres años."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se considera excepción al criterio planteado en la pregunta anterior:",
+      "options": [
+        "Supuestos de imposibilidad, debidamente acreditada, de adoptar en ese momento la medida de acogimiento familiar.",
+        "Cuando esta medida no convenga el interés superior del menor.",
+        "Ambas respuestas son correctas. -- 12 of 18 -- TS. Ayuntamiento de Madrid. Página - 13 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Ejercerán funciones de inspección y supervisión de los centros y servicios de acogimiento residencial:",
+      "options": [
+        "La Entidad Pública.",
+        "El Ministerio Fiscal.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El objeto de las funciones de inspección y supervisión de los centros y servicios de acogimiento residencial es:",
+      "options": [
+        "El cumplimiento de la legislación vigente.",
+        "La protección de los derechos de los menores.",
+        "La calidad de los recursos residenciales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Ministerio Fiscal debe ejercer la vigilancia sobre:",
+      "options": [
+        "Las decisiones de acogimiento residencial que se adopten.",
+        "La inspección sobre todos los servicios y centros de acogimiento residencial.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para asegurar el cumplimiento de sus funciones en materia de inspección de los recursos residenciales, el Ministerio Fiscal puede analizar:",
+      "options": [
+        "Los Proyectos Educativos Individualizados y el Proyecto Educativo del Centro.",
+        "Además de la opción “a”, el Reglamento Interno.",
+        "Ninguna de las opciones anteriores es correcta en cumplimiento de la legislación de protección de datos personales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los programas de preparación para la vida independiente deben ofrecerse:",
+      "options": [
+        "Desde tres años antes de la mayoría de edad.",
+        "Desde dos años antes de la mayoría de edad.",
+        "El año antes a la mayoría de edad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los programas de preparación para la vida independiente deben propiciar (señala la opción incorrecta):",
+      "options": [
+        "Seguimiento socioeducativo y alojamiento.",
+        "Intervención familiar.",
+        "Apoyo psicológico y ayudas económicas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Sistema de información sobre la protección a la infancia y la adolescencia es establecido:",
+      "options": [
+        "Por las Comunidades Autónomas.",
+        "Por la Administración General del Estado.",
+        "Ambas opciones son correctas. -- 13 of 18 -- TS. Ayuntamiento de Madrid. Página - 14 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El análisis del impacto de la normativa en la situación de la infancia y la adolescencia, debe acompañar a:",
+      "options": [
+        "Los proyectos de ley y los proyectos de reglamentos.",
+        "Los anteproyectos de ley y los proyectos de reglamentos.",
+        "Las proposiciones de ley y los anteproyectos de reglamentos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué artículo del Código Civil se establece la definición de desamparo?:",
+      "options": [
+        "En el artículo 172.",
+        "En el artículo 173.",
+        "En el artículo 174."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La resolución administrativa de la situación de desamparo debe ser notificada a los progenitores, tutores o guardadores:",
+      "options": [
+        "En el plazo de 24 horas.",
+        "En el plazo de 48 horas.",
+        "En el plazo de 72 horas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La asunción de la tutela por parte de la Entidad Pública lleva consigo:",
+      "options": [
+        "La suspensión de la patria potestad o de la tutela ordinaria.",
+        "La privación de la patria potestad o de la tutela ordinaria.",
+        "La extinción de la patria potestad o de la tutela ordinaria."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Desde la notificación de la resolución administrativa de la declaración de desamparo, ¿Qué plazo tienen los progenitores para solicitar el cese de la suspensión de la patria potestad y la revocación de la declaración de la situación de desamparo?:",
+      "options": [
+        "Un año.",
+        "Dos años.",
+        "La Ley no establece un plazo cerrado."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Entidad Pública cesará la tutela en los casos en que:",
+      "options": [
+        "El menor se haya trasladado voluntariamente a otro país.",
+        "Hubieran transcurrido doce meses desde que el menor abandonara voluntariamente el centro de protección, encontrándose en paradero desconocido.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El plazo establecido para la guarda voluntaria de un menor es:",
+      "options": [
+        "De tres años.",
+        "De dos años.",
+        "De dos años, pero se puede ampliar de manera excepcional por el interés superior del menor. -- 14 of 18 -- TS. Ayuntamiento de Madrid. Página - 15 - de 18"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El ejercicio de la guarda se desarrollará (señala la opción incorrecta):",
+      "options": [
+        "Mediante acogimiento familiar.",
+        "Mediante acogimiento residencial.",
+        "Mediante adopción."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El acogimiento familiar cesará:",
+      "options": [
+        "Por resolución judicial.",
+        "Por resolución de la Entidad Pública.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según establece el Código Civil, los tipos de acogimiento familiar son:",
+      "options": [
+        "Acogimiento en familia extensa y en familia ajena.",
+        "Acogimiento familiar de urgencia, temporal y permanente.",
+        "Acogimiento simple, permanente y preadoptivo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El acogimiento familiar temporal se propondrá:",
+      "options": [
+        "Porque se prevé la reintegración del menor en su propia familia.",
+        "Porque se va adoptar una medida más estable, como puede ser un acogimiento familiar permanente o una adopción.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La duración máxima del acogimiento familiar temporal será de:",
+      "options": [
+        "Un año.",
+        "Dos años.",
+        "Tres años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Código Civil establece que es posible:",
+      "options": [
+        "La adopción de una persona mayor de edad.",
+        "La adopción de un menor emancipado.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La adopción se constituirá:",
+      "options": [
+        "Por resolución judicial.",
+        "Por resolución administrativa.",
+        "Por resolución de la Entidad Pública. -- 15 of 18 -- TS. Ayuntamiento de Madrid. Página - 16 - de 18"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la adopción, la capacidad, aptitud y motivación adecuadas para ejercer la responsabilidad parental, se denomina:",
+      "options": [
+        "Preparación.",
+        "Idoneidad.",
+        "Capacitación."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Habrán de consentir en la adopción (señala la opción incorrecta):",
+      "options": [
+        "El adoptante/s.",
+        "El adoptando mayor de doce años.",
+        "Los progenitores del adoptando."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al proceso de adopción, el adoptando menor de 12 años debe:",
+      "options": [
+        "Consentir la adopción.",
+        "Asentir a la adopción.",
+        "Ser oídos en la adopción."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se extinguen los vínculos jurídicos entre el adoptado y su familia de origen:",
+      "options": [
+        "En el acogimiento temporal.",
+        "En el acogimiento permanente.",
+        "En la adopción."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las personas adoptadas tendrán derecho a conocer los datos sobre sus orígenes biológicos:",
+      "options": [
+        "Una vez alcanzada la mayoría de edad.",
+        "Durante su minoría de edad a través de sus representantes legales.",
+        "Ambas opciones son correctas. -- 16 of 18 -- TS. Ayuntamiento de Madrid. Página - 17 - de 18 1.- C, p. 5 6.- C, p. 11 11.- B, p. 12 2.- A - 7.- A, p. 11 12.- C, p. 12 3.- B, p. 9 8.- C, p. 11 13.- C, p. 14 4.- B, p. 9 9.- B, p. 11 14.- A, p. 13-14 5.- C, p. 11 10.- B, p. 11-12 15.- B, p. 14 16.- A. p. 14 21.- C, p. 15 26.- B, p. 16 17.- B, p. 14 22.- C, p. 15 27.- C, p. 15 18.- C, p. 15 23.- B, p. 15 28.- B, p. 15 19.- A, p. 15 24.- C, p. 16 29.- B, p. 16 20.- B, p. 15 25.- A, p. 16 30.- A, p. 16 31.- C, p. 17 36.- B, p. 18 41.- C, p. 19 32.- A, p. 17 37.- C, p. 18 42.- A, p. 19 33.- A, p. 17 38.- A, p. 18 43.- A, p. 19 34.- B, p. 17 39.- A, p. 18 44.- A, p. 20 35.- C, p. 18 40.- A, p. 18 45.- A, p. 20 Plantilla de respuestas -- 17 of 18 -- TS. Ayuntamiento de Madrid. Página - 18 - de 18 46.- C, p. 20 51.- C, p. 20 56.- C, p. 22 47.- B, p. 20 52.- C, p. 21 57.- C, p. 22 48.- C, p. 20 53.- B, p. 21 58.- A, p. 22 49.- C, p. 20 54.- A, p. 21 59.- B, p. 22 50.- C, p. 20 55.- B, p. 21 60.- A, p. 22 61.- C, p. 22 66.- C, p. 23 71.- A, p. 26 62.- C, p. 22 67.- C, p. 24 72.- C, p. 27 63.- A, p. 22 68.- C, p. 24 73.- C, p. 27 64.- A, p. 22 69.- C, p. 25 74.- C, p. 27 65.- C, p. 23 70.- C, p. 25 75.- A, p. 27 76.- B, p. 27 81.- C, p. 30 86.- B, p. 36 77.- C, p. 27 82.- B, p. 31 87.- C, p. 36 78.- B, p. 27 83.- A, p. 35 88.- C, p. 37 79.- B, p. 30 84.- B, p. 35 89.- C, p. 37 80.- B, p. 30 85.- A, p. 36 90.- C, p. 38 91.- B, p. 38-39 96.- B, p. 40 92.- C, p. 39 97.- C, p. 41 93.- B, p. 38 98.- C, p. 42 94.- C, p. 39 99.- C, p. 42 95.- A, p. 40 100.- C, p. 43 -- 18 of 18 --"
+      ],
+      "correct": 2
+    }
+  ]
+}

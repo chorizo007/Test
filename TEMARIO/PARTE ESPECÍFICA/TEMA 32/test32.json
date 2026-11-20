@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 32: Salud Pública y Madrid Salud",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "Las actividades de salud pública dirigidas al control sanitario del medio ambiente, que incluyen el control de la contaminación del suelo, el agua, el aire … se incluyen en el ámbito:",
+      "options": [
+        "De la protección sanitaria.",
+        "De la promoción sanitaria.",
+        "De la prevención sanitaria."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No entran dentro de los determinantes de la salud:",
+      "options": [
+        "Los estilos de vida.",
+        "El medio ambiente.",
+        "Los Servicios Sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son fundamentos éticos de la Estrategia Salud 21:",
+      "options": [
+        "La salud es un derecho fundamental de todos los seres humanos.",
+        "La participación y responsabilidad de las personas, grupos, instituciones y comunidades en el desarrollo continuo de la salud.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo de la Constitución se reconoce el derecho a la salud?:",
+      "options": [
+        "En el artículo 42.",
+        "En el artículo 43.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Es competencia exclusiva del Estado (señala la opción incorrecta):",
+      "options": [
+        "La sanidad y la higiene.",
+        "La sanidad exterior.",
+        "La legislación farmacéutica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los municipios asumen como competencias propias (señala la opción incorrecta):",
+      "options": [
+        "La sanidad y la higiene.",
+        "La protección de la salubridad pública.",
+        "Los cementerios y las actividades funerarias."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Sistema Nacional de Salud está compuesto:",
+      "options": [
+        "Por el conjunto de servicios sanitarios de la Administración del Estado.",
+        "Por el conjunto de servicios sanitarios de la Administración del Estado, junto a los de las Comunidades Autónomas.",
+        "Por el conjunto de servicios sanitarios de la Administración del Estado, junto a los de las Comunidades Autónomas y los de las Entidades Locales. -- 2 of 14 -- TS. Ayuntamiento de Madrid. Página - 3 - de 14"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué artículo del Estatuto de Autonomía se recoge que la Comunidad de Madrid tiene competencias en materia de sanidad e higiene?:",
+      "options": [
+        "En el artículo 25.4.",
+        "En el artículo 26.4.",
+        "En el artículo 27.4."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Comunidad de Madrid asume como competencias:",
+      "options": [
+        "La sanidad e higiene.",
+        "La coordinación hospitalaria, incluida la de la Seguridad Social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año se traspasan los servicios sanitarios del Estado a la Comunidad de Madrid?:",
+      "options": [
+        "En el año 2.001.",
+        "En el año 2.002.",
+        "En el año 2.003."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Qué significa “LOSCAM”?:",
+      "options": [
+        "Ley de Organización Sanitaria de la Comunidad de Madrid.",
+        "Ley de Ordenación Sanitaria de la Comunidad de Madrid.",
+        "Ley de Orientación Sanitaria de la Comunidad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En la actualidad, “Madrid Salud”:",
+      "options": [
+        "Es un organismo autónomo.",
+        "Es una empresa pública.",
+        "Es una Dirección General, pero mantiene su antiguo nombre."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las competencias que son asumidas desde “Madrid Salud” hacen referencia a:",
+      "options": [
+        "Salud Pública.",
+        "Drogodependencias y otros trastornos adictivos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el actual organigrama municipal “Madrid Salud” está ubicada:",
+      "options": [
+        "En el Área de Gobierno de Políticas Sociales, Familia e Igualdad.",
+        "En el Área de Gobierno de Seguridad y Emergencias.",
+        "En el Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias. -- 3 of 14 -- TS. Ayuntamiento de Madrid. Página - 4 - de 14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "“Madrid Salud” ha publicado Cartas de Servicios relacionadas (señala la opción incorrecta):",
+      "options": [
+        "La prevención y el control de plagas.",
+        "Los festejos taurinos.",
+        "Consejo Sanitario en viajes y Vacunación Internacional."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El recurso fundamental de “Madrid Salud”, en materia de Salud Pública, son:",
+      "options": [
+        "Los CMS.",
+        "Los CMSc.",
+        "Los Centros Sanitarios."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los CMSc son:",
+      "options": [
+        "Centros Madrid Salud Comunitaria.",
+        "Centros Municipales Salud Climática.",
+        "Centros Municipales Salud Comunitaria."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el ámbito de la protección de la salubridad púbica, no son competencias las relacionadas con:",
+      "options": [
+        "Salud ambiental y control de vectores y plagas.",
+        "Promoción de la salud y bienestar animal.",
+        "Trastornos adictivos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el ámbito de la “Salud Ambiental” Madrid Salud desarrollar actuaciones destinadas a garantizar:",
+      "options": [
+        "Las condiciones de salubridad de las viviendas.",
+        "La promoción del ejercicio físico.",
+        "La prevención de la soledad no deseada."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Podemos definir los Centros Municipales de Salud Comunitaria (señala la opción incorrecta):",
+      "options": [
+        "Centros municipales especializados en la promoción de la salud.",
+        "Centros municipales especializados en la asistencia sanitaria.",
+        "Centros municipales especializados en la prevención de las enfermedades."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Centros Municipales de Salud Comunitaria actúan:",
+      "options": [
+        "Abordando los factores económicos relacionados con la salud y la enfermedad.",
+        "Abordando los malestares que produce la vida cotidiana.",
+        "Abordando la problemática social relacionada con la enfermedad mental. -- 4 of 14 -- TS. Ayuntamiento de Madrid. Página - 5 - de 14"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de las competencias de Madrid Salud en la promoción de la salud y el bienestar animal, podemos hacer referencia a:",
+      "options": [
+        "La acogida de animales vagabundos y abandonados.",
+        "La esterilización de animales de compañía y el fomento de la adopción.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son competencias del Organismo Autónomo Madrid Salud:",
+      "options": [
+        "La dirección, gestión, supervisión y evaluación de las actividades preventivas, sanitarias y asistenciales de los centros y establecimientos sanitarios de competencia municipal.",
+        "El control de la sanidad mortuoria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro de las competencias en materia de promoción de la salud y el bienestar animal, no es una competencia municipal:",
+      "options": [
+        "La acogida de animales vagabundos y abandonados.",
+        "El control del matadero municipal.",
+        "El Registro Municipal de Animales Potencialmente Peligros."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Organismo Autónomo Madrid Salud se compone de dos Institutos Municipales. Señala cual de las siguientes opciones no es correcta:",
+      "options": [
+        "Instituto de Salud Pública.",
+        "Instituto de Adicciones.",
+        "Instituto de Prevención y Promoción de la Salud."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El eje fundamental de la atención a los problemas y oportunidades de salud se aborda en la actualidad:",
+      "options": [
+        "Desde los Centros Municipales de Salud.",
+        "Desde los Centros Madrid Salud.",
+        "Desde los Centros Municipales de Salud Comunitaria."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los Centros Municipales de Salud Comunitaria (señala la opción incorrecta):",
+      "options": [
+        "Son centros municipales especializados en la promoción de la salud y la prevención de la enfermedad.",
+        "Su objetivo es tratar la enfermedad.",
+        "Se centran en ayudar a personas, grupos y comunidades a conseguir estilos y condiciones de vida saludables. -- 5 of 14 -- TS. Ayuntamiento de Madrid. Página - 6 - de 14"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En los CMSc vamos a encontrar plantillas multidisciplinares con profesionales (señala la opción incorrecta):",
+      "options": [
+        "De la educación social.",
+        "De la ginecología y la psiquiatría.",
+        "De la pediatría y la psicología."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Pueden acceder a los CMSc:",
+      "options": [
+        "La ciudadanía.",
+        "Asociaciones y colectivos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es una actuación desarrollada en el ámbito de la prevención de riesgos laborales en el Ayuntamiento de Madrid:",
+      "options": [
+        "La prestación de los primeros auxilios y los planes de emergencia.",
+        "La prevención de la violencia sexual.",
+        "La realización de reconocimientos médicos ginecológicos a la mujer."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para prestar atención a los/as trabajadores/as municipales contamos con:",
+      "options": [
+        "El Instituto Mariana Pineda.",
+        "El Instituto Fabiola de Mora y Aragón.",
+        "El Instituto Óscar Romero."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala la periodicidad de la Estrategia de Prevención y Promoción de la Salud, Madrid una ciudad saludable:",
+      "options": [
+        "2.020-2.023.",
+        "2.021-2.024.",
+        "2.022-2.025."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Estrategia Madrid, una ciudad saludable se fundamenta en aumentar la capacidad para incrementar el control sobre los determinantes de la salud:",
+      "options": [
+        "De los órganos municipales.",
+        "De las instituciones.",
+        "De las personas y comunidades."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Estrategia Madrid, una ciudad saludable incorpora como líneas de actuación nuevas, en relación a actuaciones anteriores, relacionadas con:",
+      "options": [
+        "La prevención del suicidio.",
+        "La alimentación sana.",
+        "La prevención de la soledad no deseada. -- 6 of 14 -- TS. Ayuntamiento de Madrid. Página - 7 - de 14"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La visión propuesta en la Estrategia Madrid, una ciudad saludable es:",
+      "options": [
+        "Promover una ciudad en la cual las personas mantengan un alto nivel de salud y bienestar potenciando su participación y corresponsabilidad en la consecución de esta situación.",
+        "Establecer una relación sólida con las redes sociales del distrito para la salud y cohesión de los barrios y ser proactivos para afrontar momentos de crisis sanitarias.",
+        "Ser una red de centros de referencia y liderazgo en la promoción de espacios de encuentro y coordinación intersectorial en salud."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son principios rectores de la Estrategia Madrid, una ciudad saludable:",
+      "options": [
+        "El enfoque de género.",
+        "El enfoque de infancia.",
+        "El enfoque ecológico."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El principio de la Estrategia Madrid, una ciudad saludable por el cual se priorizan las actuaciones en los territorios y colectivos más vulnerables, sin dejar de atender a la población en general, se denomina:",
+      "options": [
+        "Equidad en salud.",
+        "Universalismo proporcional.",
+        "Intersectorialidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son criterios metodológicos recogidos en la Estrategia Madrid, una ciudad saludable (señala la opción incorrecta):",
+      "options": [
+        "Orientación individualizada.",
+        "Atención a los determinantes sociales de la salud.",
+        "Enfoque salutogénico."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El registro que permite marcar los espacios en un entorno que se significan como fuentes de bienestar para la vida cotidiana, se denomina:",
+      "options": [
+        "Registro de activos en salud.",
+        "Mapeo de activos en salud.",
+        "Censo de activos en salud."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son objetivos generales de la Estrategia Madrid, una ciudad saludable:",
+      "options": [
+        "Contribuir a promover la salud de la población madrileña y la prevención de sus principales problemas de salud desde la detección precoz, la intervención individual, grupal y el desarrollo de la salud comunitaria.",
+        "Promover y sensibilizar sobre la presencia de la salud como un factor relevante a tener en cuenta en las políticas municipales y aportar su perspectiva en aquellos foros, comisiones o grupos de trabajo en dónde esté integrada.",
+        "Ambas opciones son correctas. -- 7 of 14 -- TS. Ayuntamiento de Madrid. Página - 8 - de 14"
+      ],
+      "correct": 2
+    }
+  ]
+}

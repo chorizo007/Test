@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 61: Intervención individual y familiar",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "Podemos considerar que la entrevista:",
+      "options": [
+        "Es una técnica exclusiva del Trabajo Social.",
+        "Es una técnica exclusiva de las ciencias que deben realizar diagnósticos explicativos de la conducta humana.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para Rogers, el objetivo fundamental de la entrevista es:",
+      "options": [
+        "El proceso emocional.",
+        "El proceso cognitivo.",
+        "El proceso conductual."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para Teresa Rosell, la entrevista busca un conocimiento del usuario:",
+      "options": [
+        "Desde la perspectiva socioeconómica.",
+        "Desde la perspectiva psicosocial.",
+        "Desde la perspectiva personal/familiar/comunitaria."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según Teresa Rosell, la entrevista tiene tres facetas. Se la puede entender como:",
+      "options": [
+        "Proceso, técnica y relación.",
+        "Medio y fin.",
+        "Método, técnica e instrumento."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Si hablamos de la entrevista como la utilización intencionada y consciente de conocimientos, nos referimos a:",
+      "options": [
+        "La entrevista como instrumento.",
+        "La entrevista como ciencia.",
+        "La entrevista como técnica."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para María José Escartín, dentro del Trabajo Social, la entrevista:",
+      "options": [
+        "Es una de las finalidades más importantes de la intervención.",
+        "Es uno de los medios fundamentales de los que se vale el trabajador social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Uno de los siguientes tipos de entrevista no responde a la clasificación de entrevista por objetivos. Se trata de:",
+      "options": [
+        "La entrevista informativa.",
+        "La entrevista de relación, seguimiento y tratamiento.",
+        "La entrevista sistémica. -- 2 of 11 -- TS. Ayuntamiento de Madrid. Página - 3 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el estilo de asesoramiento, las entrevistas pueden ser:",
+      "options": [
+        "Directivas o no directivas.",
+        "Conductuales o fenomenológicas.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la fase de presentación en la entrevista, una de las siguientes opciones no es correcta:",
+      "options": [
+        "Es fundamental retomar las cuestiones analizadas en la última entrevista.",
+        "En esta fase se elaboran y contrastan las hipótesis de trabajo.",
+        "En esta parte intentaremos que la persona se implique en la intervención."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El tiempo idóneo de duración de una entrevista en Trabajo Social, es de:",
+      "options": [
+        "Menos de media hora.",
+        "Entre 45 y 60 minutos. ….",
+        "Más de una hora."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Qué autora podemos considerar que fue la primera en sistematizar el Trabajo Social de Casos?:",
+      "options": [
+        "Beatriz Webb.",
+        "Gisela Konopka.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el genograma podemos encontrar tres tipos de información diferente. Una de las opciones no es correcta, señala cuál:",
+      "options": [
+        "Datos sobre la estructura familiar.",
+        "Datos sobre el nivel de relación con las instituciones por parte de la familia.",
+        "Datos sobre las relaciones entre los miembros de la familia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El ecomapa es una técnica que pertenece:",
+      "options": [
+        "Al modelo sistémico.",
+        "Al modelo dinámico.",
+        "Al modelo ecológico. -- 3 of 11 -- TS. Ayuntamiento de Madrid. Página - 4 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del lenguaje quinésico, estaremos atentos a:",
+      "options": [
+        "La entonación y la vocalización.",
+        "Los movimientos corporales y la disposición del cuerpo.",
+        "La distancia interpersonal y la ubicación de las personas en el espacio."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Es frecuente, dentro de la intervención social, utilizar el asesoramiento para:",
+      "options": [
+        "Mitigar las posibles fuentes de ansiedad.",
+        "Recontextualizar las diferentes situaciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para centrar una entrevista, lo más adecuado es:",
+      "options": [
+        "Utilizar preguntas cerradas.",
+        "Utilizar preguntas abiertas.",
+        "Utilizar preguntas circulares."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las técnicas orientadas a la confrontación y la acción, son las llamadas:",
+      "options": [
+        "Técnicas no directivas.",
+        "Técnicas semidirectivas.",
+        "Técnicas directivas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El fin fundamental de la utilización del contrato en la intervención social es:",
+      "options": [
+        "Facilitar la seguridad.",
+        "Propiciar cambios en las conductas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La fase en la que las partes del contrato aportan sus propios intereses para llegar a un planteamiento común, se denomina:",
+      "options": [
+        "Fase de intercambio.",
+        "Fase de negociación.",
+        "Fase de conclusión."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación a la técnica del contrato, ¿se pueden realizar reajustes en su contenido?:",
+      "options": [
+        "No, habría que realizar un nuevo contrato.",
+        "Sí, es lo habitual en este tipo de técnica.",
+        "Sí, en caso de que fuera pertinente. -- 4 of 11 -- TS. Ayuntamiento de Madrid. Página - 5 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a las historias de vida, podemos afirmar que:",
+      "options": [
+        "Son registros solicitados por el profesional.",
+        "Son registros redactados por el profesional.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de las técnicas de documentación biográfica, no se incluyen:",
+      "options": [
+        "Los documentos personales.",
+        "Los biogramas.",
+        "Los autorregistros."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los cuestionarios y los test son especialmente recomendables:",
+      "options": [
+        "Para evaluar cuestiones globales y genéricas.",
+        "Para evaluar variables concretas.",
+        "Son válidos tanto para cuestiones globales como para cuestiones concretas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El protagonista en las entrevistas realizadas mediante preguntas abiertas es:",
+      "options": [
+        "El entrevistador.",
+        "El entrevistado.",
+        "El tema de la entrevista."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Cuando hablamos de la comunicación no verbal, nos referimos a:",
+      "options": [
+        "La comunicación analógica.",
+        "La comunicación digital.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Es una característica de la entrevista en Trabajo Social, que:",
+      "options": [
+        "Es un elemento motor y motivador para el cambio.",
+        "Es la fuente principal de recopilación de información.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para establecer el orden cronológico de los acontecimientos más relevantes de un sistema familiar, podemos utilizar:",
+      "options": [
+        "Un cronograma.",
+        "Un diagrama de Pertt.",
+        "Un ecomapa. -- 5 of 11 -- TS. Ayuntamiento de Madrid. Página - 6 - de 11"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el mapa de relaciones vamos a representar:",
+      "options": [
+        "Las relaciones familiares que establece una familia.",
+        "Los apoyos sociales que tienen los miembros de una familia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son consideradas técnicas diagnósticas:",
+      "options": [
+        "El genograma.",
+        "La visita a domicilio.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podemos entender como documento más importante en la práctica del Trabajo Social:",
+      "options": [
+        "El informe social.",
+        "La ficha social.",
+        "La historia social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el informe social estamos resumiendo:",
+      "options": [
+        "La historia social.",
+        "La ficha social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Podemos reducir la arbitrariedad de un informe social:",
+      "options": [
+        "Haciéndolo muy extenso de manera que incorporemos a todos los informantes posibles.",
+        "Asegurando que el usuario y la familia están de acuerdo con los contenidos del informe.",
+        "Utilizando procedimientos de investigación válidos y fiables."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El informe social pretende:",
+      "options": [
+        "Obtener recursos sociales ya establecidos.",
+        "Promover recursos sociales que aún no se han generado.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El actual Código Deontológico del Trabajo Social afirma que el informe social es:",
+      "options": [
+        "Un dictamen científico.",
+        "Un dictamen pericial.",
+        "Ambas opciones son falsas. -- 6 of 11 -- TS. Ayuntamiento de Madrid. Página - 7 - de 11"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el Código Deontológico el informe social lo elabora y firma:",
+      "options": [
+        "Con exclusividad el trabajador social.",
+        "Lo firma con exclusividad el trabajador social, pero puede realizarlo todo el equipo.",
+        "Lo puede elaborar y firmar el trabajador social junto a otros profesionales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El informe social supone un proceso racional de interpretación que conduce a la emisión:",
+      "options": [
+        "De una afirmación moral.",
+        "De un juicio profesional.",
+        "De un dictamen psicosocial."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El informe social incluye:",
+      "options": [
+        "Una valoración.",
+        "Una propuesta de intervención.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los trabajadores sociales están obligados a presentar informes (señala la opción errónea):",
+      "options": [
+        "Siempre que se los requiera una entidad social.",
+        "Siempre que se los requiera la Administración de Justicia.",
+        "Siempre que estén relacionados con la protección de menores."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Si el usuario nos solicita el informe social:",
+      "options": [
+        "Se le debe entregar siempre que sea beneficioso para él.",
+        "Queda a la discreción del profesional y/o de la institución en la que presta sus servicios.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los datos que aporta un informe social deben ser:",
+      "options": [
+        "Pertinentes.",
+        "No excesivos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "title": "Tema 30 - Test del PDF: La vivienda en el municipio de Madrid",
+  "sourcePdf": "30-Tema 30. Test. Vivienda..pdf.txt",
+  "questions": [
+    {
+      "q": "¿En qué artículo de la Declaración Universal de los Derechos Humanos se reconoce el derecho a la vivienda?:",
+      "options": [
+        "En el artículo 23.",
+        "En el artículo 24.",
+        "En el artículo 25.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué artículo del Pacto Internacional de Derechos Económicos, Sociales y Culturales se reconoce el derecho a la vivienda?:",
+      "options": [
+        "En el artículo 11.",
+        "En el artículo 21.",
+        "En el artículo 31.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Comité de Derechos Urbanos de Naciones Unidas en su Observación General nº 4, define el concepto de:",
+      "options": [
+        "Una vivienda digna y suficiente.",
+        "Una vivienda digna y adecuada.",
+        "Una vivienda accesible y sostenible.",
+        "Una vivienda habitable."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Tienen derecho a disfrutar de una vivienda digna y adecuada:",
+      "options": [
+        "Todas las personas.",
+        "Todos los españoles.",
+        "Todos los ciudadanos.",
+        "Todos los residentes."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En que artículo de la Constitución se reconoce el derecho a la vivienda?:",
+      "options": [
+        "En el artículo 44.",
+        "En el artículo 45.",
+        "En el artículo 46.",
+        "En el artículo 47. -- 2 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 3 -"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "En la Constitución la vivienda se reconoce:",
+      "options": [
+        "Como un derecho.",
+        "Como un derecho fundamental.",
+        "Como un principio rector.",
+        "Como un deber de los poderes públicos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación a la evolución del parque residencial en la ciudad de Madrid, podemos señalar que (elige la opción incorrecta):",
+      "options": [
+        "En las últimas décadas ha aumentado considerablemente la construcción de viviendas.",
+        "Las instalaciones de las viviendas han empeorado.",
+        "El tamaño medio de las viviendas ha aumentado.",
+        "Se ha renovado una parte importante de las viviendas que estaban en mal estado."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las competencias estatales en materia de vivienda son asumidas desde:",
+      "options": [
+        "El Ministerio de Vivienda y Agenda 2.030.",
+        "El Ministerio de Vivienda Digna y Adecuada.",
+        "El Ministerio de Urbanismo y Vivienda.",
+        "El Ministerio de Vivienda y Agenda Urbana."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Las competencias en la Comunidad de Madrid en materia de Vivienda son asumidas desde:",
+      "options": [
+        "La Consejería de Vivienda, Transportes e Infraestructura.",
+        "La Consejería de Vivienda y Transportes.",
+        "La Consejería de Vivienda.",
+        "La Consejería de Vivienda y Agenda Urbana."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las competencias en materia de vivienda social en la Comunidad de Madrid son asumidas desde:",
+      "options": [
+        "La Agenda de Vivienda Social de la Comunidad de Madrid.",
+        "El Instituto de la Vivienda de la Comunidad de Madrid.",
+        "El Instituto de Realojamiento e Integración Social de la Comunidad de Madrid.",
+        "La Empresa Madrileña de la Vivienda y el Suelo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Agencia de la Vivienda Social de la Comunidad de Madrid es:",
+      "options": [
+        "Un Organismo Autónomo de carácter mercantil.",
+        "Un Organismo Autónomo de carácter administrativo.",
+        "Una Entidad sin personalidad jurídica.",
+        "Una Dirección General. -- 3 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 4 -"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son competencias de la Agencia de la Vivienda Social:",
+      "options": [
+        "La erradicación del chabolismo, el realojo y la integración social de personas y familias afectadas.",
+        "El desarrollo de acciones educativas, sociales y laborales encaminadas a la integración social y vecinal de los adjudicatarios.",
+        "El desarrollo de tareas de investigación, formativas, educativas o divulgativas para un mejor conocimiento de la evolución del chabolismo y las causas que lo generan.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "En la actual estructura municipal, las competencias en materia de vivienda son asumidas desde:",
+      "options": [
+        "El Área de Gobierno de Desarrollo Sostenible.",
+        "El Área de Gobierno de Políticas de Vivienda.",
+        "El Área de Gobierno de Urbanismo.",
+        "La Empresa Municipal de la Vivienda y el Suelo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación a la Empresa Municipal de la Vivienda y el Suelo:",
+      "options": [
+        "Se regula a través de una Carta de Servicios.",
+        "Se regula a través de unos Estatutos.",
+        "Se regula a través de un Reglamento Orgánico.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación a la Empresa Municipal de la Vivienda y el Suelo:",
+      "options": [
+        "Sus Estatutos fueron aprobados en el año 2.022.",
+        "Se constituye como una Sociedad mercantil municipal con forma de sociedad anónima.",
+        "Se aprueba su Carta de Servicios en el año 2.017.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La dirección y administración de la Empresa Municipal de la Vivienda y el Suelo está a cargo de los siguientes órganos (señala la opción incorrecta):",
+      "options": [
+        "Junta General.",
+        "Consejo de Administración.",
+        "Gerente.",
+        "Director General."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El objetivo principal de la EMVS, según su Carta de Servicios es:",
+      "options": [
+        "Facilitar el acceso a una vivienda digna y adecuada.",
+        "Adaptar las viviendas a las nuevas demandas ciudadanas y a las necesidades de los diversos colectivos madrileños.",
+        "Potenciar la innovación, la sostenibilidad y la calidad residencial.",
+        "Todas las opciones anteriores son correctas. -- 4 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 5 -"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La Empresa Municipal de la Vivienda y el Suelo está alineada con los Objetivos de Desarrollo Sostenible (señala la opción incorrecta):",
+      "options": [
+        "ODS 3.",
+        "ODS 7.",
+        "ODS 10.",
+        "ODS 11."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es un Servicio recogido en la Carta de Servicios de la EMVS:",
+      "options": [
+        "El Servicio de Acceso a la Vivienda.",
+        "El Servicio de Mediación en el alquiler entre particulares.",
+        "El Servicio de Prevención y Erradicación del Chabolismo.",
+        "El Servicio de Promoción de Vivienda Pública."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son actuaciones desarrolladas desde la EMVS dentro del Servicio de Promoción de la Vivienda Pública:",
+      "options": [
+        "La licitación y ejecución de obras contratadas.",
+        "La gestión de licencias.",
+        "La recepción definitiva de las obras ejecutadas.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El objetivo principal del Registro Permanente de Solicitantes de Vivienda es la recogida de datos familiares (señala la opción incorrecta):",
+      "options": [
+        "Datos económicos.",
+        "Datos sociales.",
+        "Datos familiares.",
+        "Datos sanitarios."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El Reglamento de Adjudicación de Viviendas de la EMVS define una serie de grupos de demanda clasificando diversas situaciones de vulnerabilidad residencial, entre ellas (señala la opción incorrecta):",
+      "options": [
+        "Familias con menores en situación de riesgo o desamparo.",
+        "Familias monoparentales y numerosas.",
+        "Víctimas de violencia de género, trata y/o explotación sexual.",
+        "Personas con discapacidad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación a la adjudicación de viviendas de la EMVS, no se permite:",
+      "options": [
+        "La renuncia del solicitante.",
+        "La renuncia de cualquier miembro adulto de la unidad familiar.",
+        "La renuncia de cualquier integrante de la unidad familiar.",
+        "Se admiten renuncias parciales. -- 5 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 6 -"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los contratos de arrendamiento adjudicados por la EMVS tendrán una duración inicial:",
+      "options": [
+        "De un año.",
+        "De tres años.",
+        "De cinco años.",
+        "Su duración es indefinida."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro de la EMVS se desarrollan Programas Sociales. \tEn relación a éstos (señala la opción incorrecta):",
+      "options": [
+        "Se dirige a personas y familias empadronadas en algún municipio de la Comunidad de Madrid.",
+        "La EMVS cede recursos a entidades sociales sin ánimo de lucro.",
+        "Apoyan la estabilización y mejora de la situación socioeconómica de las familias.",
+        "Promueven la ayuda mutua entre comunidades de vecinos, al apoyo psicológico, la empleabilidad y la organización de la economía familiar."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La EMVS aporta cerca de 100 viviendas al Programa:",
+      "options": [
+        "Apoyo a las Familias.",
+        "Housing First.",
+        "Apoyo a personas migrantes.",
+        "Violencia de género."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Programa de apoyo al alquiler, “confianza Joven” va destinado a:",
+      "options": [
+        "Menores de 35 años.",
+        "Menores de 30 años.",
+        "Menores de 25 años.",
+        "Menores de 20 años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En cual de los siguientes Programas los propietarios de viviendas vacías ceden el usufructo a la EMVS durante un período determinado para su alquiler?:",
+      "options": [
+        "En el Programa SIA.",
+        "En el Programa ALMA.",
+        "En el Programa REVIVA.",
+        "En el Programa confianza Joven."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del Programa de Intermediación del Alquiler, desde el año 2.013 es obligatoria la presentación:",
+      "options": [
+        "De un informe de vulnerabilidad social.",
+        "Del certificado de eficiencia energética.",
+        "De un informe de habitabilidad.",
+        "Ninguna de las opciones anteriores es correcta. -- 6 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 7 -"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Señala cual es la nueva Ley estatal que regula el derecho a la vivienda:",
+      "options": [
+        "La Ley 12/2.021.",
+        "La Ley 12/2.022.",
+        "La Ley 12/2.023.",
+        "La Ley 12/2.024."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ley 12/2.023 tiene como objeto, en particular, regular el derecho a acceder a una vivienda digna y adecuada y el disfrute de la misma:",
+      "options": [
+        "En condiciones asequibles.",
+        "Sin discriminación por razones de género.",
+        "Sin discriminación por razones de discapacidad.",
+        "En condiciones de eficiencia energética."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ley 12/2.023 se centra en la regulación del derecho de la propiedad de la vivienda en relación:",
+      "options": [
+        "Con su función familiar.",
+        "Con su función económica.",
+        "Con su función social.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Ley 12/2.023, los requisitos mínimos de calidad, funcionalidad y accesibilidad universal que deben cumplir las viviendas para satisfacer sus necesidades en las diferentes etapas de la vida, se conocen, como:",
+      "options": [
+        "Habitabilidad de la vivienda.",
+        "Calidad de la vivienda.",
+        "Funcionalidad de la vivienda.",
+        "Accesibilidad universal de la vivienda."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En numerosos artículos la Ley 12/2.023 hará referencia a la especial atención a personas y hogares en situación de riesgo o vulnerabilidad, de manera especial a:",
+      "options": [
+        "A familias, hogares y unidades de convivencia con menores a cargo.",
+        "A familias, hogares y unidades de convivencia con personas con discapacidad.",
+        "A familias, hogares y unidades de convivencia con víctimas de violencia de género, violencia sexual o trata.",
+        "A familias, hogares y unidades de convivencia con personas en situación de dependencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Se entiende por vivienda protegida, según la Ley 12/2.023, aquellas sometidas a un régimen -- 7 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 8 - especial que se destinan a residencia habitual de personas con dificultades de acceso al mercado de vivienda:",
+      "options": [
+        "En ámbito urbano.",
+        "En ámbito metropolitano.",
+        "En el medio rural.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Dentro de las viviendas sociales, la Ley 12/2.023 contempla viviendas sociales que ofrecen soluciones habitacionales a corto plazo y de forma temporal. Son las denominadas:",
+      "options": [
+        "Viviendas de protección urgente.",
+        "Viviendas sociales de emergencia.",
+        "Plazas hosteleras.",
+        "Plazas hoteleras."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Ley 12/2.023 considera como “gran tenedor” a personas físicas o jurídicas:",
+      "options": [
+        "Que sean titulares de más de 10 inmuebles urbanos de uso residencial.",
+        "Que sean titulares de una superficie construida de más de 1.500 metros cuadrados de uso residencial.",
+        "Son correctas las opciones a y b.",
+        "Las opciones a y b son correctas, pero únicamente tendrán la consideración de “grandes tenedores” las personas jurídicas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Toda acción u omisión entendida como abuso de derecho con el objetivo de perturbar a cualquier persona en el uso pacífico de su vivienda para crearle un entorno hostil, con la finalidad última de forzarla a adoptar una decisión no deseada sobre el derecho de uso y disfrute de la vivienda, se entiende en la Ley como:",
+      "options": [
+        "Discriminación directa.",
+        "Discriminación indirecta.",
+        "Acoso inmobiliario.",
+        "Infracción."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son derechos del ciudadano en relación a la vivienda (señala la opción incorrecta):",
+      "options": [
+        "Disfrutar de una vivienda digna y adecuada siempre que sea de su propiedad.",
+        "Acceder a la información de las AA.PP. sobre los programas públicos de vivienda y las condiciones de acceso a los mismos.",
+        "Solicitar la inscripción en los registros de demandantes de vivienda protegida.",
+        "Participar en los programas públicos de vivienda y acceder a las prestaciones, ayudas y recursos públicos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son deberes de los ciudadanos en relación a la vivienda: -- 8 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 9 -",
+      "options": [
+        "Respetar y contribuir a preservar el parque de vivienda.",
+        "Realizar actuaciones de conservación, reparación o mejora que correspondan de acuerdo con el régimen legal de tenencia.",
+        "Respetar la pacífica tenencia de la vivienda ajena y abstenerse de cualquier tipo de actividad que la impida o dificulte.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El derecho de propiedad de la vivienda comprende (señala la opción incorrecta):",
+      "options": [
+        "Las facultades de uso, disfrute y disposición de la misma.",
+        "El derecho de consulta a las Administraciones competentes sobre ayudas para la vivienda pública y alternativas de emergencia habitacional.",
+        "Realización de obras de conservación, rehabilitación, accesibilidad universal, ampliación o mejora."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Ley estatal son principios de la vivienda protegida que:",
+      "options": [
+        "Debe destinarse exclusivamente a residencia habitual.",
+        "Puede destinarse exclusivamente a residencia habitual.",
+        "Debe destinarse habitualmente a residencia habitual."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La adjudicación de una vivienda protegida:",
+      "options": [
+        "Debe seguir procedimientos que aseguren la pública concurrencia de acuerdo a criterios subjetivos.",
+        "Debe dar prioridad a las personas o grupos de personas demandantes que se encuentren inscritas en los registros públicos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las personas adjudicatarias de viviendas protegidas no podrán:",
+      "options": [
+        "Ser titulares de pleno dominio o derecho real de uso o disfrute de ninguna otra vivienda.",
+        "Superar el nivel máximo de ingresos, en función de las características de la unidad de convivencia.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Con el objeto de incrementar la oferta de vivienda a precios adecuados a la situación económica de los hogares en cada entorno territorial, los poderes públicos pueden impulsar la existencia de:",
+      "options": [
+        "Viviendas protegidas incentivadas.",
+        "Viviendas asequibles incentivadas.",
+        "Viviendas sociales incentivadas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las zonas en que existe un especial riesgo de oferta insuficiente de vivienda para la población, -- 9 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 10 - pueden ser declaradas:",
+      "options": [
+        "Zonas de mercado residencial tensionado.",
+        "Zonas de viviendas protegidas tensionadas.",
+        "Zonas de viviendas sociales prioritarias."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Como de denomina el órgano de coordinación entre las Direcciones Generales competentes del Estado y de las Comunidades Autónomas que asumen el seguimiento de los acuerdos en materia de vivienda:",
+      "options": [
+        "Conferencia Sectorial de Vivienda y Suelo.",
+        "Comisión Multilateral de Vivienda y Suelo.",
+        "Comisiones Bilaterales de Vivienda y Suelo."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El espacio colegiado, de carácter técnico, asesor y consultivo en materia de vivienda donde están representados \tlos \tDepartamentos \tministeriales, \tlas \tasociaciones \tempresariales, \tlos \tcolegios profesionales, las asociaciones del tercer sector … se denomina:",
+      "options": [
+        "Consejo Asesor de Vivienda.",
+        "Comisión Multilateral de Vivienda y Suelo.",
+        "Comisiones Bilaterales de Vivienda y Suelo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El concepto de pobreza energética aparece por primera vez definido por Brenda Boardman:",
+      "options": [
+        "En el año 1.978.",
+        "En el año 1.991.",
+        "En el año 1.998."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Se consideran como causas del aumento de las situaciones de pobreza energética (señala la opción incorrecta):",
+      "options": [
+        "Los elevados precios de los alquileres.",
+        "Los bajos ingresos de los hogares.",
+        "La baja eficiencia energética de las viviendas. -- 10 of 11 -- TS. Ayuntamiento de Madrid. Inscrito en el Registro Territorial de la Propiedad Intelectual con Nº M-3786/2024. Todos los derechos reservados - 11 - 1.- C, p. 3 6.- C, p. 4 11.- A, p. 11 2.- A, p. 3 7.- B, p. 4 12.- D, p. 12 3.- B, p. 4 8.- D, p. 11 13.- B, p. 13 4.- B, p. 4 9.- A, p. 11 14.- B, p. 14 5.- D, p. 4 10.- A, p. 11 15.- D, p. 16 16.- D, p. 16 21.- D, p. 20 26.- B, p. 22 17.- D, p. 16 22.- A, p. 20 27.- A, p. 22 18.- A, p. 17 23.- C, p. 21 28.- C, p. 22 19.- C, p. 17 24.- C, p. 21 29.- B, p. 23 20.- D, p. 18 25.- A, p. 22 30.- C, p. 24 31.- A, p. 24 36.- B, p. 27 41.- B, p. 31 32.- C, p. 24 37.- C, p. 28 42.- A, p. 33 33.- A, p. 25 38.- C, p. 29 43.- B, p. 33 34.- A, p. 25 39.- A, p. 30 44.- C, p. 33 35.- D, p. 27 40.- D, p. 30 45.- B, p. 34 46.- A, p. 35 47.- C, p. 38 48.- A, p. 41 49.- B, p. 44 50.- A, p. 45 Plantilla de respuestas -- 11 of 11 --"
+      ],
+      "correct": 0
+    }
+  ]
+}

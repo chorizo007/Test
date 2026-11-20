@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 46: Atención social a las personas mayores",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "En la actualidad, las competencias municipales de atención social a las personas mayores son asumidas desde:",
+      "options": [
+        "La Dirección General de Mayores y Prevención de la Soledad no Deseada.",
+        "La Dirección General de Envejecimiento Activo.",
+        "La Dirección General de Mayores y Dependencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el ámbito de la atención social a las personas mayores, serán objetivos (señala la opción incorrecta):",
+      "options": [
+        "Impulsar políticas que favorezcan la amigabilidad de la ciudad con las personas mayores.",
+        "Diseñar programas y servicios para las personas mayores, en especial aquellos que permitan la institucionalización de personas mayores en situación de dependencia.",
+        "Promocionar la autonomía personal y la atención a las personas en situación de dependencia sobre una adecuada coordinación con la Comunidad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cómo se denomina la discriminación y estereotipificación de personas o colectivos por motivo de edad?:",
+      "options": [
+        "Edadismo.",
+        "Geriatrismo.",
+        "Mayorismo."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El maltrato a las personas mayores se va a producir:",
+      "options": [
+        "En el propio entorno.",
+        "En las instituciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según se recoge en la Declaración de Almería (1.995) se considera maltrato a las personas mayores:",
+      "options": [
+        "Cualquier acto u omisión que produzca daño, intencionado, que ocurra en el medio familiar.",
+        "Cualquier acto u omisión que produzca daño, intencionado o no, que ocurra en el medio familiar, comunitario o institucional.",
+        "Cualquier acto u omisión que produzca daño, que ocurra en el medio familiar, comunitario o institucional."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Guía Municipal contra el maltrato a las personas mayores tendrá como objetivos específicos (señala la opción incorrecta):",
+      "options": [
+        "Formar a los profesionales.",
+        "Garantizar la tutela a las personas mayores víctimas de maltrato.",
+        "Detectar, valorar y atender los casos de personas mayores maltratadas. -- 2 of 16 -- TS. Ayuntamiento de Madrid. Página - 3 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La actitud edadista por parte de los cuidadores será considerada:",
+      "options": [
+        "Maltrato físico.",
+        "Maltrato psicológico.",
+        "Negligencia."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El maltrato sexual a las personas mayores es considerado, según la Guía municipal:",
+      "options": [
+        "Un maltrato menos grave.",
+        "Un maltrato grave.",
+        "Un maltrato muy grave."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El uso inapropiado de los recursos de la persona mayor, privarle de su patrimonio o negarle dinero en metálico para sus gastos personales, es considerado:",
+      "options": [
+        "Negligencia.",
+        "Maltrato psicológico.",
+        "Maltrato financiero."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para valorar una situación de maltrato a las personas mayores, se realizarán observaciones:",
+      "options": [
+        "a las posibles víctimas.",
+        "A los posibles responsables de los malos tratos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las técnicas empleadas para valorar situaciones de maltrato serán fundamentalmente (señala la opción incorrecta):",
+      "options": [
+        "Test psicotécnicos.",
+        "Técnicas observacionales.",
+        "Entrevistas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para valorar la gravedad de las situaciones de maltrato atendidas en la ciudad de Madrid se ha creado:",
+      "options": [
+        "La Mesa de Maltrato.",
+        "La Mesa de Vulnerabilidad.",
+        "La Mesa de Desprotección. -- 3 of 16 -- TS. Ayuntamiento de Madrid. Página - 4 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Ayuntamiento de Madrid, en el fomento del envejecimiento activo, asume como compromisos (señala la opción incorrecta):",
+      "options": [
+        "Contribuir al bienestar de las personas mayores.",
+        "Contribuir a la integración social de las personas mayores.",
+        "Contribuir a la mejora de la capacidad económica de las personas mayores."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El actual Plan Madrid, Ciudad Amigable con las personas mayores estará en vigor para el período:",
+      "options": [
+        "2.021-2.023.",
+        "2.021-2.024.",
+        "2.021-2.025."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Una ciudad es amigable con las personas mayores, si:",
+      "options": [
+        "Facilita que la ciudadanía envejezca de forma activa.",
+        "Proyecta que la ciudadanía disfrute de buena salud y viva con seguridad participando activamente en todos los ámbitos de la vida social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Plan de Acción, ciudad amigable con las personas mayores, es asumido:",
+      "options": [
+        "Desde todas las áreas municipales.",
+        "Desde el área municipal con competencias en servicios sociales.",
+        "Desde el área municipal con competencias en atención a la dependencia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El actual Plan Madrid Ciudad Amigable con las personas mayores no contempla entre sus ámbitos estratégicos:",
+      "options": [
+        "Entorno cívico y social: una ciudad para todas las generaciones.",
+        "Entorno de cuidados: una ciudad que previene y atiende a los mayores en situación de dependencia.",
+        "Entorno urbano amigable: una ciudad que se adapta a todas las personas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuántas Cartas de Servicios están relacionadas con las personas mayores?:",
+      "options": [
+        "Dos Cartas de Servicios.",
+        "Tres Cartas de Servicios.",
+        "Cuatro Cartas de Servicios."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuál de los siguientes equipamientos de personas mayores está relacionado con el fomento del envejecimiento activo?:",
+      "options": [
+        "Los centros municipales de mayores.",
+        "Los centros de día de personas mayores.",
+        "Ambas opciones son correctas. -- 4 of 16 -- TS. Ayuntamiento de Madrid. Página - 5 - de 16"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los Centros Municipales de Mayores dependen de:",
+      "options": [
+        "La Dirección General con competencias en personas mayores.",
+        "El Organismo Autónomo “Centros de Mayores”.",
+        "Las Juntas Municipales de Distrito."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según los últimos datos de su Carta de Servicios, el Ayuntamiento de Madrid cuenta con:",
+      "options": [
+        "72 Centros Municipales de Mayores.",
+        "91 Centros Municipales de Mayores.",
+        "112 Centros Municipales de Mayores."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Centros Municipales de Mayores no prestan servicios:",
+      "options": [
+        "Socio-sanitarios.",
+        "Socioculturales.",
+        "Ocupacionales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para favorecer el envejecimiento activo y el bienestar, los Centros Municipales de Mayores prestan servicios de:",
+      "options": [
+        "Podología.",
+        "Peluquería.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Podrán ser socias de los Centros Municipales de Mayores:",
+      "options": [
+        "Todas las personas que tengan 60 años cumplidos.",
+        "Todas las personas que tengan 60 años cumplidos y reconocimiento de situación de dependencia.",
+        "Todas las personas que tengan 60 años cumplidos y la condición de pensionista."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es requisito para ser socio de los Centros Municipales de Mayores:",
+      "options": [
+        "Estar empadronado en el municipio de Madrid.",
+        "Estar empadronado en el municipio de Madrid con una antigüedad de tres meses.",
+        "Estar empadronados en el municipio de Madrid con una antigüedad de doce meses."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En relación al servicio de comedor de los Centros Municipales de Mayores se considera que es un servicio orientado a:",
+      "options": [
+        "Favorecer una alimentación equilibrada.",
+        "Favorecer las relaciones personales.",
+        "Ambas opciones son correctas. -- 5 of 16 -- TS. Ayuntamiento de Madrid. Página - 6 - de 16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El objetivo de los servicios de podología y peluquería de los Centros Municipales de Mayores es (señala la opción incorrecta):",
+      "options": [
+        "Favorecer el envejecimiento activo.",
+        "Favorecer el bienestar de las personas mayores.",
+        "Prevenir situaciones de dependencia."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se puede acceder a los Centros Municipales de Mayores:",
+      "options": [
+        "Con 65 años cumplidos.",
+        "Con 60 años cumplidos.",
+        "Con 55 años cumplidos."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Para acceder a los Centros Municipales de Mayores es necesario:",
+      "options": [
+        "Estar empadronado en el municipio de Madrid.",
+        "Acreditar al menos un año de empadronamiento en el municipio de Madrid.",
+        "No es necesario estar empadronado en el municipio de Madrid."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Carta de Servicios, los Centros Municipales de Mayores se comprometen a realizar actividades manuales, culturales, artísticas y de mantenimiento físico:",
+      "options": [
+        "En el 100% de los Centros.",
+        "En el 95% de los Centros.",
+        "En el 90% de los Centros."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los Centros Municipales de Mayores se comprometen a prestar una atención de forma:",
+      "options": [
+        "Adecuada, amable y respetuosa.",
+        "Veraz, amigable y cercana.",
+        "Transparente y rigurosa."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Uno de los pilares básicos del envejecimiento activo y saludable es:",
+      "options": [
+        "El ejercicio físico.",
+        "La actividad laboral.",
+        "La realización de tareas de voluntariado."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El programa de ejercicio físico al aire libre “Moverse es cuidarse” va dirigido:",
+      "options": [
+        "A la población mayor de 55 años.",
+        "A la población mayor de 60 años.",
+        "A la población mayor de 65 años. -- 6 of 16 -- TS. Ayuntamiento de Madrid. Página - 7 - de 16"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Programa “Moverse es cuidarse” tiene como objetivo final, además de hacer ejercicio:",
+      "options": [
+        "Promover la socialización.",
+        "Favorecer el fomento de las relaciones personales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Servicio de Fisioterapia Preventiva se realiza:",
+      "options": [
+        "En los Centros Municipales de Mayores.",
+        "Mediante sesiones individuales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Con cuántas plazas cuentan los Apartamentos para Mayores de la ciudad de Madrid?:",
+      "options": [
+        "Con 100 plazas.",
+        "Con 90 plazas.",
+        "Con 80 plazas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los apartamentos para mayores son:",
+      "options": [
+        "Equipamientos de servicios sociales de carácter residencial.",
+        "Equipamientos de servicios sociales de carácter sociosanitario.",
+        "Equipamientos de servicios sociales de carácter psicosocial."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los apartamentos municipales de mayores son (señala la opción incorrecta):",
+      "options": [
+        "Los de San Isidro.",
+        "Los de San Francisco.",
+        "Los de Retiro."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son requisitos para acceder a los apartamentos municipales para mayores:",
+      "options": [
+        "Estar en buen estado físico o psíquico.",
+        "Estar dispuesta a ingresar en una residencia, si fuera necesario.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las personas usuarias de los Apartamentos Municipales para Mayores deben respetar:",
+      "options": [
+        "La Carta de Servicios de los Apartamentos Municipales para Mayores.",
+        "El Reglamento de Organización y funcionamiento de los Apartamentos Municipales para Mayores.",
+        "Ambas opciones son correctas. -- 7 of 16 -- TS. Ayuntamiento de Madrid. Página - 8 - de 16"
+      ],
+      "correct": 1
+    }
+  ]
+}

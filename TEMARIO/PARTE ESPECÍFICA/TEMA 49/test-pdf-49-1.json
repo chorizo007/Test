@@ -1,0 +1,546 @@
+{
+  "title": "Tema 49 - Test del PDF: Adicciones y Plan de Adicciones de Madrid",
+  "sourcePdf": "49-Tema 49. Test . Adicciones. Plan de Adicciones Madrid..pdf.txt",
+  "questions": [
+    {
+      "q": "En la ciudad de Madrid, cual es la sustancia que supone el mayor número de personas en tratamiento:",
+      "options": [
+        "Los opiáceos.",
+        "La cocaína.",
+        "El alcohol."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A partir del año 2.017, en los recursos de la ciudad de Madrid se empezó a registrar en las personas consumidoras:",
+      "options": [
+        "La presencia de violencia de género.",
+        "La presencia de violencia hacia la infancia o la adolescencia.",
+        "La presencia de violencia por identidad diferente."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cual es el distrito madrileño que registra una mayor demanda en relación al tratamiento de adicciones:",
+      "options": [
+        "Villa de Vallecas.",
+        "Carabanchel.",
+        "Puente de Vallecas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala cual de las siguientes sustancias no es depresora del Sistema Nervioso Central:",
+      "options": [
+        "Alcohol.",
+        "Benzodiacepinas.",
+        "Tabaco."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Cual de las siguientes sustancias es, a la vez, estimulante y perturbadora del Sistema Nervioso Central:",
+      "options": [
+        "Las drogas de síntesis.",
+        "Anfetaminas.",
+        "Derivados del cannabis."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala la opción incorrecta en relación a los “consumos experimentales”:",
+      "options": [
+        "Corresponde a situaciones de contacto inicial con las sustancias.",
+        "Normalmente el individuo desconocer los efectos de la sustancia.",
+        "Estos consumos se suelen realizar de manera individual."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son indicadores de una situación de drogodependencia:",
+      "options": [
+        "Toma de conciencia sobre la dificultad para controlar el uso de la droga.",
+        "Intoxicación frecuente o síntoma de abstinencia.",
+        "Todas las opciones anteriores son correctas. -- 2 of 12 -- TS. Ayuntamiento de Madrid. Página - 3 - de 12"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Cuando hablamos de una situación de “drogodependencia” nos referimos a:",
+      "options": [
+        "Consumos ocasionales.",
+        "Consumos habituales.",
+        "Consumos compulsivos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuántos artículos componen la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos?:",
+      "options": [
+        "42 artículos.",
+        "52 artículos.",
+        "62 artículos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Dentro del Título II de la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos, no se incluye el capítulo relacionado con:",
+      "options": [
+        "Prevención de las drogodependencias y otros trastornos adictivos.",
+        "Derechos y deberes de los pacientes.",
+        "Integración del drogodependiente."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos engloba actuaciones relacionadas con:",
+      "options": [
+        "Las áreas de prevención, asistencia e integración social.",
+        "Las áreas de prevención, asistencia, integración social y formación.",
+        "Las áreas de prevención, asistencia, integración social, formación y evaluación."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos se hace referencia a los destinatarios de la misma. En todo caso las administraciones prestarán una especial atención:",
+      "options": [
+        "Al ámbito de la infancia y la adolescencia.",
+        "Al ámbito de la violencia de género.",
+        "Al ámbito de la mujer."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos se hace referencia a la realidad del consumo de drogas en nuestra Comunidad, señalándose que (señala la opción incorrecta):",
+      "options": [
+        "En la actualidad hay una clara conciencia sobre la gravedad de las sustancias.",
+        "Se trata de un fenómeno de carácter urbano.",
+        "Hay dificultades legales para perseguir nuevas sustancias. -- 3 of 12 -- TS. Ayuntamiento de Madrid. Página - 4 - de 12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala la definición de “droga” que se contempla en la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos:",
+      "options": [
+        "Toda aquella sustancia que, introducida en un organismo vivo, puede modificar una o más funciones de éste, siendo capaz de generar dependencia, provocar cambios en la conducta y efectos nocivos para la salud y el bienestar social.",
+        "Toda aquella sustancia que, introducida en un organismo, puede modificar una o más funciones de éste, siendo capaz de generar dependencia, provocar cambios en la conducta y efectos nocivos para la salud y el bienestar social.",
+        "Toda aquella sustancia que, introducida en un organismo vivo, puede modificar una o más funciones de éste, siendo capaz de manera excepcional de generar dependencia, provocar cambios en la conducta y efectos nocivos para la salud y el bienestar social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos, se considera “desintoxicación”:",
+      "options": [
+        "Proceso terapéutico orientado a la interrupción de la intoxicación producida por una sustancia exógena al organismo.",
+        "Proceso orientado al aprendizaje de habilidades que permitan al drogodependiente enfrentarse a los problemas asociados al consumo de drogas, con el objetivo final de eliminar su dependencia de las mismas.",
+        "Proceso en el que el uso combinado y coordinado de medidas médicas, sociales y educativas, ayudan a los individuos a alcanzar los más altos niveles funcionales posibles e integrarse en la sociedad."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos, se considera “deshabituación”:",
+      "options": [
+        "Proceso terapéutico orientado a la interrupción de la intoxicación producida por una sustancia exógena al organismo.",
+        "Proceso orientado al aprendizaje de habilidades que permitan al drogodependiente enfrentarse a los problemas asociados al consumo de drogas, con el objetivo final de eliminar su dependencia de las mismas.",
+        "Proceso en el que el uso combinado y coordinado de medidas médicas, sociales y educativas, ayudan a los individuos a alcanzar los más altos niveles funcionales posibles e integrarse en la sociedad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos, se considera “rehabilitación”:",
+      "options": [
+        "Proceso terapéutico orientado a la interrupción de la intoxicación producida por una sustancia exógena al organismo.",
+        "Proceso orientado al aprendizaje de habilidades que permitan al drogodependiente enfrentarse a los problemas asociados al consumo de drogas, con el objetivo final de eliminar su dependencia de las mismas.",
+        "Proceso en el que el uso combinado y coordinado de medidas médicas, sociales y educativas, ayudan a los individuos a alcanzar los más altos niveles funcionales posibles e integrarse en la sociedad. -- 4 of 12 -- TS. Ayuntamiento de Madrid. Página - 5 - de 12"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos, se entiende por integración, el proceso de incorporación de una persona a su entorno habitual como ciudadano responsable y autónomo, en el que se incluyen:",
+      "options": [
+        "La recuperación de las capacidades individuales de integración social.",
+        "Los cambios sociales necesarios para la aceptación de las personas drogodependientes.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La atención a las personas con drogodependencias, según se establece en la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos, se prestará:",
+      "options": [
+        "En los centros de servicios sociales especializados.",
+        "En los centros sanitarios.",
+        "En los centros socio-sanitarios."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es un principio de las Administraciones Públicas en materia de drogodependencias:",
+      "options": [
+        "Responsabilidad privada y coordinación institucional.",
+        "Descentralización, responsabilidad, equidad y autonomía en la gestión de programas y servicios.",
+        "Participación activa de la comunidad y de los propios afectados."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según \tla \tLey \t5/2.002 \tsobre \tdrogodependencias \ty \totros \ttrastornos \tadictivos, \tlas drogodependencias y otros trastornos adictivos son consideradas como:",
+      "options": [
+        "Un problema social.",
+        "Una enfermedad común.",
+        "Una enfermedad mental."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Desde la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos se plantea reducir la demanda a través de medidas preventivas. Para ello se propone:",
+      "options": [
+        "Limitar la presencia, promoción y venta de drogas.",
+        "Potenciar la implantación y desarrollo de programas de prevención comunitaria, educativa, familiar y laboral.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En materia de reducción de la demanda a través de medidas preventivas, la Ley de la Comunidad de Madrid incide en la toma de conciencia de la sociedad madrileña sobre el carácter de drogas:",
+      "options": [
+        "Del alcohol y el tabaco.",
+        "De las nuevas tecnologías.",
+        "Del cannabis. -- 5 of 12 -- TS. Ayuntamiento de Madrid. Página - 6 - de 12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los ámbitos prioritarios de la prevención en drogodependencias y otros trastornos adictivos en la Comunidad de Madrid serán:",
+      "options": [
+        "El comunitario y el escolar.",
+        "El familiar y el laboral.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos, la mejor vía de integración social consiste:",
+      "options": [
+        "En el acceso y mantenimiento en el ámbito universitario.",
+        "En el acceso y mantenimiento en el ámbito laboral.",
+        "En el acceso y mantenimiento en el ámbito familiar."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son criterios de la atención a drogodependientes desde los servicios sanitarios de la Comunidad de Madrid:",
+      "options": [
+        "La oferta terapéutica debe ser accesible y diversificada, profesionalizada y de carácter médico.",
+        "La oferta terapéutica debe ser accesible y diversificada, profesionalizada y de carácter policial.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La atención a las personas drogodependientes se realizará:",
+      "options": [
+        "A través del sistema sanitario público de la Comunidad de Madrid.",
+        "A través del sistema de servicios sociales de la Comunidad de Madrid.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Comunidad de Madrid promoverá en el ámbito judicial y penitenciario, fundamentalmente:",
+      "options": [
+        "La prevención de los consumos.",
+        "Los programas de desintoxicación y deshabituación.",
+        "La reducción de riesgos y daños."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el ámbito laboral la Comunidad de Madrid impulsará programas de prevención y asistencia de trabajadores:",
+      "options": [
+        "Con problemas de consumo de alcohol y tabaco.",
+        "Con problemas de consumo de drogas, excepto el alcohol y el tabaco.",
+        "Con problemas de consumo de drogas, incluido el alcohol y el tabaco. -- 6 of 12 -- TS. Ayuntamiento de Madrid. Página - 7 - de 12"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Sistema de Asistencia al drogodependiente se configura como:",
+      "options": [
+        "Una red de atención pública diversificada, que integra de forma coordinada centros y servicios generales y específicos, cumplimentados con recursos privados.",
+        "Una red de atención pública diversificada, que integra de forma coordinada centros y servicios generales y específicos, complementados con recursos privados debidamente acreditados.",
+        "Una red de atención mixta diversificada, que integra de forma coordinada centros y servicios generales y específicos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación a la integración de los drogodependientes, ésta debe cumplir los siguientes criterios (señala la opción incorrecta):",
+      "options": [
+        "La integración debe aceptarse como un proceso uniforme y continuo.",
+        "La integración forma parte, como un elemento más, de un plan global.",
+        "Las Administraciones Públicas evaluarán los recursos destinados a la integración."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la Ley 5/2.002 sobre drogodependencias y otros trastornos adictivos, los Ayuntamientos de más de 20.000 habitantes, deben:",
+      "options": [
+        "Ejecutar los programas de prevención que se desarrollen exclusivamente en el ámbito de su municipio.",
+        "Ejecutar los programas de asistencia e integración que se desarrollen exclusivamente en el ámbito de su municipio.",
+        "Ejecutar los programas de reducción de daños y de riesgos que se desarrollen exclusivamente en el ámbito de su municipio."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Señala la periodicidad del actual Plan de Adicciones de la Ciudad de Madrid:",
+      "options": [
+        "2.021-2.025.",
+        "2.022-2.026.",
+        "2.023-2.027."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Estrategia 2.021-2.025 de la Unión Europea incorpora:",
+      "options": [
+        "La perspectiva de igualdad de género.",
+        "La equidad sanitaria.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las actuaciones relacionadas con la atención a las drogodependencias, se sustentan en:",
+      "options": [
+        "El artículo 41 de la Constitución.",
+        "El artículo 42 de la Constitución.",
+        "El artículo 43 de la Constitución. -- 7 of 12 -- TS. Ayuntamiento de Madrid. Página - 8 - de 12"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Cuándo se crea en la ciudad de Madrid la Comisión Antidroga?:",
+      "options": [
+        "En 1.977.",
+        "En 1.987.",
+        "En 2.004."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son principios éticos del Plan de Adicciones 2.022/26 de la ciudad de Madrid (señala la opción incorrecta):",
+      "options": [
+        "Humanidad.",
+        "Gratuidad.",
+        "Inocuidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Promover la coordinación y cooperación entre las redes públicas, instituciones y organizaciones sociales responde al principio de:",
+      "options": [
+        "Cooperación.",
+        "Interseccionalidad.",
+        "Intersectorialidad."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El principio de perspectiva de diversidad identitaria tiene en cuenta en la atención a las adicciones las características y necesidades diferenciadas (señala la opción incorrecta):",
+      "options": [
+        "Hombres y mujeres.",
+        "Personas con diversidad funcional.",
+        "Personas de minorías étnicas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La misión del Plan de Adicciones 2.022/26 es:",
+      "options": [
+        "Evitar o reducir los problemas de adicción de la población madrileña.",
+        "Evitar o reducir los daños y consecuencias que pueden afectar a la persona adicta, a su entorno familiar y social próximo y a la comunidad en su conjunto.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala cual de las siguientes líneas estratégicas no se incluye en el Plan de Adicciones 2.022/26:",
+      "options": [
+        "Reducción de los riesgos y daños asociados a las adicciones.",
+        "Tratamiento integral de las personas con adicciones.",
+        "Atención y prevención de la adicción a las nuevas tecnologías."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Es un objetivo contemplado en la Línea Estratégica 5 del Plan de Adicciones 2.022/26:",
+      "options": [
+        "Tratamiento integral y especializado a las personas afectadas y sus familias.",
+        "Actuaciones específicas sobre las zonas más vulnerables.",
+        "Ambas opciones son correctas. -- 8 of 12 -- TS. Ayuntamiento de Madrid. Página - 9 - de 12"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La promoción de medidas de mediación comunitaria se contempla en la línea estratégica de:",
+      "options": [
+        "Atención integral a adolescentes y jóvenes.",
+        "Reducción de los riesgos y daños asociados a las adicciones.",
+        "Tratamiento integral de las personas con adicciones."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dentro de la línea estratégica de tratamiento integral de las personas con adicciones, el Plan de Adicciones 2.022/26 contempla la atención:",
+      "options": [
+        "A las mujeres.",
+        "A las personas sin hogar.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los recursos que abordan la reducción de daños y riesgos asociados a la adicción se centran en:",
+      "options": [
+        "Procurar la mejora de la calidad de vida de los adolescentes con adicciones.",
+        "Mejorar la calidad de vida del entorno comunitario.",
+        "Ambas opciones son falsas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las medidas de mediación comunitaria recogidas en el Plan de Adicciones 2.022/26, se centran en:",
+      "options": [
+        "Disminuir la conflictividad en las inmediaciones de los dispositivos de atención.",
+        "Promover la sensibilización y formación en aspectos relacionados con la reducción del daño.",
+        "Potenciar las salas de reducción del daño para personas con problemas de alcohol en los centros de la red social de atención a personas sin hogar."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Desde el Plan de Adicciones 2.022/26 se propone potenciar las actuaciones específicas de tratamiento integral para mujeres, contemplándose como objetivo:",
+      "options": [
+        "Identificar y reducir las brechas que impiden o dificultan el acceso de las mujeres a la atención y el tratamiento de los CAD y romper el estigma de las mujeres con adicciones.",
+        "Aumentar la colaboración y coordinación con recursos que atienden específicamente mujeres y con la red de atención a las víctimas de violencia de género.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año fue aprobada la Carta de Servicios del Instituto de Adicciones?:",
+      "options": [
+        "En el año 2.002.",
+        "En el año 2.005.",
+        "En el año 2.007. -- 9 of 12 -- TS. Ayuntamiento de Madrid. Página - 10 - de 12"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La red de Centros de Atención a las Adicciones interviene con:",
+      "options": [
+        "Personas que tienen adicciones.",
+        "Personas que están en riesgo de desarrollar adicciones.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son derechos de los usuarios contemplados en la Carta de Servicios del Instituto de Adicciones:",
+      "options": [
+        "Recabar información para la prevención de adicciones.",
+        "Observar una conducta basada en el mutuo respeto, tolerancia y colaboración.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los derechos y deberes contemplados en la Carta de Servicios del Instituto de Adicciones se encuadran en:",
+      "options": [
+        "La Ley de Servicios Sociales de la Comunidad de Madrid.",
+        "La Ley de Ordenación Sanitaria de la Comunidad de Madrid.",
+        "La Ley de Drogodependencias y otros Trastornos Adictivos de la Comunidad de Madrid."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son derechos de las personas usuarias de los CAD y sus centros concertados (señala la opción incorrecta):",
+      "options": [
+        "A la voluntariedad para iniciar y cesar un proceso terapéutico.",
+        "A firmar la baja voluntaria en caso de negativa al tratamiento o abandono de la atención.",
+        "A que se le extienda certificación gratuita acreditativa sobre su situación."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Son responsabilidades de las personas usuarias de los CAD y sus centros concertados:",
+      "options": [
+        "Tratar con respeto a todo el personal del centro y a los demás usuarios del servicio, evitando las conductas agresivas hacia los mismos.",
+        "Someterse a las determinaciones toxicológicas que le sean indicadas.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al Servicio de Prevención de Adicciones:",
+      "options": [
+        "Ofrece información, formación y orientación en materia de prevención de adicciones.",
+        "Atiende en formato online exclusivamente.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Servicio de Orientación Familiar se dirige a:",
+      "options": [
+        "Familiares de adolescentes y jóvenes menores de 28 años.",
+        "Familiares de adolescentes y jóvenes menores de 25 años.",
+        "Familiares de adolescentes y jóvenes menores de 22 años. -- 10 of 12 -- TS. Ayuntamiento de Madrid. Página - 11 - de 12"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Servicio de reducción del daño se presta a través (señala la opción incorrecta):",
+      "options": [
+        "De los Centros de atención a las adicciones.",
+        "Del Programa Istmo.",
+        "Del Centro de Atención Socio Sanitaria Básica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cómo se denomina la Unidad Móvil de tratamiento dirigido a la reducción del daño en drogodependientes en situación de exclusión social?:",
+      "options": [
+        "Unidad Móvil Madroño.",
+        "Unidad Móvil Laurel.",
+        "Unidad Móvil Acacias."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Programa Istmo es un servicio de atención y mediación dirigido a:",
+      "options": [
+        "Personas de identidades diferentes.",
+        "Personas con diversidad funcional.",
+        "Personas de origen extranjero."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El 100% de los CAD contarán con la acreditación:",
+      "options": [
+        "Como centro sociosanitario de la Comunidad de Madrid.",
+        "Como centro sanitario de la Comunidad de Madrid.",
+        "Como centro de atención especializada de la Comunidad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La derivación a los recursos residenciales de apoyo al tratamiento y la reinserción se realiza:",
+      "options": [
+        "Desde el CAD de referencia de cada paciente.",
+        "Desde el Centro de Salud Mental de referencia de cada paciente.",
+        "Ambas opciones son correctas. -- 11 of 12 -- TS. Ayuntamiento de Madrid. Página - 12 - de 12 1.- C, p. 3 6.- C, p. 6 11.- C, p. 8 2.- A, p. 3 7.- C, p. 6 12.- A, p. 8 3.- C, p. 3 8.- C, p. 6 13.- A, p. 8 4.- C, p. 4 9.- C, p. 7 14.- A, p. 9 5.- A, p. 4 10.- A, p. 7 15.- A, p. 9 16.- B, p. 9 21.- B, p. 10 26.- C, p. 13 17.- C, p. 9 22.- C, p. 11 27.- C, p. 13 18.- C, p. 9 23.- A, p. 11 28.- C, p. 14 19.- C, p. 10 24.- C, p. 12 29.- C, p. 14 20.- A, p. 10 25.- B, p. 12 30.- B, p. 15 31.- A, p. 15 36.- B, p. 19 41.- C, p. 21-22 32.- A, p. 17 37.- B, p. 19 42.- C, p. 22 33.- B, p. 17 38.- C, p. 19 43.- B, p. 21 34.- C, p. 18 39.- A, p. 20 44.- C, p. 21 35.- C, p. 18 40.- C, p. 20 45.- B, p. 25 46.- A, p. 26 51.- C, p. 38-39 56.- A, p. 40 47.- C, p. 30 52.- B, p. 38-39 57.- A, p. 40 48.- C, p. 37 53.- C, p. 39 58.- C, p. 40 49.- C, p. 37 54.- A, p. 40 59.- B, p. 40 50.- A, p. 38 55.- B, p. 40 60.- A, p. 40 Plantilla de respuestas -- 12 of 12 --"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 37: Intervención en situaciones de urgencia y emergencia",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "Podemos considerar como antecedente del actual SAMUR Social:",
+      "options": [
+        "El SITADE.",
+        "El IMAIN.",
+        "El SIF."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la ciudad de Madrid, son usuarios de los Servicios de Emergencia Social:",
+      "options": [
+        "Los colectivos en situación de pobreza y exclusión social asociada a trastornos adictivos.",
+        "Las personas en situación de dependencia sin apoyo familiar.",
+        "No hay un perfil específico en relación a las personas en situación de exclusión social."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En que año se inicia la actuación en Madrid del Servicio de Información Telefónica y Atención a la Emergencia?:",
+      "options": [
+        "En 1.978.",
+        "En 1.988.",
+        "En 1.998."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las actuaciones dirigidas a las personas en situación de emergencia social, desde el Ayuntamiento de Madrid, se van a asumir:",
+      "options": [
+        "En la Dirección General de Servicios Sociales y Atención a la Discapacidad.",
+        "En la Dirección General de Inclusión Social.",
+        "En la Dirección General de Atención Social Primaria, Intervención Comunitaria y Emergencia Social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las competencias en materia de “atención social y ayuda a situaciones de emergencia individual, familiar y colectiva”, es asumida:",
+      "options": [
+        "Desde el sistema de Servicios Sociales.",
+        "Desde el sistema Sanitario.",
+        "Desde el sistema Socio-Sanitario."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "No es una característica de las situaciones de “emergencia social”:",
+      "options": [
+        "Que se trate de una situación imprevista.",
+        "Que se pueda resolver mediante respuestas genéricas.",
+        "Que suponga un factor favorecedor de procesos de vulnerabilidad."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál de las siguientes situaciones requiere la colaboración con otros servicios de emergencia y la movilización coordinada de numerosos recursos?:",
+      "options": [
+        "La Emergencia Familiar.",
+        "La Emergencia Colectiva.",
+        "La Catástrofe. -- 2 of 8 -- TS. Ayuntamiento de Madrid. Página - 3 - de 8"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En materia de urgencias y emergencias sociales, no es una competencia de la Dirección General de Servicios Sociales y Atención a la Discapacidad:",
+      "options": [
+        "Prestar asesoramiento y apoyo a los distritos en la atención a la vulnerabilidad y exclusión socio- residencial.",
+        "Llevar a cabo la planificación y la atención en las situaciones de urgencia, en coordinación con los servicios sociales de atención primaria y de emergencia social.",
+        "Gestionar las prestaciones económicas del sistema público de servicios sociales dl Ayuntamiento de Madrid, en el marco de la emergencia social."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Cual de las siguientes unidades operativas se encuentra integrada dentro del Samur Social. \tSe trata:",
+      "options": [
+        "De la Central.",
+        "De los Centros Base.",
+        "De los Equipos de Calle."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuál de los siguientes autores elaborará el concepto de “sociedad del riesgo”?:",
+      "options": [
+        "José Félix Tezanos.",
+        "Ulrich Beck.",
+        "James Petras."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Samur Social puede intervenir:",
+      "options": [
+        "Por iniciativa propia.",
+        "Por petición de cualquier organismo o servicio que lo solicite.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según la Carta de Servicios, las Unidades Móviles del SAMUR Social, están compuestas por:",
+      "options": [
+        "Un trabajador social, un educador social y un conductor.",
+        "Un trabajador social, un psicólogo y un conductor.",
+        "Un trabajador social, un auxiliar de servicios sociales y un conductor."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿En qué año fue aprobada la Carta de Servicios del Samur Social?:",
+      "options": [
+        "En el año 2.010.",
+        "En el año 2.011.",
+        "En el año 2.012. -- 3 of 8 -- TS. Ayuntamiento de Madrid. Página - 4 - de 8"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Samur Social interviene desarrollando operativos preventivos:",
+      "options": [
+        "En los poblados chabolistas.",
+        "En barrios vulnerables.",
+        "En eventos especiales desarrollados en la ciudad, donde se producen grandes concentraciones de personas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Con que Objetivos de Desarrollo Sostenible se alinea la Carta de Servicios del Samur Social?:",
+      "options": [
+        "Con los ODS 3 y 10.",
+        "Con los ODS 8 y 18.",
+        "Con los ODS 2, 9 y 16."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dentro de la Central de Samur Social se ubica:",
+      "options": [
+        "Una unidad de atención integral.",
+        "Una unidad de estancias breves.",
+        "Una unidad de equipos de calle."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El acceso a los servicios prestados desde el Samur Social debe responder a los principios de:",
+      "options": [
+        "Igualdad de acceso, profesionalidad y confidencialidad.",
+        "Agilidad, transparencia y desconcentración.",
+        "Calidad, profesionalidad y eficacia."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son actuaciones del Samur, dentro de la atención en grandes emergencias y catástrofes (señala la opción incorrecta):",
+      "options": [
+        "Acompañar y hacer seguimiento a medio plazo de la situación sociofamiliar.",
+        "Mediar entre las personas afectadas y otros servicios intervinientes.",
+        "Dar apoyo personal a las personas afectadas y familiares."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Samur Social presta sus servicios:",
+      "options": [
+        "A través de acceso directo y telefónico.",
+        "On line y por escrito.",
+        "Todas las opciones anteriores son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Central del Samur Social recibe las llamadas de intervención a través:",
+      "options": [
+        "Del 010.",
+        "Del 080.",
+        "Del 112. -- 4 of 8 -- TS. Ayuntamiento de Madrid. Página - 5 - de 8"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es una actuación contemplada en el servicio de “atención social telefónica y gestión de la emergencia social”:",
+      "options": [
+        "Activar y coordinar recursos.",
+        "Mediar entre personas afectadas y otros servicios intervinientes.",
+        "Elaborar informes y propuestas de intervención social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El servicio de atención social en grandes emergencias y catástrofes implica:",
+      "options": [
+        "Dar apoyo emocional a las personas afectadas y familiares.",
+        "Mediar entre las personas afectadas y otros servicios intervinientes.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación al voluntariado, el Samur Social va a realizar actuaciones relacionadas con:",
+      "options": [
+        "La activación, coordinación y organización de las entidades de voluntariado.",
+        "La formación del voluntariado.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Samur Social se compromete a atender el 83% de las demandas de emergencia social, en un tiempo medio no superior:",
+      "options": [
+        "A 20 minutos.",
+        "A 30 minutos.",
+        "A 40 minutos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Samur Social asume el compromiso de alcanzar una ocupación media de las plazas de alojamiento en los recursos de Campaña de Frío:",
+      "options": [
+        "Del 90%.",
+        "Del 85%.",
+        "Del 80%."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El Samur Social se compromete a atender, al menos el 90% de las llamadas recibidas en un tiempo medio de espera no superior:",
+      "options": [
+        "A 30 segundos.",
+        "A 1 minuto.",
+        "A 2 minutos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "No es un supuesto de urgencia social, desde la perspectiva de los Centros Municipales de Servicios Sociales:",
+      "options": [
+        "Las agresiones o malos tratos, manifestados o no.",
+        "Cualquier desahucio.",
+        "Situaciones de desprotección familiar relacionadas con emergencias. -- 5 of 8 -- TS. Ayuntamiento de Madrid. Página - 6 - de 8"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las personas usuarias del Samur Social deben valorar la atención telefónica y presencial recibida con una puntuación:",
+      "options": [
+        "Igual o superior a 5,5 en una escala de 0 a 9.",
+        "Igual o superior a 6,5 en una escala de 0 a 9.",
+        "Igual o superior a 7,5 en una escala de 0 a 9."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Son supuestos de urgencia, atendidos desde los Centros Municipales de Servicios Sociales:",
+      "options": [
+        "Las situaciones de desprotección social relacionadas con problemas de salud.",
+        "Las situaciones de desprotección social relacionadas con problemas económicos.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la atención social en grandes emergencias y catástrofes, el Samur Social debe (una de las opciones es falsa, señálala):",
+      "options": [
+        "Dar apoyo emocional a las personas afectadas y sus familiares.",
+        "Mediar entre las personas afectadas y otros servicios intervinientes.",
+        "Dirigir al resto de los servicios de emergencia."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la Ley 12/2.022 de Servicios Sociales de la Comunidad de Madrid se señala que la atención en las situaciones de urgencia y emergencia social, las competencias deben ser asumidas:",
+      "options": [
+        "Por las entidades locales, con la colaboración de la Comunidad de Madrid.",
+        "Por la Comunidad de Madrid, con la colaboración de las entidades locales.",
+        "Por el Estado, con la colaboración de la Comunidad de Madrid y de las entidades locales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La definición de “urgencia social” como “situación de carácter excepcional o extraordinario, o de agravamiento de las circunstancias personales o familiares, con incidencia en las condiciones de vulnerabilidad, que requiere una respuesta inmediata por parte del Sistema Público de Servicios Sociales” se recoge:",
+      "options": [
+        "En la Carta de Servicios del Samur Social.",
+        "En la Ley 12/2.022 de Servicios Sociales de la Comunidad de Madrid.",
+        "En el Plan Estratégico de Servicios Sociales de la ciudad de Madrid, 2.023-2.027."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La Emergencia colectiva afecta a un grupo de personas y/o familias:",
+      "options": [
+        "La respuesta se presta desde el sistema de emergencias de servicios sociales, sin requerir la intervención de otros servicios de emergencia.",
+        "La respuesta se presta desde el sistema de emergencias de servicios sociales, junto con la intervención de otros servicios de emergencia.",
+        "La respuesta se presta desde el sistema de emergencias de servicios sociales, pudiendo requerir la intervención de otros servicios de emergencia. -- 6 of 8 -- TS. Ayuntamiento de Madrid. Página - 7 - de 8"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Samur Social proporciona alojamiento con carácter temporal y transitorio desde (señala la opción incorrecta):",
+      "options": [
+        "Centro de Estancia Temporal San Isidro.",
+        "Centro de Estancia Temporal Caracolas.",
+        "Centro de Estancias Breves Álvarez Quintero."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Samur Social proporciona alojamiento con carácter temporal y transitorio:",
+      "options": [
+        "En la propia sede del Samur Social.",
+        "Mediante alojamiento en pensiones, hoteles y hostales.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Samur Social participa:",
+      "options": [
+        "En la Mesa de Vulnerabilidad del Mayor.",
+        "En los ETMFs.",
+        "En los CAFs."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En qué año inicia su intervención el Samur Social?:",
+      "options": [
+        "En junio de 1.998.",
+        "En junio de 2.000.",
+        "En junio de 2.004."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Los servicios contemplados en la Carta de Servicios del Samur Social se prestan (señala la opción incorrecta):",
+      "options": [
+        "De forma gratuita.",
+        "Por personal cualificada.",
+        "Desde la perspectiva comunitaria."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En la actualidad ya no se contempla como servicio del Samur Social:",
+      "options": [
+        "La organización del voluntariado social en grandes emergencias.",
+        "La atención a las personas sin hogar.",
+        "La respuesta a sugerencias, felicitaciones y reclamaciones."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las personas que son atendidas en la Unidad de Estancias Breves (señala la opción incorrecta):",
+      "options": [
+        "Da respuesta a las necesidades de alojamiento y manutención.",
+        "Está destinada a población afectada por una situación de emergencia.",
+        "No requiere de seguimiento social ni de coordinación con los servicios sociales de los distritos. -- 7 of 8 -- TS. Ayuntamiento de Madrid. Página - 8 - de 8 1.- A, p. 3 6.- B, p. 4-5 11.- C, p. 13 2.- C, p. 3 7.- C, p. 5 12.- C, p. 13 3.- B, p. 3 8.- A, p. 6 13.- C, p. 11 4.- A, p. 6 9.- A, p. 7 14.- C, p. 11 5.- A, p. 5 10.- B, p. 3 15.- A, p. 12 16.- B, p. 13 21.- B, p. 13 26.- C - 17.- A, p. 13 22.- C, p. 14 27.- B, p. 20 18.- A, p. 14 23.- C, p. 14 28.- C, p. 16 19.- C, p. 15 24.- B, p. 15 29.- A, p. 20 20.- C, p. 15 25.- A, p. 16 30.- C, p. 14 31.- B, p. 4 36.- A, p. 9 32.- B, p. 4 37.- C - 33.- B, p. 5 38.- C, p. 13 34.- A, p. 7-8 39.- B, p. 13 35.- C, p. 8 40.- C, p. 13 Plantilla de respuestas -- 8 of 8 --"
+      ],
+      "correct": 2
+    }
+  ]
+}

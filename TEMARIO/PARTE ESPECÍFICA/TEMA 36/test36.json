@@ -1,0 +1,366 @@
+{
+  "title": "Parte Específica - Tema 36: Red de Atención Social Primaria",
+  "source": "Preguntas extraídas de los tests PDF del temario.",
+  "questions": [
+    {
+      "q": "Entre los documentos más significativos para el desarrollo de la Atención Social Primaria en el Ayuntamiento de Madrid, una de las siguientes opciones no es correcta. Señálala:",
+      "options": [
+        "La Ley 11/2.003 de Servicios Sociales del Ayuntamiento de Madrid.",
+        "El modelo de mejora de atención social al ciudadano del Ayuntamiento de Madrid.",
+        "El Reglamento de Organización y Funcionamiento de Centros de Servicios Sociales del Ayuntamiento de Madrid."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuál de los siguientes documentos relacionados con los Servicios Sociales de Atención Primaria del Ayuntamiento de Madrid es el más antiguo?:",
+      "options": [
+        "La Carta de Servicios de los Centros de Servicios Sociales.",
+        "El Reglamento de Organización y Funcionamiento de Centros de Servicios Sociales del Ayuntamiento de Madrid.",
+        "El Plan de Atención Social Primaria."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál es el primer documento municipal que se aprueba para incrementar la calidad de la atención a los ciudadanos?:",
+      "options": [
+        "El Reglamento de Organización y Funcionamiento de Centros de Servicios Sociales del Ayuntamiento de Madrid.",
+        "El modelo de mejora de atención social al ciudadano del Ayuntamiento de Madrid.",
+        "El Plan de Atención Social Primaria."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En la actualidad, ¿Qué Dirección General asume la organización de la Atención Social Primaria?:",
+      "options": [
+        "La Dirección General de Personas Mayores y Atención Social Primaria.",
+        "La Dirección General de Servicios Sociales y Atención a la Discapacidad.",
+        "La Dirección General de Servicios Sociales y Emergencia Social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según el Reglamento, los Centros de Servicios Sociales dividen el territorio:",
+      "options": [
+        "En distritos.",
+        "En barrios.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El proceso de mejora de atención de los Centros de Servicios Sociales se inicia:",
+      "options": [
+        "En el año 1.996.",
+        "En el año 1997.",
+        "En el año 1.998. -- 2 of 15 -- TS. Ayuntamiento de Madrid. Página - 3 - de 15"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Los problemas más significativos encontrados en la elaboración del modelo de atención para los Servicios Sociales Generales fueron (señala la opción incorrecta):",
+      "options": [
+        "La sobrecarga administrativa de los trabajadores sociales.",
+        "La existencia de listas de espera.",
+        "La disparidad de modelos organizativos en los Centros."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Son objetivos del modelo de atención (señala la opción incorrecta):",
+      "options": [
+        "Racionalizar los recursos, tanto humanos como las prestaciones.",
+        "Agilizar la atención, garantizando la inmediatez en la respuesta.",
+        "Promover una cultura de transparencia y eficiencia en la organización de los Centros de Servicios Sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el modelo de atención, el acceso al Centro de Servicios Sociales se realiza a través de:",
+      "options": [
+        "La Unidad de Trabajo Social de Primera Atención.",
+        "La Unidad de Auxiliares de Servicios Sociales.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿De qué manera pretende el modelo de atención garantizar la inmediatez de la respuesta?:",
+      "options": [
+        "Mediante la creación de la UTS de Primera Atención.",
+        "Mediante la generalización de la cita previa.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En el modelo de atención se va a producir un desdoblamiento de la Unidad de Trabajo Social en dos unidades, son:",
+      "options": [
+        "La UTS de Primera Atención y la UTS de Zona.",
+        "La UTS de Primera Atención y la UTS de Programas.",
+        "La UTS de Zona y la UTS de Programas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En la Unidad de Trabajo Social de Zona, los profesionales realizan una intervención prolongada, en base a:",
+      "options": [
+        "La Ficha de Usuario de Primera Atención.",
+        "El Diseño de Intervención Social.",
+        "La Historia Social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La atención comunitaria será desarrollada desde:",
+      "options": [
+        "La Unidad de Trabajo Social de Primera Atención.",
+        "La Unidad de Trabajo Social de Zona.",
+        "Ambas opciones son correctas. -- 3 of 15 -- TS. Ayuntamiento de Madrid. Página - 4 - de 15"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En la Unidad de Trabajo Social de Primera Atención:",
+      "options": [
+        "No se gestiona ningún tipo de prestación.",
+        "Se gestionan las prestaciones que no pueden gestionar los trabajadores sociales de zona por motivos de agenda.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Unidad de Trabajo Social de Zona atenderá a:",
+      "options": [
+        "Los usuarios derivados de la UTS de Primera Atención.",
+        "Los usuarios que tienen o han tenido expediente en el Centro de Servicios Sociales, pero que no han tenido intervención en los últimos doce meses.",
+        "Ninguna de las opciones anteriores es correcta."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuál es el documento que cumplimentan los trabajadores sociales de Primera Atención?:",
+      "options": [
+        "La Ficha de Usuario de Primera Atención.",
+        "La Historia Social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Cuál es el documento que cumplimentan los trabajadores sociales de Zona?:",
+      "options": [
+        "La Historia Social.",
+        "El Diseño de Intervención Social.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según los datos de la Memoria del 2.022, ¿de cuántos Centros de Servicios Sociales dispone el Ayuntamiento de Madrid?:",
+      "options": [
+        "De 39 Centros de Servicios Sociales.",
+        "De 38 Centros de Servicios Sociales.",
+        "De 36 Centros de Servicios Sociales."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En cuál de los siguientes distritos hay cuatro Centros de Servicios Sociales?:",
+      "options": [
+        "Villa de Vallecas.",
+        "Puente de Vallecas.",
+        "Ciudad Lineal."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En cuál de los siguientes distritos no hay tres Centros de Servicios Sociales?:",
+      "options": [
+        "Carabanchel.",
+        "Latina.",
+        "Chamartín -- 4 of 15 -- TS. Ayuntamiento de Madrid. Página - 5 - de 15"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Señala la opción incorrecta en relación a la red de Atención Social Primaria:",
+      "options": [
+        "Todos los distritos cuentan con al menos un Centro de Servicios Sociales.",
+        "Dependen del Área de Gobierno que tenga competencias en materia de Servicios Sociales.",
+        "Se pretende que estén en el entorno en el que se desarrolla la vida cotidiana de los madrileños y madrileñas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Ayuntamiento de Madrid aprobó los Acuerdos para un Nuevo Modelo de Servicios Sociales:",
+      "options": [
+        "El 31 de mayo de 2.022.",
+        "El 31 de mayo de 2.021.",
+        "El 31 de mayo de 2.020."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La red de atención social primaria se dirige:",
+      "options": [
+        "A toda la población, con una perspectiva generalista.",
+        "A los grupos que se encuentran en situación de vulnerabilidad.",
+        "A los grupos que se encuentran en situación de desprotección."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Una de las líneas principales del nuevo modelo de Servicios Sociales plantea:",
+      "options": [
+        "Unos Servicios Sociales centrados en la persona, sus necesidades, capacidades y derechos.",
+        "Unos servicios garantistas, orientados hacia las demandas de la ciudadanía y adaptados a sus necesidades.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Desde los acuerdos planteados en el nuevo modelo de Servicios Sociales se proponen una serie de mandatos para la atención social primaria, entre ellos (señala la opción incorrecta):",
+      "options": [
+        "Externalizar la gestión.",
+        "Incorporar nuevos perfiles profesionales a los equipos.",
+        "Reconocer la especificidad de cada territorio."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Corresponde a la UTS de Zona:",
+      "options": [
+        "La valoración técnica de la situación.",
+        "La tramitación de los servicios y ayudas sociales del Ayuntamiento y de la Comunidad de Madrid, de acuerdo con la demanda del usuario.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿En qué año aprueba el Municipio de Madrid el primer documento normativo relacionado con la organización y funcionamiento de los Centros de Servicios Sociales?:",
+      "options": [
+        "En el año 1.984.",
+        "En el año 1.989.",
+        "En el año 1.998. -- 5 of 15 -- TS. Ayuntamiento de Madrid. Página - 6 - de 15"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Título I del Reglamento de Organización y Funcionamiento de los Centros de Servicios Sociales hace referencia a:",
+      "options": [
+        "El contenido de los Centros de Servicios Sociales.",
+        "El marco de referencia de los Centros de Servicios Sociales.",
+        "El funcionamiento de los Centros de Servicios Sociales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El Reglamento de Organización y Funcionamiento de los Centros de Servicios Sociales recogía:",
+      "options": [
+        "Un Programa.",
+        "Dos Programas.",
+        "Tres Programas."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El circuito de atención recoge que los casos urgentes pueden acudir:",
+      "options": [
+        "Por propia iniciativa.",
+        "Derivados del Servicio de Emergencia Social.",
+        "Además de las anteriores, derivados de otros Servicios."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "¿Qué número máximo de entrevistas se pueden realizar en Primera Atención?:",
+      "options": [
+        "Tres entrevistas.",
+        "Cuatro entrevistas.",
+        "No hay un número máximo de entrevistas establecidas ni en PA ni en Zona."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "¿Qué criterios se tienen en cuenta para realizar la zonificación de las UTS de Zona? (señala la opción incorrecta):",
+      "options": [
+        "El volumen de población.",
+        "La presencia de colectivos problemáticos en los barrios.",
+        "Los índices de necesidad y demanda."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "No es una característica de la metodología de intervención realizada en PA:",
+      "options": [
+        "Breve en el tiempo.",
+        "Ofrece información y seguimiento.",
+        "Realiza intervención, si procede, en situaciones de crisis."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La intervención en UTS de Zona plantea objetivos en diversos niveles:",
+      "options": [
+        "Individuales, familiares y grupales.",
+        "A corto plazo, a medio plazo y a largo plazo.",
+        "De prevención, de modificación y de contención. -- 6 of 15 -- TS. Ayuntamiento de Madrid. Página - 7 - de 15"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se considera una intervención de intensidad alta:",
+      "options": [
+        "De 12 a 20 entrevistas anuales.",
+        "De 10 a 16 entrevistas anuales.",
+        "De 7 a 14 entrevistas anuales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se considera una intervención de intensidad media:",
+      "options": [
+        "De 4 a 7 entrevistas anuales.",
+        "De 6 a 10 entrevistas anuales.",
+        "De 3 a 6 entrevistas anuales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Se considera una intervención de intensidad baja:",
+      "options": [
+        "De 1 a 3 entrevistas anuales.",
+        "De 2 a 3 entrevistas anuales.",
+        "De 1 a 2 entrevistas anuales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el Reglamento de Organización y Funcionamiento de los Centros de Servicios Sociales, son derechos de los usuarios (señala la opción incorrecta):",
+      "options": [
+        "Recibir información de su trabajador social sobre la intervención social desarrollada.",
+        "Informar verazmente a los profesionales implicados en la intervención.",
+        "Presentar reclamaciones ante el director, si está disconforme con la actuación del trabajador social."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Según el Reglamento, son funciones de la Unidad de Programas:",
+      "options": [
+        "Dar apoyo técnico a las Unidades de Trabajo Social.",
+        "Gestionar las prestaciones contenidas en cada Programa.",
+        "Ambas opciones son correctas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el Modelo de Atención, no es una competencia de la Unidad Administrativa de los Centros de Servicios Sociales:",
+      "options": [
+        "La recepción y canalización de los usuarios.",
+        "Diferenciar los usuarios susceptibles de atención en un Centro de Servicios Sociales de los que no lo son.",
+        "Informar a los usuarios de los horarios y requisitos para ser atendidos por las Unidades de Programas."
+      ],
+      "correct": 2
+    }
+  ]
+}
