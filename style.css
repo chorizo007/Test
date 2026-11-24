@@ -59,6 +59,92 @@ h1, h2 {
     color: #666;
 }
 
+#topic-docs {
+    margin-bottom: 20px;
+}
+
+#topic-docs button {
+    width: 100%;
+    background-color: #28a745;
+}
+
+#topic-docs button:hover {
+    background-color: #218838;
+}
+
+.container.pdf-open {
+    max-width: 1100px;
+}
+
+#pdf-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#pdf-header h2 {
+    text-align: left;
+    margin: 0;
+    font-size: 20px;
+}
+
+#pdf-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#pdf-select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    max-width: 320px;
+}
+
+#btn-close-pdf {
+    padding: 10px 18px;
+    font-size: 15px;
+    background-color: #6c757d;
+}
+
+#btn-close-pdf:hover {
+    background-color: #5a6268;
+}
+
+#pdf-pages {
+    height: 75vh;
+    overflow-y: auto;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #525659;
+}
+
+.pdf-page {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 12px;
+    background-color: #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.pdf-page:last-child {
+    margin-bottom: 0;
+}
+
+.pdf-status {
+    margin: 0;
+    padding: 20px 0;
+    text-align: center;
+    color: #f1f1f1;
+}
+
 button {
     padding: 15px;
     font-size: 18px;

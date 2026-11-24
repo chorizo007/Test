@@ -30,6 +30,20 @@ const topicEmpty = document.getElementById('topic-empty');
 const btnNext = document.getElementById('btn-next');
 const btnCheck = document.getElementById('btn-check');
 const btnBack = document.getElementById('btn-back');
+const container = document.querySelector('.container');
+const topicDocs = document.getElementById('topic-docs');
+const btnOpenPdf = document.getElementById('btn-open-pdf');
+const pdfContainer = document.getElementById('pdf-container');
+const pdfTitle = document.getElementById('pdf-title');
+const pdfSelect = document.getElementById('pdf-select');
+const pdfPages = document.getElementById('pdf-pages');
+const btnClosePdf = document.getElementById('btn-close-pdf');
+
+if (typeof pdfjsLib !== 'undefined') {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'vendor/pdfjs/pdf.worker.min.js';
+} else {
+    console.error('No se pudo cargar el visor de PDF.');
+}
 
 // --- LÓGICA DE LA INTERFAZ ---
 
@@ -37,6 +51,8 @@ function showMenu() {
     mainMenu.classList.remove('hidden');
     topicMenu.classList.add('hidden');
     testContainer.classList.add('hidden');
+    pdfContainer.classList.add('hidden');
+    container.classList.remove('pdf-open');
     btnNext.classList.add('hidden');
     btnCheck.classList.remove('hidden');
     awaitingNextTest = false;
@@ -50,6 +66,9 @@ function showTopicMenu(topics, title) {
     mainMenu.classList.add('hidden');
     topicMenu.classList.remove('hidden');
     testContainer.classList.add('hidden');
+    pdfContainer.classList.add('hidden');
+    container.classList.remove('pdf-open');
+    topicDocs.classList.add('hidden');
     topicMenuTitle.textContent = title;
     document.getElementById('btn-topics-back').textContent = 'Volver';
     topicButtons.replaceChildren();
@@ -82,8 +101,20 @@ function showTopicTestMenu(topic) {
     mainMenu.classList.add('hidden');
     topicMenu.classList.remove('hidden');
     testContainer.classList.add('hidden');
+    pdfContainer.classList.add('hidden');
+    container.classList.remove('pdf-open');
     topicMenuTitle.textContent = topic.title;
     document.getElementById('btn-topics-back').textContent = 'Volver a temas';
+
+    const topicPdfs = Array.isArray(topic.pdfs) ? topic.pdfs : [];
+    topicDocs.classList.toggle('hidden', topicPdfs.length === 0);
+    pdfSelect.replaceChildren();
+    topicPdfs.forEach((pdfPath, index) => {
+        const option = document.createElement('option');
+        option.value = String(index);
+        option.textContent = pdfLabel(pdfPath);
+        pdfSelect.appendChild(option);
+    });
 
     const topicTest = { ...topic.baseTest, menuTitle: 'Test del tema' };
     topicEmpty.textContent = 'Este tema no tiene un PDF de test disponible.';
@@ -101,6 +132,9 @@ function showGeneralTestMenu(tests, title) {
     mainMenu.classList.add('hidden');
     topicMenu.classList.remove('hidden');
     testContainer.classList.add('hidden');
+    pdfContainer.classList.add('hidden');
+    container.classList.remove('pdf-open');
+    topicDocs.classList.add('hidden');
     topicMenuTitle.textContent = title;
     document.getElementById('btn-topics-back').textContent = 'Volver';
     topicEmpty.textContent = 'Todavía no hay tests disponibles en esta sección.';
@@ -114,6 +148,90 @@ function shuffle(items) {
         [shuffled[index], shuffled[randomIndex]] = [shuffled[randomIndex], shuffled[index]];
     }
     return shuffled;
+}
+
+function pdfLabel(pdfPath) {
+    const fileName = pdfPath.split('/').pop();
+    return fileName.replace(/\.pdf$/i, '').replace(/[.\s]+$/, '');
+}
+
+let pdfRenderToken = 0;
+
+function showPdfStatus(message) {
+    const status = document.createElement('p');
+    status.className = 'pdf-status';
+    status.textContent = message;
+    pdfPages.replaceChildren(status);
+}
+
+async function renderPdf(pdfPath) {
+    const token = ++pdfRenderToken;
+    showPdfStatus('Cargando PDF…');
+
+    try {
+        const pdf = await pdfjsLib.getDocument(encodeURI(pdfPath)).promise;
+        if (token !== pdfRenderToken) return;
+
+        pdfPages.replaceChildren();
+        const ratio = window.devicePixelRatio || 1;
+        const availableWidth = (pdfPages.clientWidth || 900) - 24;
+
+        for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber++) {
+            const page = await pdf.getPage(pageNumber);
+            if (token !== pdfRenderToken) return;
+
+            const baseViewport = page.getViewport({ scale: 1 });
+            const viewport = page.getViewport({ scale: availableWidth / baseViewport.width });
+            const canvas = document.createElement('canvas');
+            canvas.className = 'pdf-page';
+            canvas.width = Math.floor(viewport.width * ratio);
+            canvas.height = Math.floor(viewport.height * ratio);
+            const renderTask = page.render({
+                canvasContext: canvas.getContext('2d'),
+                viewport,
+                ...(ratio === 1 ? {} : { transform: [ratio, 0, 0, ratio, 0, 0] })
+            });
+            await renderTask.promise;
+            if (token !== pdfRenderToken) return;
+            pdfPages.appendChild(canvas);
+        }
+    } catch (error) {
+        if (token !== pdfRenderToken) return;
+        console.error('Error al mostrar el PDF:', error);
+        showPdfStatus('No se pudo mostrar el PDF.');
+    }
+}
+
+function loadSelectedPdf() {
+    const pdfs = currentTopic && Array.isArray(currentTopic.pdfs) ? currentTopic.pdfs : [];
+    if (pdfs.length === 0) return;
+    const index = Math.min(Number(pdfSelect.value) || 0, pdfs.length - 1);
+    pdfSelect.value = String(index);
+    pdfTitle.textContent = currentTopic.title;
+    renderPdf(pdfs[index]);
+}
+
+function openPdfViewer() {
+    const pdfs = currentTopic && Array.isArray(currentTopic.pdfs) ? currentTopic.pdfs : [];
+    if (pdfs.length === 0) {
+        alert('Este tema no tiene un PDF disponible.');
+        return;
+    }
+    pdfSelect.classList.toggle('hidden', pdfs.length < 2);
+    mainMenu.classList.add('hidden');
+    topicMenu.classList.add('hidden');
+    testContainer.classList.add('hidden');
+    pdfContainer.classList.remove('hidden');
+    container.classList.add('pdf-open');
+    loadSelectedPdf();
+}
+
+function closePdfViewer() {
+    pdfRenderToken++;
+    pdfContainer.classList.add('hidden');
+    container.classList.remove('pdf-open');
+    pdfPages.replaceChildren();
+    topicMenu.classList.remove('hidden');
 }
 
 function returnToPreviousMenu() {
@@ -149,6 +267,8 @@ function startTest(test) {
     mainMenu.classList.add('hidden');
     topicMenu.classList.add('hidden');
     testContainer.classList.remove('hidden');
+    pdfContainer.classList.add('hidden');
+    container.classList.remove('pdf-open');
     testTitle.textContent = currentTest.title;
     optionsContainer.classList.remove('answered');
     loadQuestion();
@@ -386,6 +506,9 @@ document.getElementById('btn-general').addEventListener('click', () => {
 btnCheck.addEventListener('click', checkAnswer);
 btnNext.addEventListener('click', handleNextClick);
 btnBack.addEventListener('click', returnToPreviousMenu);
+btnOpenPdf.addEventListener('click', openPdfViewer);
+btnClosePdf.addEventListener('click', closePdfViewer);
+pdfSelect.addEventListener('change', loadSelectedPdf);
 document.getElementById('btn-topics-back').addEventListener('click', () => {
     if (currentMenu === 'topic-tests') {
         showTopicMenu(currentPartTopics, currentPartTitle);

@@ -13,6 +13,12 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 1/test-pdf-1-3.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 1/Tema I. (Parte 2) CE. Gobierno y Administración..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 1/Tema I. CE. Estructura. Derechos y deberes..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 1/Tema I. (Parte 2). Esquema. CE. Gobierno y Administración..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 1/Tema I. Esquema. Estructura CE. Derechos y deberes..pdf"
       ]
     },
     {
@@ -22,6 +28,10 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 2/test-pdf-2-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 2/Tema II. Organización territorial del Estado..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 2/Tema II. Esquema. Organización territorial del Estado..pdf"
       ]
     },
     {
@@ -31,6 +41,9 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 3/test-pdf-3-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 3/Tema III. Organización política y administrativa del Ayuntamiento..pdf"
       ]
     },
     {
@@ -40,6 +53,9 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 4/test-pdf-4-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 9/Tema IV. Organización administratva Ayuntamiento Madrid..pdf"
       ]
     },
     {
@@ -49,6 +65,9 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 5/test-pdf-5-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 5/Tema V. ROGAM. Áreas de Gobierno..pdf"
       ]
     },
     {
@@ -61,6 +80,9 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 6/test-pdf-6-2.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 6/Tema VI. Distritos..pdf"
       ]
     },
     {
@@ -70,6 +92,10 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 7/test-pdf-7-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 7/Tema VII. Estatuto Básico Empleado Público..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 7/Tema VII. Esquema.  Estatuto Básico Empleado Público..pdf"
       ]
     },
     {
@@ -79,6 +105,9 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 8/test-pdf-8-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 8/Tema VIII. Ley de Transparencia. Ordenanza de Transparencia..pdf"
       ]
     },
     {
@@ -88,6 +117,10 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 9/test-pdf-9-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 9/Tema IX. Ley de Procedimiento Administrativo Común..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 9/Tema IX.  Esquema. Ley del Procedimiento Administrativo Común..pdf"
       ]
     },
     {
@@ -97,34 +130,56 @@
         {
           "test": "TEMARIO/PARTE COMUN/TEMA 10/test-pdf-10-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 10/Tema X. Ley Régimen Jurídico Sector Público..pdf"
       ]
     },
     {
       "title": "Parte Común - Tema XI: Ley de Contratos del Sector Público",
       "test": "TEMARIO/PARTE COMUN/TEMA 11/test11.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 11/Tema XI. Ley de Contratos..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 11/Tema XI. Esquema. Ley Contratos..pdf"
+      ]
     },
     {
       "title": "Parte Común - Tema XII: Haciendas Locales",
       "test": "TEMARIO/PARTE COMUN/TEMA 12/test12.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 12/Tema XII. Haciendas Locales..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 12/Tema XII. Esquema. Haciendas Locales..pdf"
+      ]
     },
     {
       "title": "Parte Común - Tema XIII: Prevención de Riesgos Laborales",
       "test": "TEMARIO/PARTE COMUN/TEMA 13/test13.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 13/Tema XIII. Ley prevención riesgos laborales..pdf"
+      ]
     },
     {
       "title": "Parte Común - Tema XIV: Igualdad efectiva de mujeres y hombres",
       "test": "TEMARIO/PARTE COMUN/TEMA 14/test14.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE COMUN/TEMA 14/Tema XIV. Ley igualdad efectiva de mujeres y hombres..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 14/Anexo Tema XIV. III Plan igualdad entre mujeres y hombres..pdf",
+        "TEMARIO/PARTE COMUN/TEMA 14/Tema XIV. Esquema. Ley igualdad efectiva mujeres y hombres..pdf"
+      ]
     }
   ],
   "parteEspecifica": [
     {
       "title": "Parte Específica - Tema 15: Sistemas de protección social en España",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 15/test15.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 15/Tema 15. Sistemas de protección social en España..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 16: Sistema público de servicios sociales y bienestar",
@@ -133,6 +188,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 16/test-pdf-16-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 16/Tema 16. Sistema Público SS.SS. en las políticas de BS..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 15/Tema 16. Esquema. Evolución y marco legislativo de los SS.SS..pdf"
       ]
     },
     {
@@ -142,6 +201,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 17/test-pdf-17-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 17/Tema 17. SS.SS. como sistema de protección..pdf"
       ]
     },
     {
@@ -151,6 +213,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 18/test-pdf-18-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 18/Tema 18. Política social en el marco europeo..pdf"
       ]
     },
     {
@@ -160,6 +225,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 19/test-pdf-19-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 19/Tema 19. Ministerios con competencias en SS.SS. e igualdad..pdf"
       ]
     },
     {
@@ -169,6 +237,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 20/test-pdf-20-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 20/Tema 20. Seguridad Social en España..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 20/Tema 20. Esquema. Seguridad Social en España. (2).pdf"
       ]
     },
     {
@@ -178,6 +250,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 21/test-pdf-21-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 21/Tema 21. Voluntatiado. Legislación. Programa Municipal de Voluntariado..pdf"
       ]
     },
     {
@@ -187,6 +262,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 22/test-pdf-22-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 22/Tema 22. Consejería SS.SS..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 22/Tema 22. Esquema. Consejería SS.SS..pdf"
       ]
     },
     {
@@ -202,6 +281,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 23/test-pdf-23-3.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 23/Tema 23. Ley de Servicios Sociales CM..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 23/Tema 23. Esquema Ley Servicios Sociales CM..pdf"
       ]
     },
     {
@@ -217,6 +300,11 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 24/test-pdf-24-3.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 24/Tema 24. Normativa dependencia..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 24/Anexo Tema 24. Dependencia Ayto Madrid..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 24/Tema 24. Esquema. Ley Dependencia..pdf"
       ]
     },
     {
@@ -226,6 +314,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 25/test-pdf-25-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 25/Tema 25 (II). Competencias en SS.SS. de los Distritos..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 25/Tema 25. Área de Gobierno SS.SS. Distritos..pdf"
       ]
     },
     {
@@ -235,6 +327,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 26/test-pdf-26-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 26/Tema 26. Participación ciudadana..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 26/Tema 26. Esquema. Normativa participación ciudadana..pdf"
       ]
     },
     {
@@ -244,6 +340,11 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 27/test-pdf-27-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 27/Tema 27. Políticas de rentas básicas..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 27/Tema 27. Esquema. IMV..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 27/Tema 27. Esquema. RMI..pdf"
       ]
     },
     {
@@ -253,6 +354,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 28/test-pdf-28-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 28/Tema 28. Cooperación al Desarrollo..pdf"
       ]
     },
     {
@@ -262,6 +366,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 29/test-pdf-29-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 29/Tema 29. Exclusión socioresidencial..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 29/Tema 29. Esquema. Exclusión socioresidencial..pdf"
       ]
     },
     {
@@ -271,6 +379,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 30/test-pdf-30-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 30/Tema 30. La vivienda en el municipio de Madrid..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 30/Tema 30. Esquema. Vivienda. Marco legal y organizativo..pdf"
       ]
     },
     {
@@ -280,6 +392,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 31/test-pdf-31-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 31/Tema 31. Sistema educativo..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 31/Tema 31. Esquema. Sistema educativo..pdf"
       ]
     },
     {
@@ -289,6 +405,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 32/test-pdf-32-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 32/Tema 32. Salud Pública. Madrid Salud..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 32/Tema 32. Esquema. Salud Pública. Madrid Salud..pdf"
       ]
     },
     {
@@ -298,6 +418,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 33/test-pdf-33-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 33/Tema 33. Políticas de Empleo..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 33/Anexo tema 33. Estrategia Empleo Ayuntamiento..pdf"
       ]
     },
     {
@@ -307,6 +431,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 34/test-pdf-34-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 34/Tema 34. Necesidades sociales..pdf"
       ]
     },
     {
@@ -316,6 +443,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 35/test-pdf-35-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 35/Tema 35. Servicios Sociales Ayuntamiento de Madrid..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 35/Tema 35. Esquema. SS.SS. del Ayuntamiento. ASP y ASE..pdf"
       ]
     },
     {
@@ -325,6 +456,11 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 36/test-pdf-36-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 36/Tema 36. Red de ASP del Ayuntamiento de Madrid. - copia.pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 36/ANEXO Tema 36. Red de ASP del Ayuntamiento de Madrid..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 36/Tema 36. Esquema. Red de ASP..pdf"
       ]
     },
     {
@@ -334,6 +470,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 37/test-pdf-37-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 37/Tema 37. Intervención en situaciones de urgencia y emergencia..pdf"
       ]
     },
     {
@@ -343,6 +482,11 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 38/test-pdf-38-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 38/Tema 38. Atención social a la infancia..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 38/Tema 38. Esquema. Atención social infancia..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 38/Tema 38. Esquema. Recursos infancia..pdf"
       ]
     },
     {
@@ -355,12 +499,23 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 39/test-pdf-39-2.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 39/Ley infancia Comunidad de Madrid..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 39/Tema 39. Legislación Infancia..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 39/Tema 39. Esquema. Ley Infancia CM..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 39/Tema 39. Esquema. Ley Protección Jurídica del Menor..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 39/Tema 39. Esquema. LOPIVI..pdf"
       ]
     },
     {
       "title": "Parte Específica - Tema 40: Menores infractores",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 40/test40.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 40/Tema 40. Menores infractores..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 40/Tema 40. Esquema. Menores infractores..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 41: Adolescencia y juventud",
@@ -369,6 +524,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 41/test-pdf-41-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 41/Tema 41. Adolescencia y juventud..pdf"
       ]
     },
     {
@@ -378,6 +536,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 42/test-pdf-42-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 42/Guía lenguaje inclusivo Ayuntamiento de Madrid.pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 42/Tema 42. Políticas públicas para la igualdad..pdf"
       ]
     },
     {
@@ -390,6 +552,14 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 43/test-pdf-43-2.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 43/Tema 43. Parte I. VG. Legislación. Recursos CM..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 43/Tema 43. Parte II. VG.  Recursos Ayuntamiento..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 43/Tema 43. Anexo I. Nueva introducción al tema..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 43/Tema 43. Esquema. (Parte II). Legislación VG..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 43/Tema 43. Esquema. (Parte III). Recursos VG..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 43/Tema 43. Esquema. Ley de garantía de la libertad sexual..pdf"
       ]
     },
     {
@@ -399,6 +569,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 44/test-pdf-44-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 44/Tema 44. Normativa LGTBI. Programas municipales..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 44/Tema 44. Esquema. Normativa LGTBI. Programas..pdf"
       ]
     },
     {
@@ -408,6 +582,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 45/test-pdf-45-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 45/Tema 45. Las personas mayores..pdf"
       ]
     },
     {
@@ -417,6 +594,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 46/test-pdf-46-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 46/Tema 46. Atención social a las personas mayores..pdf"
       ]
     },
     {
@@ -426,6 +606,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 47/test-pdf-47-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 47/Tema 47. Ordenanza Ayyuntamiento Ayuda a Domicilio..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 47/Tema 47. Esquema.  Ordenanza Ayuntamiento Ayuda a Domicilio..pdf"
       ]
     },
     {
@@ -435,6 +619,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 48/test-pdf-48-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 48/Tema 48. Ordenanza prestaciones económicas..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 48/Tema 38. Esquema. Ordenanza prestaciones económicas..pdf"
       ]
     },
     {
@@ -444,6 +632,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 49/test-pdf-49-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 49/Tema 49. Adicciones. Plan de Adicciones Madrid..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 49/Tema 49. Esquema. Adicciones.  Plan Adicciones Madrid..pdf"
       ]
     },
     {
@@ -453,6 +645,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 50/test-pdf-50-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 50/Tema 50. Atención social a las adicciones..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 50/Tema 50. Esquema. Atención social adicciones. (2).pdf"
       ]
     },
     {
@@ -462,6 +658,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 51/test-pdf-51-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 51/Tema 51. Discapacidad..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 51/Anexo Tema 51. Atención a la discapacidad..pdf"
       ]
     },
     {
@@ -471,6 +671,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 52/test-pdf-52-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 52/Tema 52. Las personas sin hogar..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 52/Anexo Tema 52. PSH..pdf"
       ]
     },
     {
@@ -480,12 +684,19 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 53/test-pdf-53-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 53/Tema 53. Atención PSH..pdf"
       ]
     },
     {
       "title": "Parte Específica - Tema 54: Minorías étnicas e integración social",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 54/test54.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 54/Tema 54. Minorías étnicas e integración social..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 54/Anexo Tema 54. Actuaciones con minorías étnicas..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 55: Movimientos migratorios",
@@ -494,6 +705,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 55/test-pdf-55-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 55/Tema 55. Movimientos migratorios..pdf"
       ]
     },
     {
@@ -503,6 +717,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 56/test-pdf-56-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 56/Tema 56. Población migrante. Legislación..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 56/Tema 56. Esquema. Legislación migración..pdf"
       ]
     },
     {
@@ -512,12 +730,18 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 57/test-pdf-57-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 57/Tema 57. Atención social a la población inmigrante..pdf"
       ]
     },
     {
       "title": "Parte Específica - Tema 58: Salud mental",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 58/test58.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 58/Tema 58. Salud Mental..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 59: Trabajo social como disciplina",
@@ -526,6 +750,10 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 59/test-pdf-59-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 59/Tema 59. TS como disciplina..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 59/Tema 59. Esquema. TS como disciplina..pdf"
       ]
     },
     {
@@ -535,6 +763,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 60/test-pdf-60-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 60/Tema 60. Ética del TS y de la Administración.pdf"
       ]
     },
     {
@@ -544,6 +775,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 61/test-pdf-61-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 61/Tema 61. Intervención individual y familiar..pdf"
       ]
     },
     {
@@ -553,22 +787,34 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 62/test-pdf-62-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 62/Tema 62. Trabajo social grupal..pdf"
       ]
     },
     {
       "title": "Parte Específica - Tema 63: Trabajo social comunitario",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 63/test63.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 63/Tema 63. TS. Comunitario..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 64: Trabajo social en red",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 64/test64.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 64/Tema 64. TS en red..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 65: Técnicas de trabajo social",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 65/test65.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 65/Tema 65. Técnicas en Trabajo Social..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 66: Planificación y evaluación",
@@ -577,17 +823,28 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 66/test-pdf-66-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 66/Tema 66. Planificación y evaluación..pdf"
       ]
     },
     {
       "title": "Parte Específica - Tema 67: Tecnologías de la información y protección de datos",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 67/test67.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 67/Tema 67. Tecnologías Información. Protección de datos..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 67/Tema 67. Esquema. Protección de datos..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 68: Planificación y gestión presupuestaria",
       "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 68/test68.json",
-      "pdfTests": []
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 68/Tema 68. Planificación y gestión presupuestaria..pdf",
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 68/Tema 68. Esquema. Planificación y gestión presupuestaria..pdf"
+      ]
     },
     {
       "title": "Parte Específica - Tema 69: Calidad y cartas de servicios",
@@ -599,6 +856,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 69/test-pdf-69-2.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 69/Tema 69. Calidad, Cartas de servicios..pdf"
       ]
     },
     {
@@ -608,6 +868,9 @@
         {
           "test": "TEMARIO/PARTE ESPECÍFICA/TEMA 70/test-pdf-70-1.json"
         }
+      ],
+      "pdfs": [
+        "TEMARIO/PARTE ESPECÍFICA/TEMA 70/Tema 70. La mediación..pdf"
       ]
     }
   ]

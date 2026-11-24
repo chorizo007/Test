@@ -23,8 +23,23 @@
                 <h1 id="topic-menu-title">Parte Común</h1>
                 <button id="btn-topics-back">Volver</button>
             </div>
+            <div id="topic-docs" class="hidden">
+                <button id="btn-open-pdf">Ver PDF del tema</button>
+            </div>
             <div id="topic-buttons" class="topic-buttons"></div>
             <p id="topic-empty" class="hidden">Todavía no hay tests disponibles en esta sección.</p>
+        </div>
+
+        <!-- Visor de PDF integrado en la página -->
+        <div id="pdf-container" class="hidden">
+            <div id="pdf-header">
+                <h2 id="pdf-title">PDF del tema</h2>
+                <div id="pdf-actions">
+                    <select id="pdf-select" class="hidden" aria-label="Documentos del tema"></select>
+                    <button id="btn-close-pdf">Salir</button>
+                </div>
+            </div>
+            <div id="pdf-pages" aria-live="polite"></div>
         </div>
 
         <!-- Contenedor para mostrar los test -->
@@ -44,6 +59,7 @@
             </div>
         </div>
     </div>
+    <script src="vendor/pdfjs/pdf.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
