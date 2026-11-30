@@ -1,0 +1,246 @@
+{
+  "title": "Aranjuez - Tema 3: Ciudadanía en la infancia y la adolescencia",
+  "source": "Preguntas elaboradas a partir de la sesión 4 sobre ciudadanía en la infancia y la adolescencia y agentes en la sociedad digital.",
+  "questions": [
+    {
+      "q": "Según la Estrategia Estatal, la participación de la infancia y la adolescencia ha de ser:",
+      "options": [
+        "Exclusiva del ámbito familiar.",
+        "Inclusiva y sistemática a escala local, nacional y supranacional.",
+        "Voluntaria y sin seguimiento.",
+        "Puntual y limitada al ámbito escolar."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Entre las medidas propuestas por la Estrategia Estatal para la participación infantil se encuentra:",
+      "options": [
+        "Habilitar medios eficaces y accesibles para que los niños y niñas presenten quejas.",
+        "Sustituir los consejos locales por órganos técnicos.",
+        "Crear consejos exclusivamente para personas adultas.",
+        "Limitar la participación a los mayores de 16 años."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Entre los criterios para una valoración crítica de la participación infantil se señala que:",
+      "options": [
+        "Existe un exceso de normativa autonómica que regula en detalle la participación.",
+        "Los consejos de participación no dependen de ninguna administración.",
+        "La participación infantil está plenamente garantizada en todas las comunidades autónomas.",
+        "Existe poca normativa de desarrollo a nivel autonómico que concrete los derechos de participación."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Según el diagnóstico de la situación de la participación infantil en España (Plataforma de Infancia, 2024), entre los problemas detectados están:",
+      "options": [
+        "El exceso de presupuesto destinado a participación infantil.",
+        "La excesiva evaluación de los procesos participativos.",
+        "La ausencia de asignación de recursos económicos, la falta de accesibilidad y la carencia de datos.",
+        "La sobrerrepresentación de la infancia migrante en los consejos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La ausencia de un estatus formal de ciudadanía en la infancia y la adolescencia contribuye a:",
+      "options": [
+        "El aumento de la participación política de la infancia.",
+        "La reducción de la intervención de los servicios sociales.",
+        "La eliminación de las relaciones de poder entre generaciones.",
+        "La tutela y la asignación de roles limitados para los niños, niñas y adolescentes."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Para Thomas Humphrey Marshall, la ciudadanía es:",
+      "options": [
+        "Un estatus otorgado a los miembros de pleno derecho de una sociedad, que iguala a ciudadanos y ciudadanas en derechos y deberes.",
+        "Un conjunto de derechos que solo se adquieren con la mayoría de edad.",
+        "Un título académico.",
+        "Una condición reservada a quienes tienen capacidad económica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según Gaitán (2018), la ciudadanía de los niños se ha entendido a menudo como:",
+      "options": [
+        "Ciudadanía plena desde el nacimiento.",
+        "Una categoría sin relación con la tutela adulta.",
+        "«Ciudadanos en espera» o «aprendices de ciudadanos».",
+        "Ciudadanía limitada a los derechos civiles."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La definición de ciudadanía digital de la UNESCO alude al conjunto de competencias que facultan a la ciudadanía a:",
+      "options": [
+        "Programar aplicaciones informáticas de forma profesional.",
+        "Utilizar únicamente redes sociales con fines comerciales.",
+        "Gestionar los datos personales de terceros.",
+        "Acceder, recuperar, comprender, evaluar y utilizar información con fines creativos, utilizando diversas herramientas de manera crítica, ética y eficaz."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Las normas de comportamiento relacionadas con el uso de la tecnología se organizan, según Ribble, Bailey y Ross (2004), en:",
+      "options": [
+        "5 áreas: acceso, uso, riesgo, seguridad y privacidad.",
+        "12 áreas, una por cada derecho digital reconocido.",
+        "9 áreas generales: netiqueta, comunicación, educación, acceso, comercio, responsabilidad, derechos, ergonomía y riesgos.",
+        "3 áreas: técnica, ética y legal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En relación con la ciudadanía digital activa de los niños y niñas, es determinante:",
+      "options": [
+        "La prohibición del uso de redes sociales hasta los 18 años.",
+        "La eliminación de la alfabetización digital del currículo escolar.",
+        "La restricción del acceso a Internet a los centros educativos.",
+        "El ejercicio de ciudadanía digital «de facto» frente a la limitación normativa basada en las edades de consentimiento."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La alfabetización digital se entiende como un proceso de aprendizaje:",
+      "options": [
+        "Circunscrito al ámbito familiar.",
+        "Exclusivamente formal y escolar.",
+        "Multinivel: formal, no formal e informal.",
+        "Limitado a la educación secundaria."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El primer límite de la ciudadanía digital señalado en la sesión se refiere a:",
+      "options": [
+        "La ausencia de regulación europea.",
+        "Los espacios sociales e institucionales para el aprendizaje, transformados por la digitalización.",
+        "La falta de dispositivos electrónicos en los hogares.",
+        "La prohibición del uso de móviles en los centros educativos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En relación con las competencias clave en el entorno digital, se valora en positivo:",
+      "options": [
+        "La sustitución de los docentes por algoritmos.",
+        "La especialización exclusiva en programación.",
+        "La reducción del tiempo de uso de pantallas a cero.",
+        "La alfabetización digital y la formación del pensamiento crítico, para evitar la exclusión digital."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Sobre la gobernanza educativa y la digitalización del aula, la investigación empírica señala que:",
+      "options": [
+        "La digitalización parece instrumental, integrando software y hardware de forma acelerada, con transformaciones no negociadas entre los agentes.",
+        "La digitalización siempre mejora los resultados académicos.",
+        "Los centros educativos han rechazado completamente la tecnología.",
+        "La digitalización ha eliminado la figura del docente."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según el cuarto límite, los niños, niñas y adolescentes reclaman:",
+      "options": [
+        "Menos autonomía en el uso de la tecnología.",
+        "Dejar de ser identificados únicamente como receptores y aprendices, y adoptar un rol de descubridores y creadores de ideas.",
+        "Que se prohíba su participación en la vida pública.",
+        "Más horas de clase magistral."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Entre los elementos para una gobernanza de Internet con participación de los niños y niñas se propone:",
+      "options": [
+        "Prohibir la coordinación entre administraciones.",
+        "Excluir a la infancia de los procesos de decisión sobre Internet.",
+        "Estimular la interacción voluntaria y normada de los agentes del entorno digital y no aislar a los actores de los espacios de decisión.",
+        "Dejar la regulación exclusivamente en manos de las empresas tecnológicas."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El artículo 12 de la Convención sobre los Derechos del Niño reconoce:",
+      "options": [
+        "El derecho al trabajo a partir de los 16 años.",
+        "El derecho del niño a expresar su opinión y a que esta sea tenida en cuenta en las decisiones que le afecten.",
+        "El derecho a emitir votos en las elecciones generales.",
+        "El derecho a la propiedad privada."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La participación infantil, según los principios de la Convención, debe ser:",
+      "options": [
+        "Anónima y sin información previa.",
+        "Activa, libre e informada, adaptada a la edad y madurez.",
+        "Únicamente escrita y formal.",
+        "Dirigida y limitada por los adultos."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El artículo 45 de la LOPIVI, sobre uso seguro y responsable de Internet, establece que las administraciones públicas:",
+      "options": [
+        "Prohibirán el acceso a Internet a los menores de 14 años.",
+        "Bloquearán todas las redes sociales en los centros educativos.",
+        "Desarrollarán campañas de educación, sensibilización y difusión y pondrán a disposición un servicio específico de línea de ayuda.",
+        "Delegarán la regulación en las familias."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El artículo 46 de la LOPIVI, sobre diagnóstico y control de contenidos, prevé que se realicen periódicamente:",
+      "options": [
+        "Inspecciones policiales en los domicilios.",
+        "Pruebas de nivel de competencia digital al alumnado.",
+        "Auditorías económicas a las familias.",
+        "Diagnósticos sobre el uso seguro de Internet entre los niños, en colaboración con el sector privado."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La Carta de Derechos Digitales de España fue presentada en:",
+      "options": [
+        "Febrero de 2024.",
+        "Julio de 2021.",
+        "Enero de 2018.",
+        "Noviembre de 1989."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El epígrafe XVII de la Carta de Derechos Digitales se refiere a:",
+      "options": [
+        "El derecho a la desconexión digital.",
+        "El derecho a la identidad en el entorno digital.",
+        "El derecho a la educación digital.",
+        "Los derechos ante la inteligencia artificial."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El epígrafe XXV de la Carta de Derechos Digitales reconoce, en materia de inteligencia artificial:",
+      "options": [
+        "El derecho a que todas las decisiones sean automáticas.",
+        "El derecho a solicitar supervisión e intervención humana y a impugnar decisiones automatizadas que produzcan efectos en la esfera personal.",
+        "El derecho a entrenar algoritmos con datos de terceros.",
+        "La prohibición del uso de la inteligencia artificial."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Qué normativa europea, que protege el consumo digital, entró en vigor el 17 de febrero de 2024?",
+      "options": [
+        "El Reglamento de Inteligencia Artificial.",
+        "El Reglamento General de Protección de Datos (RGPD).",
+        "La Directiva de Servicios de Comunicación Audiovisual.",
+        "El Reglamento Europeo de Servicios Digitales (DSA)."
+      ],
+      "correct": 3
+    }
+  ]
+}

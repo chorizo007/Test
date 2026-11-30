@@ -1,0 +1,366 @@
+{
+  "title": "Aranjuez - Tema 1: Ordenanza de Servicios Sociales",
+  "source": "Preguntas elaboradas a partir de la Ordenanza reguladora de las prestaciones económicas y en especie del sistema público de Servicios Sociales del Ayuntamiento de Aranjuez.",
+  "questions": [
+    {
+      "q": "¿Cuál es el objeto de la Ordenanza reguladora de las prestaciones económicas y en especie del Ayuntamiento de Aranjuez?",
+      "options": [
+        "Regular las tasas municipales por ocupación de la vía pública.",
+        "Regular las prestaciones económicas y en especie del sistema público de Servicios Sociales municipal para la atención de necesidades sociales, prevenir la exclusión y favorecer la inclusión social.",
+        "Establecer el procedimiento sancionador en materia de servicios sociales.",
+        "Regular exclusivamente las ayudas de emergencia social concedidas por la Comunidad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿En qué ámbito territorial se aplica la Ordenanza?",
+      "options": [
+        "En toda la Comunidad de Madrid.",
+        "En la comarca del Real Sitio y Villa de Aranjuez, incluidos los municipios limítrofes.",
+        "En el término municipal de Aranjuez.",
+        "En los municipios de más de 20.000 habitantes de la Comunidad de Madrid."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según el artículo 3, se entienden por prestaciones económicas:",
+      "options": [
+        "Las entregas dinerarias, que podrán ser de pago único o fraccionado, según la naturaleza de la necesidad y la valoración técnica de idoneidad.",
+        "Los servicios prestados directamente por los profesionales de los servicios sociales.",
+        "Únicamente las ayudas abonadas mediante transferencia bancaria en un solo pago.",
+        "Las entregas en especie destinadas a cubrir necesidades básicas de alimentación."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Las ayudas económicas de emergencia social se caracterizan por:",
+      "options": [
+        "Tener carácter extraordinario y no periódico, dirigidas a superar situaciones de necesidad económica coyuntural y urgente.",
+        "Concederse únicamente a unidades familiares con menores a cargo.",
+        "Tener carácter periódico y estar vinculadas a un proceso de integración social.",
+        "Ser compatibles con cualquier otra ayuda pública por el mismo concepto."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Con carácter general, ¿cuántas ayudas se conceden al año por unidad familiar?",
+      "options": [
+        "Dos ayudas al año por unidad familiar.",
+        "No existe límite en el número de ayudas al año.",
+        "Tres ayudas al año por unidad familiar.",
+        "Una ayuda al año por unidad familiar, salvo situaciones valoradas por la Coordinación y Dirección."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Respecto a la compatibilidad de las ayudas, la Ordenanza establece que:",
+      "options": [
+        "Son compatibles con cualquier otra ayuda de las Administraciones Públicas.",
+        "Son incompatibles con otras ayudas de las Administraciones Públicas para el mismo concepto y periodo de tiempo.",
+        "La incompatibilidad se aprecia únicamente si la otra ayuda supera el 50% del IPREM.",
+        "Solo son incompatibles con ayudas de la Comunidad de Madrid."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Todas las prestaciones reguladas en la Ordenanza están sujetas a:",
+      "options": [
+        "La aprobación previa de la Comunidad de Madrid.",
+        "La autorización del Pleno del Ayuntamiento.",
+        "La valoración previa realizada por el trabajador o trabajadora social de referencia de la persona o familia.",
+        "Un informe preceptivo de la Intervención municipal."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El dictamen técnico que avala la valoración de la situación individual y familiar se elabora:",
+      "options": [
+        "Por el Concejal de Bienestar Social.",
+        "Por la Coordinadora de Servicios Sociales, a propuesta del trabajador o trabajadora social de referencia.",
+        "Por la Dirección General de Infancia de la Comunidad de Madrid.",
+        "Por el propio solicitante, mediante declaración responsable."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Qué instrumento avala el dictamen profesional en el proceso de intervención social?",
+      "options": [
+        "El certificado de empadronamiento.",
+        "El informe de vida laboral.",
+        "El informe social que elabora y firma el trabajador o trabajadora social.",
+        "La declaración de la renta del solicitante."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Las ayudas reguladas en la Ordenanza tienen carácter subsidiario, lo que significa que:",
+      "options": [
+        "Previamente a su tramitación es preciso agotar otros posibles recursos de similar naturaleza a los que se tuviera derecho, debiendo quedar constancia en el informe social.",
+        "Solo se conceden cuando el solicitante renuncia a otros recursos.",
+        "Se conceden únicamente a personas sin ingresos.",
+        "Se conceden antes que cualquier otro recurso."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según el artículo 10, las ayudas indirectas son aquellas que:",
+      "options": [
+        "Se abonan en metálico en la oficina de servicios sociales.",
+        "Se conceden al beneficiario y se abonan singularmente al profesional, proveedor, institución o centro que presta el servicio.",
+        "Se abonan personalmente al propio beneficiario o a su representante legal.",
+        "Se conceden sin resolución expresa."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál es el importe máximo anual de la ayuda para una unidad familiar de 3 miembros?",
+      "options": [
+        "Hasta el 180% del IPREM.",
+        "Hasta el 120% del IPREM.",
+        "Hasta el 140% del IPREM.",
+        "Hasta el 160% del IPREM."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "¿Cuál es el importe máximo anual para una unidad familiar de 5 o más miembros?",
+      "options": [
+        "Hasta el 220% del IPREM.",
+        "Hasta el 180% del IPREM.",
+        "Hasta el 200% del IPREM.",
+        "Hasta el 160% del IPREM."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La base de cálculo de las cuantías máximas de las ayudas es:",
+      "options": [
+        "El Salario Mínimo Interprofesional (SMI).",
+        "El Indicador Público de Renta de Efectos Múltiples (IPREM).",
+        "El Índice de Precios al Consumo (IPC).",
+        "La base imponible del IRPF."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las ayudas familiares están destinadas a:",
+      "options": [
+        "Sufragar estudios universitarios.",
+        "Cubrir necesidades básicas de subsistencia, siendo siempre un apoyo a la intervención social.",
+        "Pagar los suministros de luz y gas exclusivamente.",
+        "Financiar la compra de una vivienda habitual."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para solicitar las ayudas familiares es necesario:",
+      "options": [
+        "Tener hijos menores de edad.",
+        "Estar en trámite de alguna prestación económica de analógica naturaleza del sistema público (RMI, pensiones, subsidios, prestaciones por desempleo...) y solo se concederán hasta la resolución de la misma, o bien estar percibiendo una prestación insuficiente.",
+        "Estar percibiendo ya una prestación económica análoga del sistema público.",
+        "No haber solicitado nunca otra ayuda pública."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Las ayudas para alimentación infantil se dirigen a garantizar la alimentación del menor:",
+      "options": [
+        "Hasta los 6 años de edad.",
+        "Hasta los 3 años de edad.",
+        "Hasta la mayoría de edad.",
+        "Hasta el primer año de vida."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El importe máximo anual de las ayudas para alimentación infantil no excederá de:",
+      "options": [
+        "3 veces el IPREM mensual.",
+        "1 vez el IPREM mensual.",
+        "2 veces el IPREM mensual.",
+        "1,50 veces el IPREM mensual."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En las ayudas para la vivienda destinadas a prevenir desahucios, la cuantía total anual:",
+      "options": [
+        "No podrá superar 1,50 veces el IPREM mensual vigente.",
+        "No podrá superar 2 veces el IPREM mensual vigente.",
+        "No podrá superar 1 vez el IPREM mensual vigente.",
+        "No tiene límite."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "En las ayudas para la instalación en una nueva vivienda se contempla el pago de:",
+      "options": [
+        "Los tres primeros recibos del alquiler, sin límite de importe.",
+        "La fianza del alquiler y los muebles de la vivienda, con un máximo de 3 veces el IPREM mensual.",
+        "Únicamente los suministros básicos, con un máximo de 1 vez el IPREM mensual.",
+        "Los dos primeros recibos del alquiler de la vivienda y de los contratos de suministros básicos (luz, agua y gas), con un importe anual máximo de 2 veces el IPREM mensual."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "El importe máximo anual de las ayudas para la adquisición de enseres, electrodomésticos y mobiliario doméstico de primera necesidad es de:",
+      "options": [
+        "2 veces el IPREM mensual.",
+        "1 vez el IPREM mensual.",
+        "1,50 veces el IPREM mensual.",
+        "2,50 veces el IPREM mensual."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Para ser destinatario de las ayudas de suministro de luz, es requisito imprescindible:",
+      "options": [
+        "Tener menores a cargo.",
+        "Haber sido beneficiario de una ayuda de vivienda en el año anterior.",
+        "Ser titular del contrato y tener reconocido el bono social por la suministradora correspondiente.",
+        "Acreditar un mínimo de 5 años de empadronamiento."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La cuantía total anual de las ayudas para alojamiento alternativo:",
+      "options": [
+        "No podrá superar 1,50 veces el IPREM mensual vigente.",
+        "No podrá superar 1 vez el IPREM mensual vigente.",
+        "Se ajusta al coste real del alojamiento sin límite.",
+        "No podrá superar 2 veces el IPREM mensual vigente."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Las ayudas complementarias para escuela infantil se destinan a menores de:",
+      "options": [
+        "16 años.",
+        "6 años.",
+        "10 años.",
+        "3 años que, por necesidades familiares o características del menor, lo requieran."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "A los efectos de la Ordenanza, se entiende por unidad familiar la constituida por:",
+      "options": [
+        "El solicitante y las personas que tengan ingresos superiores al IPREM.",
+        "El solicitante, su cónyuge y sus hijos exclusivamente.",
+        "El solicitante y todas las personas que convivan en el domicilio, unidas por cualquier vínculo.",
+        "El solicitante y las personas empadronadas y que convivan en el mismo domicilio, unidas por relación conyugal o análoga, adoptiva, de consanguinidad o afinidad hasta segundo grado."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "¿Quién puede ser destinatario de las ayudas?",
+      "options": [
+        "Cualquier menor de edad no emancipado.",
+        "Únicamente las familias con menores a cargo.",
+        "Únicamente las personas mayores de edad.",
+        "Las personas mayores de edad o menores emancipados."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Para el cálculo de los ingresos netos mensuales de la unidad familiar se contabilizan:",
+      "options": [
+        "Los ingresos de los últimos doce meses.",
+        "Los ingresos del último mes.",
+        "Dieciocho meses.",
+        "La media de los ingresos de los tres últimos meses."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Como descuento aplicable sobre los ingresos, se contemplan los gastos de vivienda (alquiler o hipoteca) hasta un máximo de:",
+      "options": [
+        "El 150% del IPREM mensual.",
+        "El 50% del IPREM mensual.",
+        "El 100% del IPREM mensual.",
+        "El 200% del IPREM mensual."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Si la solicitud no reúne los requisitos o falta documentación, el interesado deberá subsanarla en un plazo de:",
+      "options": [
+        "20 días naturales.",
+        "10 días hábiles improrrogables.",
+        "5 días hábiles improrrogables.",
+        "15 días hábiles improrrogables."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La resolución y notificación a los interesados deberá producirse en un plazo máximo de:",
+      "options": [
+        "Un mes desde la solicitud.",
+        "Dos meses desde la solicitud.",
+        "Tres meses desde la solicitud.",
+        "Seis meses desde la solicitud."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "En el caso de ayudas extraordinarias de emergencia o fuerza mayor, el plazo máximo de resolución será de:",
+      "options": [
+        "Dos días a contar desde la fecha del hecho causante.",
+        "Diez días hábiles a contar desde la solicitud.",
+        "Un mes desde el hecho causante.",
+        "Tres meses desde la solicitud."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Si no recae resolución expresa, la solicitud de ayuda se entenderá:",
+      "options": [
+        "Estimada por silencio administrativo.",
+        "Desestimada.",
+        "Caducada.",
+        "Suspendida hasta que se resuelva el recurso."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El plazo para justificar las subvenciones por los destinatarios es de:",
+      "options": [
+        "2 meses desde la resolución de concesión.",
+        "15 días naturales desde el abono de la ayuda.",
+        "30 días naturales a partir del abono de la ayuda concedida.",
+        "3 meses desde el abono."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El pago de las ayudas se realiza:",
+      "options": [
+        "En metálico en la Tesorería Municipal.",
+        "Mediante transferencia bancaria, por la Tesorería Municipal, al número de cuenta que determine el destinatario y que figure en el documento de alta de terceros.",
+        "Mediante cheque nominativo.",
+        "Mediante entrega de bienes en especie."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "¿Cuál de las siguientes es causa de extinción de las ayudas?",
+      "options": [
+        "El traslado a otro domicilio fuera del municipio de Aranjuez durante la tramitación de la prestación.",
+        "La solicitud de otra ayuda pública.",
+        "El cambio de trabajador o trabajadora social de referencia.",
+        "La modificación del IPREM."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "El desistimiento o la renuncia a la ayuda:",
+      "options": [
+        "Solo puede formularse antes de la resolución.",
+        "Debe formalizarse mediante comparecencia personal en el Ayuntamiento.",
+        "Puede formularse en cualquier fase del procedimiento y debe constar por escrito.",
+        "No está previsto en la Ordenanza."
+      ],
+      "correct": 2
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const testData = { parteComun: [], parteEspecifica: [] };
+const testData = { parteComun: [], parteEspecifica: [], aranjuez: [] };
 
 // --- VARIABLES GLOBALES ---
 let currentTest = null;
@@ -436,12 +436,14 @@ async function loadTests() {
             throw new Error('El manifiesto debe incluir tests para al menos 20 temas.');
         }
 
-        const [parteComun, parteEspecifica] = await Promise.all([
+        const [parteComun, parteEspecifica, aranjuez] = await Promise.all([
             loadTopics(manifest.parteComun),
-            loadTopics(manifest.parteEspecifica)
+            loadTopics(manifest.parteEspecifica),
+            loadTopics(Array.isArray(manifest.aranjuez) ? manifest.aranjuez : [])
         ]);
         testData.parteComun = parteComun;
         testData.parteEspecifica = parteEspecifica;
+        testData.aranjuez = aranjuez;
         testsLoaded = true;
     } catch (error) {
         testsLoadError = error;
@@ -473,6 +475,14 @@ document.getElementById('btn-especifica').addEventListener('click', () => {
         return;
     }
     showTopicMenu(testData.parteEspecifica, 'Parte Específica');
+});
+
+document.getElementById('btn-aranjuez').addEventListener('click', () => {
+    if (!testsLoaded) {
+        showTestsLoadError();
+        return;
+    }
+    showTopicMenu(testData.aranjuez, 'Aranjuez');
 });
 
 document.getElementById('btn-general').addEventListener('click', () => {

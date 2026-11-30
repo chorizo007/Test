@@ -873,5 +873,39 @@
         "TEMARIO/PARTE ESPECÍFICA/TEMA 70/Tema 70. La mediación..pdf"
       ]
     }
+  ],
+  "aranjuez": [
+    {
+      "title": "Aranjuez - Tema 1: Ordenanza de Servicios Sociales",
+      "test": "TEMARIO/ARANJUEZ/test-aranjuez-1.json",
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/ARANJUEZ/ORDENANZA SERVICIOS SOCIALES.pdf"
+      ]
+    },
+    {
+      "title": "Aranjuez - Tema 2: Ley Orgánica 8/2021 y protección a la infancia",
+      "test": "TEMARIO/ARANJUEZ/test-aranjuez-2.json",
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/ARANJUEZ/El desarrollo de la Ley Orgánica 8.pdf"
+      ]
+    },
+    {
+      "title": "Aranjuez - Tema 3: Ciudadanía en la infancia y la adolescencia",
+      "test": "TEMARIO/ARANJUEZ/test-aranjuez-3.json",
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/ARANJUEZ/SESIÓN 4_Ciudadanía en la Infancia y Adolescencia-Sociedad Digital_Kepa Paul Larrañaga.pdf"
+      ]
+    },
+    {
+      "title": "Aranjuez - Tema 4: Infancia y adolescencia en la sociedad digital",
+      "test": "TEMARIO/ARANJUEZ/test-aranjuez-4.json",
+      "pdfTests": [],
+      "pdfs": [
+        "TEMARIO/ARANJUEZ/SESIÓN 4_Ciudadanía en la Infancia y Adolescencia-Sociedad Digital_Kepa Paul Larrañaga.pdf"
+      ]
+    }
   ]
 }

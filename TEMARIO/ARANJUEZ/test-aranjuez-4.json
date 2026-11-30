@@ -1,0 +1,296 @@
+{
+  "title": "Aranjuez - Tema 4: Infancia y adolescencia en la sociedad digital",
+  "source": "Preguntas elaboradas a partir de la sesión 4 sobre ciudadanía en la infancia y la adolescencia y agentes en la sociedad digital.",
+  "questions": [
+    {
+      "q": "¿Qué es el ecosistema digital?",
+      "options": [
+        "Un programa informático de gestión empresarial.",
+        "Un entorno con una infraestructura digital auto organizada, marcada por estrategias que ofrecen servicios y productos digitales mediante una interacción en red entre usuarios y empresas.",
+        "La red física de cables y antenas de un país.",
+        "Un conjunto de dispositivos electrónicos de uso doméstico."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El entorno digital se caracteriza por ser:",
+      "options": [
+        "Global y abierto, difuminando los límites del espacio y los territorios, con efecto sobre conceptos como jurisdicción y país.",
+        "Regulado únicamente por los municipios.",
+        "Cerrado y limitado a cada país.",
+        "Exclusivamente local y presencial."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Internet es, en sentido estricto:",
+      "options": [
+        "Un ecosistema digital cerrado y con fines comerciales.",
+        "Un derecho fundamental reconocido en la Constitución.",
+        "Una empresa de servicios digitales.",
+        "Un protocolo de comunicación de datos digitales en una red de computadoras interconectadas."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La colaboración en el entorno digital mediante licencias «creative commons» permite:",
+      "options": [
+        "Vender datos personales a la industria de Internet.",
+        "Impedir el acceso a los contenidos culturales.",
+        "Compartir, copiar y distribuir contenido cultural a partir de código fuente no propietario.",
+        "Cifrar todos los contenidos de la red."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El «cloud computing» entre usuarios de software propietario tiene un efecto sobre:",
+      "options": [
+        "La velocidad de las conexiones telefónicas.",
+        "La legislación laboral.",
+        "El precio de los dispositivos móviles.",
+        "La privacidad y la manera en que se difunden datos personales o corporativos hacia la industria de Internet."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Entre los elementos críticos del ecosistema digital se destaca que:",
+      "options": [
+        "El entorno digital registra datos en servidores que no están situados en los países y jurisdicciones donde residen los usuarios.",
+        "Todos los servidores están obligatoriamente en el país del usuario.",
+        "La jurisdicción de los datos coincide siempre con la nacionalidad del usuario.",
+        "Los datos no se registran en ningún servidor."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "La principal preocupación en relación con el uso de dispositivos y aplicaciones por parte de niños, niñas y adolescentes es:",
+      "options": [
+        "El color de las pantallas.",
+        "El idioma de las aplicaciones.",
+        "El tiempo de uso.",
+        "La marca de los dispositivos."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Observación General nº 25 del Comité de Derechos del Niño supone:",
+      "options": [
+        "La creación de un impuesto europeo a las plataformas.",
+        "La prohibición del uso de Internet por menores de 16 años.",
+        "La derogación de la Convención sobre los Derechos del Niño.",
+        "El establecimiento de una base de regulación internacional de los derechos digitales de los niños, niñas y adolescentes."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Según el Comité, la protección de los derechos digitales solo es posible mediante:",
+      "options": [
+        "La retirada de los dispositivos a todos los menores.",
+        "La prohibición de las redes sociales.",
+        "La adquisición de una autonomía progresiva por parte de los niños y niñas como usuarios de Internet.",
+        "La vigilancia permanente de las familias."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El Comité señala que la mayor independencia de los niños y niñas en el entorno digital debe posibilitarse:",
+      "options": [
+        "Sin ninguna intervención de las familias.",
+        "Exclusivamente mediante sanciones.",
+        "Delegando la decisión en las empresas tecnológicas.",
+        "Con información pública y asesoramiento a las familias, priorizando su papel como acompañantes."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Para la garantía de un acceso igualitario y significativo a Internet hay que superar:",
+      "options": [
+        "La brecha entre dispositivos móviles y ordenadores.",
+        "Únicamente la brecha económica.",
+        "La primera brecha digital de acceso y la segunda brecha digital de alfabetización.",
+        "La brecha generacional, exclusivamente."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La Ley Orgánica de Protección de Datos y Garantía de los Derechos Digitales (2018) estableció la edad para el consentimiento del tratamiento de datos personales en:",
+      "options": [
+        "18 años.",
+        "14 años.",
+        "16 años.",
+        "13 años."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La LOPDGDD de 2018 incluyó, entre los derechos digitales que afectan a los niños y niñas:",
+      "options": [
+        "La obligación de publicar imágenes de menores en redes sociales.",
+        "La prohibición de usar Internet en los centros educativos.",
+        "La eliminación del consentimiento parental.",
+        "La inclusión de la asignatura de competencia digital en primaria y secundaria."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La publicación de imágenes de niños y niñas en redes sociales sin su consentimiento:",
+      "options": [
+        "Está penalizada, al suponer una intromisión ilegítima en sus derechos fundamentales.",
+        "Es libre si la hacen los progenitores.",
+        "Solo está regulada por las plataformas.",
+        "No tiene ninguna consecuencia jurídica."
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Según la clasificación de riesgos basada en la Observación General nº 25, el discurso de odio en redes sociales, la violencia de género digital y la brecha digital educativa se corresponden con:",
+      "options": [
+        "El protagonismo de los niños y niñas en el entorno digital.",
+        "El principio de no discriminación.",
+        "El principio de interés superior del niño.",
+        "El derecho a la vida y al desarrollo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Los contenidos y la publicidad nocivos, la violencia entre iguales, la violencia sexual en el entorno digital, la adicción digital y los juegos de azar, el suicidio y las autolesiones, los retos virales y los trastornos alimentarios se corresponden con:",
+      "options": [
+        "El derecho a la intimidad.",
+        "El principio de no discriminación.",
+        "El derecho a la vida y al desarrollo.",
+        "La libertad de expresión."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "La información falsa y la desinformación, las Big Tech y el procesamiento de datos de los niños, el diseño de productos y servicios digitales, el anonimato en redes sociales y la exclusión social se corresponden con:",
+      "options": [
+        "El derecho a la vida y al desarrollo.",
+        "El protagonismo de los niños y niñas en el entorno digital.",
+        "La protección de datos de las empresas.",
+        "El principio de no discriminación."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Para poder hablar de acoso escolar deben darse tres condiciones:",
+      "options": [
+        "Se produce en el centro escolar, con docentes presentes y con grabación.",
+        "La victimización se repite en el tiempo, el daño se produce intencionadamente y existe una relación de poder asimétrica.",
+        "Existe daño físico, denuncia judicial y testigos.",
+        "El acoso ocurre una sola vez, es accidental y entre iguales."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El «grooming» se define como:",
+      "options": [
+        "El acoso entre iguales en el entorno escolar.",
+        "La difusión de imágenes íntimas de una expareja.",
+        "El delito de contacto mediante tecnología con personas menores de 16 años con fines sexuales.",
+        "La suplantación de identidad en redes sociales."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El artículo 156 ter del Código Penal, incorporado a raíz de la LOPIVI, castiga:",
+      "options": [
+        "El uso de móviles en horario escolar.",
+        "La creación de perfiles falsos en redes sociales.",
+        "La publicidad de alimentos ricos en azúcar.",
+        "La distribución o difusión pública de contenidos destinados a promover, fomentar o incitar a la autolesión de personas menores de edad o con discapacidad necesitadas de protección."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "La Clasificación Internacional de Enfermedades (CIE-11) de la OMS, publicada en febrero de 2022, incluyó los videojuegos:",
+      "options": [
+        "Como trastorno del aprendizaje.",
+        "Junto al trastorno por adicción a juegos de azar, en la categoría de uso de sustancias o comportamientos adictivos.",
+        "Como enfermedad respiratoria.",
+        "Como actividad educativa sin riesgo."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El término «brecha digital» apareció por primera vez:",
+      "options": [
+        "En la Carta de Derechos Digitales de 2021.",
+        "En la Convención sobre los Derechos del Niño de 1989.",
+        "En un informe de la National Telecommunications and Information Administration (EE. UU.) en 1998.",
+        "En la LOPIVI de 2021."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Entre las ventajas e inconvenientes del anonimato en redes sociales se señala que:",
+      "options": [
+        "Solo tiene ventajas para los niños y niñas.",
+        "Tiene la ventaja de la sensación de libertad para expresarse, pero el inconveniente de los trolls, acosadores, hackers y bots.",
+        "No influye en el acoso escolar ni en el grooming.",
+        "Solo tiene inconvenientes y debería prohibirse."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Sobre el uso de móviles en los centros educativos, las recomendaciones del proyecto de ley para la protección de los menores en entornos digitales son:",
+      "options": [
+        "Uso obligatorio de móviles en infantil.",
+        "Uso libre en todas las etapas educativas.",
+        "Prohibición total de cualquier dispositivo en secundaria.",
+        "Uso cero en educación infantil y primaria, y dispositivos apagados durante todo el horario escolar en secundaria, salvo uso educativo autorizado por el docente."
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Según los datos de UNICEF España citados, el porcentaje de adolescentes españoles con síntomas de depresión grave es del:",
+      "options": [
+        "50%.",
+        "33%.",
+        "15%.",
+        "5%."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Según los mismos datos, la tasa de ideación suicida entre adolescentes españoles se sitúa en el:",
+      "options": [
+        "33%.",
+        "4%.",
+        "10%.",
+        "15%."
+      ],
+      "correct": 2
+    },
+    {
+      "q": "El porcentaje de adolescentes que presentan un uso problemático de Internet (UPI) es del:",
+      "options": [
+        "15%.",
+        "33%.",
+        "50%.",
+        "10%."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "El aprendizaje a través de una pantalla, en comparación con el que se produce mediante la imitación de una persona:",
+      "options": [
+        "Es el doble de eficaz.",
+        "Se reduce a la mitad.",
+        "Es exactamente igual.",
+        "No puede medirse."
+      ],
+      "correct": 1
+    },
+    {
+      "q": "La publicidad de alimentos y bebidas con alto contenido en grasas, azúcares y sal dirigida a niños y niñas se regula en España mediante:",
+      "options": [
+        "La Carta de Derechos Digitales.",
+        "El Reglamento Europeo de Servicios Digitales.",
+        "El código de corregulación PAOS.",
+        "La Ley Orgánica 8/2021."
+      ],
+      "correct": 2
+    }
+  ]
+}
